@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:15:15.101Z",
+ "updated": "2026-11-29T07:51:37.886Z",
  "matches": [
   {
    "team": "roma",
@@ -18,10 +18,29 @@
     },
     {
      "name": "NOW",
-     "n": 6
+     "n": 5
     }
    ],
    "sources": [
+    {
+     "title": "Serie A, oggi Roma-Monza e Como-Juventus: orario, probabili formazioni e dove vederle in tv",
+     "link": "https://www.lapresse.it/calcio/2026/11/29/serie-a-oggi-roma-monza-e-como-juventus-orario-probabili-formazioni-e-dove-vederle-in-tv/",
+     "source": "LaPresse",
+     "channels": [
+      "DAZN",
+      "Sky Sport",
+      "NOW"
+     ]
+    },
+    {
+     "title": "Roma-Monza come e dove vederla: Sky o DAZN? Canale tv, diretta streaming e orario",
+     "link": "https://www.virgilio.it/sport/dove-vedere-roma-monza-sky-o-dazn-2638247",
+     "source": "Virgilio",
+     "channels": [
+      "DAZN",
+      "Sky Sport"
+     ]
+    },
     {
      "title": "Formazioni Roma-Monza: le ultima sulla partita e dove vederla in tv e streaming",
      "link": "https://www.goal.com/it/notizie/formazioni-roma-monza-le-ultima-sulla-partita-e-dove-vederla-in-tv-e-streaming/bltd3febb9c7e0f4ac6",
@@ -31,31 +50,10 @@
       "Sky Sport",
       "NOW"
      ]
-    },
-    {
-     "title": "Roma-Monza, dove vederla in tv e streaming: canale, orario, formazioni",
-     "link": "https://www.calciomercato.com/notizie/roma-monza-dove-vederla-in-tv-e-streaming-canale-orario-formazioni/blte863c4b347b846f2",
-     "source": "Calciomercato.com",
-     "channels": [
-      "DAZN",
-      "Prime Video",
-      "Sky Sport",
-      "NOW"
-     ]
-    },
-    {
-     "title": "Dove vedere Roma-Monza: orario, probabili formazioni e statistiche",
-     "link": "https://www.derbyderbyderby.it/streaming/dove-vedere-roma-monza-orario-probabili-formazioni-e-statistiche/",
-     "source": "DerbyDerbyDerby",
-     "channels": [
-      "DAZN",
-      "Sky Sport",
-      "NOW"
-     ]
     }
    ],
    "articles": 8,
-   "checked": "2026-11-29T00:15:22.030Z"
+   "checked": "2026-11-29T07:51:47.071Z"
   },
   {
    "team": "roma",
@@ -66,7 +64,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-29T00:15:23.161Z"
+   "checked": "2026-11-29T07:51:48.586Z"
   },
   {
    "team": "boca",
@@ -77,7 +75,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-29T00:15:24.147Z"
+   "checked": "2026-11-29T07:51:49.742Z"
   },
   {
    "team": "boca",
@@ -88,7 +86,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-29T00:15:24.953Z"
+   "checked": "2026-11-29T07:51:50.626Z"
   },
   {
    "team": "fortitudo",
@@ -105,7 +103,7 @@
    ],
    "sources": [],
    "articles": 2,
-   "checked": "2026-11-29T00:15:26.223Z"
+   "checked": "2026-11-29T07:51:51.928Z"
   },
   {
    "team": "fortitudo",
@@ -122,7 +120,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-29T00:15:27.104Z"
+   "checked": "2026-11-29T07:51:52.944Z"
   },
   {
    "team": "juvecaserta",
@@ -133,7 +131,7 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 1
+     "n": 2
     }
    ],
    "sources": [
@@ -144,10 +142,18 @@
      "channels": [
       "LNP Pass"
      ]
+    },
+    {
+     "title": "Dopo due ko in trasferta, la Juvecaserta cerca punti e riscatto davanti ai suoi tifosi contro Montecatini",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWWczcEVGTU1QWlJ5aW9nVU52ZGJNNjZCWFVZUkNyMXpYSDIwMklqclZTVXZFZGo1NzFXaDAwMi1Pa2VXa1djQXNiYWRJd1h6VlRYZ0taR0R5ZFVEeVhoM09JZm5xOC1ZY0E4Y0Nnc2VQVHhsX3dlUThTM19CVmgteTVxbllVRG9qaHZLYUVYSzBnMjNza2xBSVhjV3pFcHhzT2JVNjVWbFd6U29zOW1TQUVZaE1YUHVNRVVCWENXRWFZMmFraTFiUWV4UVBBd3hkU2VYUGp4TXhBQQ?oc=5",
+     "source": "Pianeta Basket",
+     "channels": [
+      "LNP Pass"
+     ]
     }
    ],
-   "articles": 1,
-   "checked": "2026-11-29T00:15:29.486Z"
+   "articles": 4,
+   "checked": "2026-11-29T07:51:56.865Z"
   },
   {
    "team": "juvecaserta",
@@ -164,7 +170,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-29T00:15:30.338Z"
+   "checked": "2026-11-29T07:51:57.836Z"
   }
  ]
 }
