@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25T04:47:13.896Z",
+ "updated": "2026-11-29T22:58:18.056Z",
  "season": "2026-2027",
  "teams": {
   "fortitudo": {
@@ -180,15 +180,16 @@
      "date": "2026-11-29T17:00:00.000Z",
      "round": "12",
      "league": "Italian Serie A2",
-     "status": "NS",
+     "status": "FT",
      "homeId": "137319",
      "awayId": "147251",
      "home": "Fortitudo Pallacanestro Bologna",
      "away": "Ju-Vi Cremona",
-     "homeScore": "",
-     "awayScore": "",
+     "homeScore": "84",
+     "awayScore": "80",
      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/o3b8lm1677775500.png",
-     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/chvcl11677612541.png"
+     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/chvcl11677612541.png",
+     "stats": []
     },
     {
      "id": "2584924",
@@ -761,15 +762,16 @@
      "date": "2026-11-29T17:00:00.000Z",
      "round": "12",
      "league": "Italian Serie A2",
-     "status": "NS",
+     "status": "FT",
      "homeId": "137311",
      "awayId": "156900",
      "home": "JuveCaserta Basket",
      "away": "Montecatini",
-     "homeScore": "",
-     "awayScore": "",
+     "homeScore": "84",
+     "awayScore": "86",
      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/owdu5w1792763651.png",
-     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/nv1h9i1792763623.png"
+     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/nv1h9i1792763623.png",
+     "stats": []
     },
     {
      "id": "2584923",

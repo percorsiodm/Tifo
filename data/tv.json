@@ -1,59 +1,6 @@
 {
- "updated": "2026-11-29T16:44:11.919Z",
+ "updated": "2026-11-29T23:01:02.167Z",
  "matches": [
-  {
-   "team": "roma",
-   "id": "401874769",
-   "date": "2026-11-29T17:00Z",
-   "home": "AS Roma",
-   "away": "Monza",
-   "channels": [
-    {
-     "name": "DAZN",
-     "n": 5
-    },
-    {
-     "name": "Sky Sport",
-     "n": 5
-    },
-    {
-     "name": "NOW",
-     "n": 2
-    }
-   ],
-   "sources": [
-    {
-     "title": "Roma Monza streaming e diretta tv: dove vedere la partita di Serie A",
-     "link": "https://www.tpi.it/sport/roma-monza-streaming-diretta-tv-serie-a-2026-2027-202611291260238/",
-     "source": "TPI - The Post Internazionale",
-     "channels": [
-      "DAZN",
-      "Sky Sport"
-     ]
-    },
-    {
-     "title": "Formazioni ufficiali Roma-Monza: le ultima sulla partita e dove vederla in tv e streaming",
-     "link": "https://www.goal.com/it/notizie/formazioni-roma-monza-le-ultima-sulla-partita-e-dove-vederla-in-tv-e-streaming/bltd3febb9c7e0f4ac6",
-     "source": "GOAL",
-     "channels": [
-      "DAZN",
-      "Sky Sport",
-      "NOW"
-     ]
-    },
-    {
-     "title": "Roma-Monza come e dove vederla: Sky o DAZN? Canale tv, diretta streaming e orario",
-     "link": "https://www.virgilio.it/sport/dove-vedere-roma-monza-sky-o-dazn-2638247",
-     "source": "Virgilio",
-     "channels": [
-      "DAZN",
-      "Sky Sport"
-     ]
-    }
-   ],
-   "articles": 8,
-   "checked": "2026-11-29T16:44:17.767Z"
-  },
   {
    "team": "roma",
    "id": "401874984",
@@ -63,7 +10,18 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-29T16:44:19.089Z"
+   "checked": "2026-11-29T23:01:03.593Z"
+  },
+  {
+   "team": "roma",
+   "id": "401915288",
+   "date": "2026-12-08T20:00Z",
+   "home": "AS Roma",
+   "away": "Sporting",
+   "channels": [],
+   "sources": [],
+   "articles": 0,
+   "checked": "2026-11-29T23:01:04.787Z"
   },
   {
    "team": "boca",
@@ -74,7 +32,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-29T16:44:20.078Z"
+   "checked": "2026-11-29T23:01:05.653Z"
   },
   {
    "team": "boca",
@@ -85,42 +43,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-29T16:44:21.086Z"
-  },
-  {
-   "team": "fortitudo",
-   "id": "2584912",
-   "date": "2026-11-29T17:00:00.000Z",
-   "home": "Fortitudo Pallacanestro Bologna",
-   "away": "Ju-Vi Cremona",
-   "channels": [
-    {
-     "name": "LNP Pass",
-     "n": 1
-    },
-    {
-     "name": "Rai Sport",
-     "n": 1
-    },
-    {
-     "name": "RaiPlay",
-     "n": 1
-    }
-   ],
-   "sources": [
-    {
-     "title": "Fortitudo Bologna-JuVi Cremona: dove vedere la partita in tv e streaming | Basket Serie A2",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSUx0ZVdNcURzbDUzLTRWRzZzZXFDWmVJLWtPWmVwSjhxUndPblEyREk4bHZ3RHNLUUo1dGxFMmJiSll4ajJBOFd4anZwbEduRXRDdl9PSV9KV2NOV2hRTVBva1IwY1pqMjI0RXlUNUdvS3J6ZEQtMHhsSUg1cWZFVTM5YVpWNVhZZF9UTzFObjlsUF9RQ0I4ZnlRSFBjU1ZVbkw4UGpoMWVaZmxSNFAtV3haMzFlX3NOa2N3TU1YZ0laakh6Z0lCcHAtSmRGdzZtR05PUXNMZVI0NlRDTEE?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass",
-      "Rai Sport",
-      "RaiPlay"
-     ]
-    }
-   ],
-   "articles": 2,
-   "checked": "2026-11-29T16:44:24.673Z"
+   "checked": "2026-11-29T23:01:06.498Z"
   },
   {
    "team": "fortitudo",
@@ -137,50 +60,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-29T16:44:25.643Z"
-  },
-  {
-   "team": "juvecaserta",
-   "id": "2589679",
-   "date": "2026-11-29T17:00:00.000Z",
-   "home": "JuveCaserta Basket",
-   "away": "Montecatini",
-   "channels": [
-    {
-     "name": "LNP Pass",
-     "n": 3
-    }
-   ],
-   "sources": [
-    {
-     "title": "Juvecaserta-Montecatini: bianconeri a caccia di punti al palaPiccolo",
-     "link": "https://www.casertanews.it/sport/basket/juvecaserta-montecatini-dodicesima-giornata-presentazione-partita.html",
-     "source": "CasertaNews",
-     "channels": [
-      "LNP Pass"
-     ]
-    },
-    {
-     "title": "Juvecaserta-Montecatini: dove vedere la partita in tv e streaming | Basket Serie A2",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbm1aUTlvR29LeFNNU2xWei1uR2JRY2F2SVFVdkgxZjBPTDJodWNIMFhpX3dMLXNNSGJzbUVpYWdRaEtWbzhmWGpmd21JZkpjY3Q5d2dzU0s1SWhMTldsYkhBQk12ZjR2M3Q5V2I5cktMZElkckE4VEpwMk9FVmNEQ0VrRWhpMUY5ejE4R1ZlSkVWTTJWZVBfd2hRMk1SZm5WYkVZcWV6ajhmM2wzek9GSGpqeVNlYmw0TDFZNXk3aG5tNjFta0pmRnFxN2pMR2xrdG9adVNveG9hNElIZHNKeG9WZW1MUlU?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass",
-      "Rai Sport",
-      "RaiPlay"
-     ]
-    },
-    {
-     "title": "Dopo due ko in trasferta, la Juvecaserta cerca punti e riscatto davanti ai suoi tifosi contro Montecatini",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWWczcEVGTU1QWlJ5aW9nVU52ZGJNNjZCWFVZUkNyMXpYSDIwMklqclZTVXZFZGo1NzFXaDAwMi1Pa2VXa1djQXNiYWRJd1h6VlRYZ0taR0R5ZFVEeVhoM09JZm5xOC1ZY0E4Y0Nnc2VQVHhsX3dlUThTM19CVmgteTVxbllVRG9qaHZLYUVYSzBnMjNza2xBSVhjV3pFcHhzT2JVNjVWbFd6U29zOW1TQUVZaE1YUHVNRVVCWENXRWFZMmFraTFiUWV4UVBBd3hkU2VYUGp4TXhBQQ?oc=5",
-     "source": "Pianeta Basket",
-     "channels": [
-      "LNP Pass"
-     ]
-    }
-   ],
-   "articles": 5,
-   "checked": "2026-11-29T16:44:30.483Z"
+   "checked": "2026-11-29T23:01:07.495Z"
   },
   {
    "team": "juvecaserta",
@@ -197,7 +77,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-29T16:44:31.296Z"
+   "checked": "2026-11-29T23:01:08.518Z"
   }
  ]
 }
