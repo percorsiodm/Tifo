@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:41:39.751Z",
+ "updated": "2026-11-29T00:15:15.101Z",
  "matches": [
   {
    "team": "roma",
@@ -19,10 +19,6 @@
     {
      "name": "NOW",
      "n": 6
-    },
-    {
-     "name": "Prime Video",
-     "n": 2
     }
    ],
    "sources": [
@@ -30,16 +26,6 @@
      "title": "Formazioni Roma-Monza: le ultima sulla partita e dove vederla in tv e streaming",
      "link": "https://www.goal.com/it/notizie/formazioni-roma-monza-le-ultima-sulla-partita-e-dove-vederla-in-tv-e-streaming/bltd3febb9c7e0f4ac6",
      "source": "GOAL",
-     "channels": [
-      "DAZN",
-      "Sky Sport",
-      "NOW"
-     ]
-    },
-    {
-     "title": "Dove vedere Roma-Monza: orario, probabili formazioni e statistiche",
-     "link": "https://www.derbyderbyderby.it/streaming/dove-vedere-roma-monza-orario-probabili-formazioni-e-statistiche/",
-     "source": "DerbyDerbyDerby",
      "channels": [
       "DAZN",
       "Sky Sport",
@@ -56,10 +42,20 @@
       "Sky Sport",
       "NOW"
      ]
+    },
+    {
+     "title": "Dove vedere Roma-Monza: orario, probabili formazioni e statistiche",
+     "link": "https://www.derbyderbyderby.it/streaming/dove-vedere-roma-monza-orario-probabili-formazioni-e-statistiche/",
+     "source": "DerbyDerbyDerby",
+     "channels": [
+      "DAZN",
+      "Sky Sport",
+      "NOW"
+     ]
     }
    ],
    "articles": 8,
-   "checked": "2026-11-28T18:41:46.786Z"
+   "checked": "2026-11-29T00:15:22.030Z"
   },
   {
    "team": "roma",
@@ -70,7 +66,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-28T18:41:47.947Z"
+   "checked": "2026-11-29T00:15:23.161Z"
   },
   {
    "team": "boca",
@@ -81,7 +77,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-28T18:41:49.774Z"
+   "checked": "2026-11-29T00:15:24.147Z"
   },
   {
    "team": "boca",
@@ -92,7 +88,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-28T18:41:51.610Z"
+   "checked": "2026-11-29T00:15:24.953Z"
   },
   {
    "team": "fortitudo",
@@ -108,8 +104,8 @@
     }
    ],
    "sources": [],
-   "articles": 1,
-   "checked": "2026-11-28T18:41:52.685Z"
+   "articles": 2,
+   "checked": "2026-11-29T00:15:26.223Z"
   },
   {
    "team": "fortitudo",
@@ -126,7 +122,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-28T18:41:53.818Z"
+   "checked": "2026-11-29T00:15:27.104Z"
   },
   {
    "team": "juvecaserta",
@@ -150,8 +146,8 @@
      ]
     }
    ],
-   "articles": 2,
-   "checked": "2026-11-28T18:41:56.455Z"
+   "articles": 1,
+   "checked": "2026-11-29T00:15:29.486Z"
   },
   {
    "team": "juvecaserta",
@@ -168,7 +164,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-28T18:41:57.390Z"
+   "checked": "2026-11-29T00:15:30.338Z"
   }
  ]
 }
