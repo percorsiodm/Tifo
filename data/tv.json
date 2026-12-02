@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:59:29.810Z",
+ "updated": "2026-12-02T03:24:13.292Z",
  "matches": [
   {
    "team": "roma",
@@ -10,11 +10,11 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 2
+     "n": 4
     },
     {
      "name": "Sky Sport",
-     "n": 1
+     "n": 3
     }
    ],
    "sources": [
@@ -27,17 +27,27 @@
      ]
     },
     {
-     "title": "Dove vedere Bologna-Roma in diretta TV e streaming",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ1pJdjBBNlFvcnVQbFZrdkE2RUlBaVQ4N0NrLUVRLVh0dldEaWpZQTY3UlgzN2w1V1ZFRnVCQVF0dnVWd19xY0Q1cEkwUjhIek5JZXJncVI2Wi1mbFdLV2E1b1NJUFBLa0JmN0RiTEhzdVNWbEVJOUQ3bDRiNXVkZUMzWlFwemZHR0pFR0NPQzVhMjJG?oc=5",
-     "source": "Voce Giallorossa",
+     "title": "Bologna-Roma, dove vedere la partita in TV e streaming: orario e diretta",
+     "link": "https://www.1000cuorirossoblu.it/bologna/bologna-roma-dove-vedere-partita-tv-streaming-orario-diretta/",
+     "source": "1000 Cuori Rossoblu",
+     "channels": [
+      "DAZN",
+      "Sky Sport",
+      "NOW"
+     ]
+    },
+    {
+     "title": "Bologna-Roma: orario e dove vederla in TV e streaming",
+     "link": "https://www.fantacalcio.it/news/calcio-italia/02_12_2026/bologna-roma-orario-dove-vedere-tv-streaming-sky-dazn-data-diretta-501310",
+     "source": "Fantacalcio",
      "channels": [
       "DAZN",
       "Sky Sport"
      ]
     }
    ],
-   "articles": 2,
-   "checked": "2026-11-30T15:59:33.422Z"
+   "articles": 6,
+   "checked": "2026-12-02T03:24:18.260Z"
   },
   {
    "team": "roma",
@@ -48,7 +58,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-30T15:59:34.565Z"
+   "checked": "2026-12-02T03:24:19.452Z"
   },
   {
    "team": "boca",
@@ -58,8 +68,8 @@
    "away": "Platense",
    "channels": [],
    "sources": [],
-   "articles": 0,
-   "checked": "2026-11-30T15:59:35.746Z"
+   "articles": 1,
+   "checked": "2026-12-02T03:24:20.985Z"
   },
   {
    "team": "boca",
@@ -69,8 +79,8 @@
    "away": "Boca ",
    "channels": [],
    "sources": [],
-   "articles": 0,
-   "checked": "2026-11-30T15:59:36.694Z"
+   "articles": 1,
+   "checked": "2026-12-02T03:24:22.898Z"
   },
   {
    "team": "fortitudo",
@@ -87,7 +97,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-30T15:59:37.676Z"
+   "checked": "2026-12-02T03:24:23.896Z"
   },
   {
    "team": "juvecaserta",
@@ -104,7 +114,24 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-11-30T15:59:38.496Z"
+   "checked": "2026-12-02T03:24:24.773Z"
+  },
+  {
+   "team": "juvecaserta",
+   "id": "2584930",
+   "date": "2026-12-11T20:00:00.000Z",
+   "home": "JuveCaserta Basket",
+   "away": "Urania Milano",
+   "channels": [
+    {
+     "name": "LNP Pass",
+     "n": 0,
+     "always": true
+    }
+   ],
+   "sources": [],
+   "articles": 0,
+   "checked": "2026-12-02T03:24:25.661Z"
   }
  ]
 }
