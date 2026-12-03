@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:24:13.292Z",
+ "updated": "2026-12-03T02:55:05.470Z",
  "matches": [
   {
    "team": "roma",
@@ -10,7 +10,7 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 4
+     "n": 5
     },
     {
      "name": "Sky Sport",
@@ -46,8 +46,8 @@
      ]
     }
    ],
-   "articles": 6,
-   "checked": "2026-12-02T03:24:18.260Z"
+   "articles": 8,
+   "checked": "2026-12-03T02:55:13.060Z"
   },
   {
    "team": "roma",
@@ -57,30 +57,19 @@
    "away": "Sporting",
    "channels": [],
    "sources": [],
-   "articles": 0,
-   "checked": "2026-12-02T03:24:19.452Z"
-  },
-  {
-   "team": "boca",
-   "id": "401932277",
-   "date": "2026-12-02T23:00Z",
-   "home": "Boca ",
-   "away": "Platense",
-   "channels": [],
-   "sources": [],
    "articles": 1,
-   "checked": "2026-12-02T03:24:20.985Z"
+   "checked": "2026-12-03T02:55:14.801Z"
   },
   {
    "team": "boca",
    "id": "401937487",
-   "date": "2026-12-06T20:00Z",
+   "date": "2026-12-07T01:00Z",
    "home": "Rosario Central",
    "away": "Boca ",
    "channels": [],
    "sources": [],
    "articles": 1,
-   "checked": "2026-12-02T03:24:22.898Z"
+   "checked": "2026-12-03T02:55:16.695Z"
   },
   {
    "team": "fortitudo",
@@ -97,7 +86,24 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-02T03:24:23.896Z"
+   "checked": "2026-12-03T02:55:17.627Z"
+  },
+  {
+   "team": "fortitudo",
+   "id": "2584931",
+   "date": "2026-12-12T19:30:00.000Z",
+   "home": "New Basket Brindisi",
+   "away": "Fortitudo Pallacanestro Bologna",
+   "channels": [
+    {
+     "name": "LNP Pass",
+     "n": 0,
+     "always": true
+    }
+   ],
+   "sources": [],
+   "articles": 0,
+   "checked": "2026-12-03T02:55:18.568Z"
   },
   {
    "team": "juvecaserta",
@@ -114,7 +120,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-02T03:24:24.773Z"
+   "checked": "2026-12-03T02:55:19.632Z"
   },
   {
    "team": "juvecaserta",
@@ -131,7 +137,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-02T03:24:25.661Z"
+   "checked": "2026-12-03T02:55:20.445Z"
   }
  ]
 }
