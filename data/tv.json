@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:53:45.964Z",
+ "updated": "2026-12-04T13:53:57.470Z",
  "matches": [
   {
    "team": "roma",
@@ -10,10 +10,33 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 6
+     "n": 3
+    },
+    {
+     "name": "Sky Sport",
+     "n": 2
     }
    ],
    "sources": [
+    {
+     "title": "Bologna-Roma come e dove vederla: Sky o DAZN? Canale tv, diretta streaming e orario",
+     "link": "https://www.virgilio.it/sport/dove-vedere-bologna-roma-sky-o-dazn-2638252",
+     "source": "Virgilio",
+     "channels": [
+      "DAZN",
+      "Sky Sport"
+     ]
+    },
+    {
+     "title": "Il calcio in TV oggi, venerd&#236; 4 dicembre: torna la Serie A con Bologna-Roma. Dove vederla live",
+     "link": "https://www.libero.it/magazine/news/calcio-in-tv-oggi-programmazione-diretta-venerdi-4-dicembre-2026-cosa-vedere-234214",
+     "source": "Libero",
+     "channels": [
+      "DAZN",
+      "Sky Sport",
+      "Sportitalia"
+     ]
+    },
     {
      "title": "Dove vedere Roma-Bologna di serie A in tv e in streaming",
      "link": "https://www.corriere.it/sport/calcio/serie-a/26_dicembre_03/dove-vedere-roma-bologna-serie-a-tv-streaming-bc82490c-cbf3-4daa-8dfd-3cf080c54xlk.shtml",
@@ -21,27 +44,10 @@
      "channels": [
       "DAZN"
      ]
-    },
-    {
-     "title": "Bologna-Roma, dove vederla in tv e streaming: canale, orario, formazioni",
-     "link": "https://www.calciomercato.com/notizie/bologna-roma-dove-vederla-in-tv-e-streaming-canale-orario-formazioni/blt70bbcb322091a954",
-     "source": "Calciomercato.com",
-     "channels": [
-      "DAZN",
-      "Prime Video"
-     ]
-    },
-    {
-     "title": "Bologna-Roma, dove vedere in TV e streaming",
-     "link": "https://www.bolognasportnews.it/news/549736346129/bologna-roma-dove-vedere-in-tv-e-streaming-2",
-     "source": "Bologna Sport News",
-     "channels": [
-      "DAZN"
-     ]
     }
    ],
    "articles": 8,
-   "checked": "2026-12-04T03:53:54.052Z"
+   "checked": "2026-12-04T13:54:04.892Z"
   },
   {
    "team": "roma",
@@ -52,7 +58,7 @@
    "channels": [],
    "sources": [],
    "articles": 2,
-   "checked": "2026-12-04T03:53:56.662Z"
+   "checked": "2026-12-04T13:54:07.782Z"
   },
   {
    "team": "boca",
@@ -62,8 +68,8 @@
    "away": "Boca ",
    "channels": [],
    "sources": [],
-   "articles": 0,
-   "checked": "2026-12-04T03:53:57.912Z"
+   "articles": 1,
+   "checked": "2026-12-04T13:54:09.044Z"
   },
   {
    "team": "fortitudo",
@@ -79,8 +85,8 @@
     }
    ],
    "sources": [],
-   "articles": 0,
-   "checked": "2026-12-04T03:53:58.829Z"
+   "articles": 2,
+   "checked": "2026-12-04T13:54:12.528Z"
   },
   {
    "team": "fortitudo",
@@ -97,7 +103,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-04T03:53:59.684Z"
+   "checked": "2026-12-04T13:54:13.374Z"
   },
   {
    "team": "juvecaserta",
@@ -114,7 +120,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-04T03:54:00.709Z"
+   "checked": "2026-12-04T13:54:14.163Z"
   },
   {
    "team": "juvecaserta",
@@ -131,7 +137,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-04T03:54:01.611Z"
+   "checked": "2026-12-04T13:54:14.987Z"
   }
  ]
 }
