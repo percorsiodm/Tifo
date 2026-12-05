@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:19:47.254Z",
+ "updated": "2026-12-05T12:26:13.174Z",
  "matches": [
   {
    "team": "roma",
@@ -7,10 +7,29 @@
    "date": "2026-12-08T20:00Z",
    "home": "AS Roma",
    "away": "Sporting",
-   "channels": [],
-   "sources": [],
-   "articles": 3,
-   "checked": "2026-12-05T03:19:51.845Z"
+   "channels": [
+    {
+     "name": "Sky Sport",
+     "n": 1
+    },
+    {
+     "name": "NOW",
+     "n": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Dove vedere Roma-Sporting CP in diretta TV e in streaming",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaExMRVpCZlJWUXVjVlh1UElYc3ZCX2RXU2I3dU5lcUc2bFlLTFNheHItQkhDWDRUNFlHaWdaUk96cEsyc3R5NWhPaDkzU2U0dUZ6NHBWQ1JzRW0xTzdkUVJQRHBsOG9TNDJyNGI3R2dxSEExMXlKYjFILUxTWkJHc0x5N0RtakNXN3NtdnJnVEphU2NMUS1FNVFPVXkyVFI1?oc=5",
+     "source": "Voce Giallorossa",
+     "channels": [
+      "Sky Sport",
+      "NOW"
+     ]
+    }
+   ],
+   "articles": 6,
+   "checked": "2026-12-05T12:26:17.857Z"
   },
   {
    "team": "roma",
@@ -21,7 +40,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-05T03:19:53.570Z"
+   "checked": "2026-12-05T12:26:19.255Z"
   },
   {
    "team": "boca",
@@ -31,8 +50,8 @@
    "away": "Boca ",
    "channels": [],
    "sources": [],
-   "articles": 1,
-   "checked": "2026-12-05T03:19:56.121Z"
+   "articles": 2,
+   "checked": "2026-12-05T12:26:21.837Z"
   },
   {
    "team": "fortitudo",
@@ -48,8 +67,8 @@
     }
    ],
    "sources": [],
-   "articles": 5,
-   "checked": "2026-12-05T03:20:01.043Z"
+   "articles": 8,
+   "checked": "2026-12-05T12:26:27.499Z"
   },
   {
    "team": "fortitudo",
@@ -66,7 +85,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-05T03:20:02.168Z"
+   "checked": "2026-12-05T12:26:28.637Z"
   },
   {
    "team": "juvecaserta",
@@ -77,13 +96,21 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 0,
-     "always": true
+     "n": 1
     }
    ],
-   "sources": [],
-   "articles": 0,
-   "checked": "2026-12-05T03:20:03.368Z"
+   "sources": [
+    {
+     "title": "Juvecaserta, a Cento per invertire la rotta: al PalaDozza servono punti pesanti",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd1I2eE5EaVBUQklpTHF1NHBrZHZ3Q1pmMURjTkZFTVZja0tZaVQzaGxfdGtLVDNFX3dVWjBLRXkxRjBqb1NzNXU4MDdWcXhoVWNocHpsVUhsZU1KVmQ4MW56eHlIYS1ZenJMczB0anZRQkRQOHVzUW5SRUhVdDhxS0ZJZTVvbm9QbFRGamVsOGxQSjE4VksxQUNBZHBKX0F2d3ZTdjZJQQ?oc=5",
+     "source": "Radio Caserta TV",
+     "channels": [
+      "LNP Pass"
+     ]
+    }
+   ],
+   "articles": 2,
+   "checked": "2026-12-05T12:26:31.360Z"
   },
   {
    "team": "juvecaserta",
@@ -100,7 +127,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-05T03:20:04.207Z"
+   "checked": "2026-12-05T12:26:32.160Z"
   }
  ]
 }
