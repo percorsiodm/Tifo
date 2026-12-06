@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:49:17.948Z",
+ "updated": "2026-12-06T02:04:21.635Z",
  "matches": [
   {
    "team": "roma",
@@ -29,7 +29,7 @@
     }
    ],
    "articles": 4,
-   "checked": "2026-12-05T20:49:21.902Z"
+   "checked": "2026-12-06T02:04:25.915Z"
   },
   {
    "team": "roma",
@@ -40,7 +40,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-05T20:49:23.282Z"
+   "checked": "2026-12-06T02:04:27.160Z"
   },
   {
    "team": "boca",
@@ -50,41 +50,8 @@
    "away": "Boca ",
    "channels": [],
    "sources": [],
-   "articles": 1,
-   "checked": "2026-12-05T20:49:24.787Z"
-  },
-  {
-   "team": "fortitudo",
-   "id": "2584924",
-   "date": "2026-12-05T19:00:00.000Z",
-   "home": "Avellino Basket",
-   "away": "Fortitudo Pallacanestro Bologna",
-   "channels": [
-    {
-     "name": "LNP Pass",
-     "n": 2
-    }
-   ],
-   "sources": [
-    {
-     "title": "Avellino Fortitudo Bologna: scontro al vertice al PalaDelMauro per il primato in Serie A2",
-     "link": "https://www.istitutoimpariamo.it/avellino-fortitudo-bologna-scontro-al-vertice-al-paladelmauro-per-il-primato-in-serie-a2/",
-     "source": "istitutoimpariamo.it",
-     "channels": [
-      "LNP Pass"
-     ]
-    },
-    {
-     "title": "Avellino Basket-Fortitudo Bologna: dove vedere la partita in tv e streaming | LNP Serie A2 2026/27",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU0lPdGFVaU41azFaaEJFcTVQOVkyTlJmZnJhSk5reGlRcl9lckZUcTRhbGtZS1Q1MGtSbWdRTjJwS0lGOXlkeDNPNG9qMHZkVlkxalphbnpHdG9WX3B5bHVtY0pJVFJxMUlMbm5UZDdpaUplRk1jbFNKU1l0c0pVVWVNbV9oYjgyb2ljakRjOG1MT0RjY1N0S281aC0tUHZRdXYyLXZReHY2bGhwRW16WmRYM3hZbnFNVzFfanF4YnVMVWdXOXVzOVRObUtEc2FhaDhtWkNOS1M0bEJvdFJUTTRR?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass"
-     ]
-    }
-   ],
-   "articles": 8,
-   "checked": "2026-12-05T20:49:31.880Z"
+   "articles": 4,
+   "checked": "2026-12-06T02:04:30.693Z"
   },
   {
    "team": "fortitudo",
@@ -101,7 +68,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-05T20:49:32.773Z"
+   "checked": "2026-12-06T02:04:31.635Z"
   },
   {
    "team": "juvecaserta",
@@ -118,7 +85,7 @@
    ],
    "sources": [],
    "articles": 1,
-   "checked": "2026-12-05T20:49:33.849Z"
+   "checked": "2026-12-06T02:04:34.154Z"
   },
   {
    "team": "juvecaserta",
@@ -135,7 +102,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-05T20:49:34.803Z"
+   "checked": "2026-12-06T02:04:34.990Z"
   }
  ]
 }
