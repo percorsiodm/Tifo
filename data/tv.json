@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:04:21.635Z",
+ "updated": "2026-12-06T10:43:29.982Z",
  "matches": [
   {
    "team": "roma",
@@ -29,7 +29,7 @@
     }
    ],
    "articles": 4,
-   "checked": "2026-12-06T02:04:25.915Z"
+   "checked": "2026-12-06T10:43:34.600Z"
   },
   {
    "team": "roma",
@@ -40,7 +40,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-06T02:04:27.160Z"
+   "checked": "2026-12-06T10:43:35.936Z"
   },
   {
    "team": "boca",
@@ -50,8 +50,8 @@
    "away": "Boca ",
    "channels": [],
    "sources": [],
-   "articles": 4,
-   "checked": "2026-12-06T02:04:30.693Z"
+   "articles": 3,
+   "checked": "2026-12-06T10:43:39.931Z"
   },
   {
    "team": "fortitudo",
@@ -68,7 +68,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-06T02:04:31.635Z"
+   "checked": "2026-12-06T10:43:40.855Z"
   },
   {
    "team": "juvecaserta",
@@ -85,7 +85,7 @@
    ],
    "sources": [],
    "articles": 1,
-   "checked": "2026-12-06T02:04:34.154Z"
+   "checked": "2026-12-06T10:43:43.209Z"
   },
   {
    "team": "juvecaserta",
@@ -102,7 +102,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-06T02:04:34.990Z"
+   "checked": "2026-12-06T10:43:44.097Z"
   }
  ]
 }
