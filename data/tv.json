@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:43:29.982Z",
+ "updated": "2026-12-06T19:03:14.989Z",
  "matches": [
   {
    "team": "roma",
@@ -29,7 +29,7 @@
     }
    ],
    "articles": 4,
-   "checked": "2026-12-06T10:43:34.600Z"
+   "checked": "2026-12-06T19:03:21.622Z"
   },
   {
    "team": "roma",
@@ -39,8 +39,8 @@
    "away": "AS Roma",
    "channels": [],
    "sources": [],
-   "articles": 0,
-   "checked": "2026-12-06T10:43:35.936Z"
+   "articles": 1,
+   "checked": "2026-12-06T19:03:23.050Z"
   },
   {
    "team": "boca",
@@ -50,8 +50,8 @@
    "away": "Boca ",
    "channels": [],
    "sources": [],
-   "articles": 3,
-   "checked": "2026-12-06T10:43:39.931Z"
+   "articles": 4,
+   "checked": "2026-12-06T19:03:26.949Z"
   },
   {
    "team": "fortitudo",
@@ -68,14 +68,14 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-06T10:43:40.855Z"
+   "checked": "2026-12-06T19:03:28.000Z"
   },
   {
-   "team": "juvecaserta",
-   "id": "2584923",
-   "date": "2026-12-06T17:00:00.000Z",
-   "home": "Cento",
-   "away": "JuveCaserta Basket",
+   "team": "fortitudo",
+   "id": "2584940",
+   "date": "2026-12-16T19:00:00.000Z",
+   "home": "Fortitudo Pallacanestro Bologna",
+   "away": "Victoria Libertas",
    "channels": [
     {
      "name": "LNP Pass",
@@ -84,8 +84,8 @@
     }
    ],
    "sources": [],
-   "articles": 1,
-   "checked": "2026-12-06T10:43:43.209Z"
+   "articles": 0,
+   "checked": "2026-12-06T19:03:28.893Z"
   },
   {
    "team": "juvecaserta",
@@ -102,7 +102,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-06T10:43:44.097Z"
+   "checked": "2026-12-06T19:03:29.809Z"
   }
  ]
 }

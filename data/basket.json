@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:01:44.767Z",
+ "updated": "2026-12-06T19:00:26.582Z",
  "season": "2026-2027",
  "teams": {
   "fortitudo": {
@@ -776,15 +776,16 @@
      "date": "2026-12-06T17:00:00.000Z",
      "round": "13",
      "league": "Italian Serie A2",
-     "status": "NS",
+     "status": "FT",
      "homeId": "148269",
      "awayId": "137311",
      "home": "Cento",
      "away": "JuveCaserta Basket",
-     "homeScore": "",
-     "awayScore": "",
+     "homeScore": "70",
+     "awayScore": "82",
      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/dgtrfo1713952754.png",
-     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/owdu5w1792763651.png"
+     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/owdu5w1792763651.png",
+     "stats": []
     },
     {
      "id": "2584930",
