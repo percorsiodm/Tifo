@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:25:29.428Z",
+ "updated": "2026-12-07T10:14:25.684Z",
  "matches": [
   {
    "team": "roma",
@@ -29,7 +29,7 @@
     }
    ],
    "articles": 4,
-   "checked": "2026-12-07T01:25:33.714Z"
+   "checked": "2026-12-07T10:14:29.294Z"
   },
   {
    "team": "roma",
@@ -37,21 +37,29 @@
    "date": "2026-12-13T11:30Z",
    "home": "Lazio",
    "away": "AS Roma",
-   "channels": [],
-   "sources": [],
-   "articles": 1,
-   "checked": "2026-12-07T01:25:35.160Z"
-  },
-  {
-   "team": "boca",
-   "id": "401937487",
-   "date": "2026-12-07T01:00Z",
-   "home": "Rosario Central",
-   "away": "Boca ",
-   "channels": [],
-   "sources": [],
-   "articles": 4,
-   "checked": "2026-12-07T01:25:38.639Z"
+   "channels": [
+    {
+     "name": "DAZN",
+     "n": 1
+    },
+    {
+     "name": "Prime Video",
+     "n": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Serie A | Lazio-Roma, dove vedere la partita in tv e in streaming",
+     "link": "https://www.lalaziosiamonoi.it/news/serie-lazio-roma-vedere-partita-tv-streaming-256787",
+     "source": "La Lazio Siamo Noi",
+     "channels": [
+      "DAZN",
+      "Prime Video"
+     ]
+    }
+   ],
+   "articles": 2,
+   "checked": "2026-12-07T10:14:31.218Z"
   },
   {
    "team": "fortitudo",
@@ -68,7 +76,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-07T01:25:39.586Z"
+   "checked": "2026-12-07T10:14:32.141Z"
   },
   {
    "team": "fortitudo",
@@ -85,7 +93,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-07T01:25:40.593Z"
+   "checked": "2026-12-07T10:14:32.935Z"
   },
   {
    "team": "juvecaserta",
@@ -102,7 +110,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-07T01:25:41.433Z"
+   "checked": "2026-12-07T10:14:33.834Z"
   },
   {
    "team": "juvecaserta",
@@ -119,7 +127,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-07T01:25:42.531Z"
+   "checked": "2026-12-07T10:14:34.688Z"
   }
  ]
 }
