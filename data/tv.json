@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:03:14.989Z",
+ "updated": "2026-12-07T01:25:29.428Z",
  "matches": [
   {
    "team": "roma",
@@ -29,7 +29,7 @@
     }
    ],
    "articles": 4,
-   "checked": "2026-12-06T19:03:21.622Z"
+   "checked": "2026-12-07T01:25:33.714Z"
   },
   {
    "team": "roma",
@@ -40,7 +40,7 @@
    "channels": [],
    "sources": [],
    "articles": 1,
-   "checked": "2026-12-06T19:03:23.050Z"
+   "checked": "2026-12-07T01:25:35.160Z"
   },
   {
    "team": "boca",
@@ -51,7 +51,7 @@
    "channels": [],
    "sources": [],
    "articles": 4,
-   "checked": "2026-12-06T19:03:26.949Z"
+   "checked": "2026-12-07T01:25:38.639Z"
   },
   {
    "team": "fortitudo",
@@ -68,7 +68,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-06T19:03:28.000Z"
+   "checked": "2026-12-07T01:25:39.586Z"
   },
   {
    "team": "fortitudo",
@@ -85,7 +85,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-06T19:03:28.893Z"
+   "checked": "2026-12-07T01:25:40.593Z"
   },
   {
    "team": "juvecaserta",
@@ -102,7 +102,24 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-06T19:03:29.809Z"
+   "checked": "2026-12-07T01:25:41.433Z"
+  },
+  {
+   "team": "juvecaserta",
+   "id": "2584934",
+   "date": "2026-12-16T20:00:00.000Z",
+   "home": "Vigevano",
+   "away": "JuveCaserta Basket",
+   "channels": [
+    {
+     "name": "LNP Pass",
+     "n": 0,
+     "always": true
+    }
+   ],
+   "sources": [],
+   "articles": 0,
+   "checked": "2026-12-07T01:25:42.531Z"
   }
  ]
 }
