@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-08T21:45:16.868Z",
+ "updated": "2026-12-09T06:24:33.466Z",
  "matches": [
-  {
-   "team": "roma",
-   "id": "401915288",
-   "date": "2026-12-08T20:00Z",
-   "home": "AS Roma",
-   "away": "Sporting",
-   "channels": [
-    {
-     "name": "Sky Sport",
-     "n": 3
-    },
-    {
-     "name": "NOW",
-     "n": 3
-    }
-   ],
-   "sources": [
-    {
-     "title": "ROMA-SPORTING CP: dove vederla in tv, le probabili formazioni e le quote",
-     "link": "https://laroma24.it/coppe-europee-coppe-europee/roma-sporting-cp-dove-vederla-in-tv-le-probabili-formazioni-e-le-quote",
-     "source": "LaRoma24.it",
-     "channels": [
-      "Sky Sport",
-      "NOW"
-     ]
-    },
-    {
-     "title": "Champions League, Roma-Sporting CP: dove vedere la partita, probabili formazioni e quote",
-     "link": "https://www.diretta.it/news/calcio-champions-league-champions-league-roma-sporting-cp-dove-vedere-la-partita-probabili-formazioni-e-quote/UXsiU7Ib/",
-     "source": "Diretta.it",
-     "channels": [
-      "Sky Sport",
-      "NOW"
-     ]
-    },
-    {
-     "title": "Roma-Sporting CP: le ultime notizie sulle formazioni e gli indisponibili",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTdaQ2wzT1BpLUN3RGkxckQ2WXZ1bjlCelFkNmpkdUJCbXBJbk9tR1BkbnJPRG16d1M2NHRUaG9ZU0ZjMmIwaWMzdlFaX3lDREMwZFJfY0ZyaTBGODFuQ3RrYWdzYlBSc2NFNldtV3Jxb0tuZVNLNUxlUFgxQWJuZmtlMEl4ZGxHRmZudg?oc=5",
-     "source": "Goal.com",
-     "channels": [
-      "Sky Sport",
-      "NOW"
-     ]
-    }
-   ],
-   "articles": 8,
-   "checked": "2026-12-08T21:45:25.785Z"
-  },
   {
    "team": "roma",
    "id": "401875007",
@@ -68,7 +20,7 @@
    "sources": [
     {
      "title": "Serie A | Lazio-Roma, dove vedere il derby in tv e in streaming",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeXJOXzZrTE44SmNTemVNUHRpSk11T0xOWnFmQUt1OEVwTVJHZWkwUXR6SEdMTWpBb0Eyd0Z1MUU5N1FQdEQyZDhRejhBZElmWllhSms1ZFk3OUNaM3NNSVB1ZjU0SFFoelVqQ1diNHVYdi1iRU1lMXg5aWlGVU5WNDk5Wmc0eGVZSW5JTlVnYUpIUTA2?oc=5",
+     "link": "https://www.lalaziosiamonoi.it/news/serie-lazio-roma-dove-vedere-derby-tv-streaming-256787",
      "source": "La Lazio Siamo Noi",
      "channels": [
       "DAZN",
@@ -77,7 +29,7 @@
     }
    ],
    "articles": 2,
-   "checked": "2026-12-08T21:45:28.861Z"
+   "checked": "2026-12-09T06:24:35.951Z"
   },
   {
    "team": "fortitudo",
@@ -94,7 +46,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-08T21:45:29.963Z"
+   "checked": "2026-12-09T06:24:37.083Z"
   },
   {
    "team": "fortitudo",
@@ -111,7 +63,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-08T21:45:30.818Z"
+   "checked": "2026-12-09T06:24:38.064Z"
   },
   {
    "team": "juvecaserta",
@@ -128,7 +80,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-08T21:45:31.790Z"
+   "checked": "2026-12-09T06:24:38.932Z"
   },
   {
    "team": "juvecaserta",
@@ -145,7 +97,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-08T21:45:32.780Z"
+   "checked": "2026-12-09T06:24:39.919Z"
   }
  ]
 }

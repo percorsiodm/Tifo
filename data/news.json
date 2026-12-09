@@ -1,26 +1,145 @@
 {
- "updated": "2026-12-08T21:42:30.057Z",
+ "updated": "2026-12-09T06:21:46.895Z",
  "teams": {
   "roma": [
    {
-    "title": "LIVE Roma-Sporting 0-0: ammonito Malen per simulazione. Partita molto spezzettata, si gioca poco",
+    "title": "Roma Sporting, la caccia al portoghese costa cara ai tifosi giallorossi: 77 daspo urgenti",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNTWp2TkR6V2NIWXRYUHlNaUtKQUpiSXBpcXV2RERjLWJhVjlmamMteDdZWmxfck84NXFyM2VZYkQwNTY5T2xfZHJGeFJna1ZfZjBZZUdPQVJGbnNuUlFpWl94aGNTZTBYOUk3OFhwYTNPb01ZUEE?oc=5",
+    "source": "RomaToday",
+    "date": "2026-12-09T05:45:18.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Le pagelle di Roma-Sporting 0-0: Mario mostra il grugno",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWhJUkVyblRaZHE4S3dfUmtNanEzZjNmdUtYNlZUNzBfczFITWxXNXNwQnJ5bF8wVlRBTTdNd1I2TGFSdnVtREFPbHhuQ1k5SThhdlMzV0VUemlFSEo4R0tyU1gxc011MHdXR19PQ00yVzYyc0ltNTZVNmNpaGxieUsydjRQWFR5REhJSUNsbGh0S1ZOeVF1WlUtZFNfSF9hVFJv?oc=5",
+    "source": "IlRomanista.eu",
+    "date": "2026-12-09T05:30:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Il Napoli sprinta, la Roma no, Inter tra le prime 8 se vince stasera: gli scenari delle italiane",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNU3BvX2o3YjBieUwzMGZsNmVCS0I0TjczRnppdVdiY0hwTHY3SVI3Z2RtMGJGRnduNEVTalhnaTBEd2xPeEFsQmFHM2M2eWZYRzYzTWRIbG9mX1NLc2xCUW5kTXJPb1JfQUdBRkhmVnBkYXRjU0M2aTg4RVF0TXp2NlRFeU5IQUVlSllhRGZXRGsxZU4zOXpYakt0NEFqSDUwMUVQRzhfMG9NN0Y1S0JYWUNXNEhmM0x2YWI2cnQxNVROOE5VUzdlUjAyc1pGYzRvaXNjWnVNS1lxWGZN0gHiAUFVX3lxTE4teWhUeTZaeWpBOE8tSTVBVkF2bi01Y1dmRUhFUHpiTWhhdEVXV1RzYnl2U2NCT2pOcDNLLUZPbWFZTFRYVXJqWWpoZ3kxa1NuSU5XY1ZQbzJkUXd3U3ZCMHdjVU1ZdFJ5VlZtZml5Q3pmWmRPM0MyODNOai0xdVVJWEJWallyX1NFQUpwZ2pUME1CWHppY1pndWdrTjBkbnpZcHVzWUgzMU5ORURUcm1rZVhXc3NOd184VGFVOGJEeUozOGVPY2hTOEROYzVDazFhSFc2Qy1nSHcyVkNpSjd6WVE?oc=5",
+    "source": "La Gazzetta dello Sport",
+    "date": "2026-12-09T01:19:42.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "AS Roma 0-0 Sporting CP: pareggio senza gol in Champions",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQam14VVQxSTNoSHNJQzJQNUZpbzVSZUtzQnhZLVpyajg1TmNIMTRwd1ZMcW1TamdYdkJESENIeHV6OHhyM3c0X0tQMlRhQ0lLZmN2ZUhMMEZ1OFRLbHYzNjlWc0xzNDNnZ1RXZnZOcXYxLTNMVXdYdko3Y1hxdXlfa05xakE2WWR5MW9hclFCZC10UGwzTE85VE16bTFaaHA2OUJJ?oc=5",
+    "source": "Tu Futbolero",
+    "date": "2026-12-08T23:31:24.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Roma-Sporting CP, Gasperini in conferenza stampa: ”Gli arbitraggi in Europa vanno a discapito della continuità. Dybala e Soulé o non giocano insieme oppure…”",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9WWWJ2UUxjR1pYbGg2Vk4xLThzcHI0WFZHOXJwWGQwcTY3clJQMFNpREh3cUtRRlFVSEQw?oc=5",
+    "source": "Howl.Link",
+    "date": "2026-12-08T23:08:28.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Roma-Sporting, le pagelle: N'Dicka domina nei duelli, (6,5). Luis Guilherme stecca, 5",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRkZkQmFVSW1nR1VaSUJRUDdhT2VnbmF6b3lhS1J1NVhRMVRsbV8xelZ6TjQ4a1M3SzN6ZmhHdXRGaHhaaGtyRGtGNVFZaUZCa3UtaHFNYkFSX1FZaTV3dGRTcWZkSDFyNjFCTnRLMEhwNC1URVoxZ2VNR0gtWEczQXpKWUtmejY3S29lWXNvZFpvcFBhRWtrWXh6bjbSAaIBQVVfeXFMTmlabC1oYzFDdTdOd25iNTItMDRrNlliaXQtZDFiRTdCNDgzUkRvY3JmMWNNc08wekpSeGR2UHBDd3FsZjZ0WkdLeVBVdWtoMXVtVW5ERE5kLVEyNXpId3BkX3M3QmQwMnhhNnQ3TXVaZDJ0anhiaXYyNWM4Snk2NWY4elU3TC1GTFNFZ0kzM181UTVQYno3cm5RR3M5SC0yTmdR?oc=5",
+    "source": "La Gazzetta dello Sport",
+    "date": "2026-12-08T22:58:20.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Le parole di Gasperini dopo Roma-Sporting CP",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSWg1aUVveU5VNEtTeFlwdWxfVWN5eHF6aTlwZE1uSnZfWGh0Y1BCdjRsZ0JiNzd2eTZYWEhFRTUxaVR6YlRUUWRLUUV3bTVnYzk0UmgtbFktVmVwbEtUUUVRLTJ0SXViODVzUWhPLWh3N0ZqMzc4eEhLa1JjelVHNkRzcXUtZ2s4X1BZUg?oc=5",
+    "source": "AS Roma",
+    "date": "2026-12-08T22:57:32.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Florenzi ritrova Fonseca: \"Rapporto turbolento alla Roma, ma ci siamo chiariti\"",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd19WYWdRS3lZdE1wNXMyaWxqM0t6OFVVcVNrY0dNeTNKVGMzM2k3TTBxejFXME9Nb01fajh5Y3Q3YURXSXVZb1dCQTRBMjlvTnp5NkpSaXIwbUI4UUtXdFpobjMySUNsenBMenRyMDY3Q1h5TDIwdDFQRzdPVGQtRmZWNXg2dVlxZ0lVbXNVS1JfSTFENTNVTmU1WHl0QW5rdkdHRW05anJBTVFGS1dEWVJVV044SDB1Y243MFIxOA?oc=5",
+    "source": "IlRomanista.eu",
+    "date": "2026-12-08T22:47:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Il Napoli vince senza sorrisi in Champions, la Roma pareggia contro lo Sporting",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYVFMa3F0S0RsS1BGVzh1MXI3N1JockZEc3JPeEN5NzEtN3hjbldtRWFSWXZpQWFEUEduQXR5eGlZbmJkdGZIZGZ5OTIyT294QlNRR21DNjY1bkFhQTVrcVJ6QUR6SlRUZ3llNnYzLW9qMHRMbTZmVEcxZmxEN2FyZ1Bn?oc=5",
+    "source": "VAVEL Italia",
+    "date": "2026-12-08T22:34:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Roma-Sporting 0-0, le pagelle: Svilar (7) ci mette i guantoni, Dybala (5) spento, Lulli (6) coraggioso, Suarez (6,5)",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWV9CMGxiaEVuLXhZcHRxUHJFR3pmbmlVY0JiTWVYck9iNlc1YlppSG5BUC1vMFVXdTNQQ0JhM1J2eHYyUnNhUTZxQmJkMnRrYi1OUFllVDdZd3liTXBQNXdvekw4OGc2RWhSOUlNSG1INm9jQVVrR3VsV3gwMGV0amZwbHNLcU5BMktvclRobllrVWZtYmhONkQxcHNtRThzTWZxNDZpZXFWNzFzdUI0Ym4yUlJmQkxsSFHSAb8BQVVfeXFMT1VMcUhHck9SM2NDcmVrX2xpZFBQcE93eGRMdE9JeHhYMU41N1BmNUhfbkRxc1FtVTlDM0JvMHlLQ0I4RXNuenNza0E0Tnl5LUN1V09BamtTd0RuWl9Ka08yQlZ2WXozS3JacTVZdWVYSV96T1haVFg3TDkzVHBuZ2ZaVzJWRWNIazZORXBFeV9WX1k3Tlpia2JHZHNFMXFKOUIzLWhCY1RKZURjeG05QkVvYnBVTnh5VnVqVVNITXc?oc=5",
+    "source": "Il Messaggero",
+    "date": "2026-12-08T22:26:53.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Champions League, la Roma non punge e rischia grosso: con lo Sporting Lisbona finisce 0-0",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSm9hVU9XSTl5Z0xqbWNfTUUxTkVYLThUWENrZ0MyRkZhNm5lWHlrbzhYdF8xNTN0dFo3YlpFajZHRHhDSmJLcDhub08yYmhrZUU3MHU1RUxJOFEwanREVi1nMllLWml5Q2JSeWRFcjFOU0tlV1lHdGNnN2FSX0h0ZHNGUzJzaEVValdjaU1UMVg5eHdYOFNScl9nRkRJY2FIdEdaWTQ4M3ZTV3h4OW1DYks1WEwyY3A1WWZTSmlqVQ?oc=5",
+    "source": "RomaLife24",
+    "date": "2026-12-08T22:19:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Roma, Gasperini: \"Contro lo Sporting abbiamo fatto meglio nella ripresa, ma non era facile\"",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWpaOGxUZXV6cXBlby1HQUw5RmstLVh1eDVobGdqaUx6TXJxdXJBajFqQ1p2R2FCOFAwSWNyYmJsRGZsZU1haVJWdUdqNmlVNDctSEhBRnNSUHFqTkxKNVN6eEFpd2dyTVdDRWU3NzJ0N3hWVG9IQTN5U0NTLWJwaGdoOHIxMGRJeFNvLWdYalNwdS12V2VsVG1kekVmWU5LVGZJSU5Pelg4dnBMQkdodmZUMXlkTkdDUllHRHlB?oc=5",
+    "source": "RomaLife24",
+    "date": "2026-12-08T22:19:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "I voti di Roma-Sporting 0-0: Hermoso e Ndicka annullano gli attaccanti avversari",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeU1aYm5YeDZJSmFYT2x3M0xWU3FwbEp4UVRqbm1VLVR2WThTalJCYVFXNk02cU5QUm1ZbTM3Y1NfYktxaHNJSkE2ZV9uelNEbzJ1MmJkSDQtTVhHOTBFRmNtSmFVVURYUkRwQlh5WFFWNDhhRzhCODQ2bWQ0VlRsdmlWSFNwREpTcERuVDhYMUw4NEdkNlMzdkVkTmxTWFlvVUxzUkRzQkJWZHJ6bUdiTGgxM2pqN2hRZDRJVkxuMzRQSk1O?oc=5",
+    "source": "IlRomanista.eu",
+    "date": "2026-12-08T22:16:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "La Roma non si sblocca: 0-0 con lo Sporting e playoff tutti da conquistare",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWGJBU2dtUTNxd1FmdGJKTE5XbVdESklMTXFPN3dRTy1YUjF0SEFBYVYwRjFZX0xNWGRCQVJHWlIyd0p4SU1xckNuVlNDVDZuRlM4TnlZM0VxNHNSYmdYOFB6cV8yN0ZpMUpSb0pXVW0zWFgtWUZzekZJVzNoSG1xUklDTGpZOGF5Q0hsNHJiOE4?oc=5",
+    "source": "Football-Magazine.it",
+    "date": "2026-12-08T22:15:43.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Roma-Sporting Lisbona, le pagelle: Dybala delude, Balerdi lotta",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOFJFaG1JTHZVVno1MVozQU5QVnJjYW1aN3FaSmNyaExrWHMxVl8wM21pOFNvYVl0QVlvUFBoRms4SkZva2J1VlVNOVU1SWcwSGhHZlJfY2NHbXZWdUhCWXJRSzRxN21jMGs3bEFhY0s4SkpEcEptZ1dBYVE3UDEwRUZBc01QeC1YRmJZSk1SU3pOZXN5TkdrWg?oc=5",
+    "source": "RomaToday",
+    "date": "2026-12-08T22:04:23.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Con lo Sporting finisce 0-0: Roma a secco per due gare di fila, l'ultima volta un anno fa",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVnBMWC1zSjVXSm9iRnVEajJGWDk5ZDBDbUFQMTg3aG1jTlFXNm12Nm5aQmpwTHZzUFZQa1pKd2FoOGlZSnM0ZFdTV0l2WFFUck9WR2tiU1gzSjhpRmRTa3h5TjFQMFVOZnJybmZJMXl5T01kUzZKNkYtQ1VGb0wtWUxuVzBUVEdKTFVTRHdFM0hDTG14WjRuaUNzZHEyRWR2MUltWk43Z2dFT3BXWWx0WXhBZXZnY1BleXYwSXRXaWpmMnlidWtTS0NzaVlsZw?oc=5",
+    "source": "IlRomanista.eu",
+    "date": "2026-12-08T22:04:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Roma, tutto qua? Lo Sporting fa muro, Gasp non sfonda. Ed è fuori dalla zona playoff",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZDYzenRSWWs4V3RmeVVmTWotbVpneHN6a291ZkZGN1V3aUV1NC1xQVc2bmszSl9hSXFSZ3VDbWEzc0wyWno3UmI5a2ItNWx1NVk4cFYyUHFRR2ZNUW9jc2E3bGRJbGhJQlRHS0pMY2NpMlpxYnE5ay1ZemxDQy1iMFAzYVhjRmx6cjVQM21uWDV0TmpKNEh0X0F4d0ZCX0hxb0taS2tGRy1mbXd0Z08zUjNwVm9MT1Q2a1FKZHgwZS16VmJpaE5RMW1lZ3JUQmNYcjdz0gHYAUFVX3lxTE9mNnE0MUFlX0QxT0xHZ2xfVXl0bjZGSE56WXZKVWVJOGlRWGZ4VlNxZFZQMWV6TjlBVnpfaE13N3Q0am5aTWlnT3d6cjNYVU1zTDVTY0xzbk5BbVNZSWlEaGc3cmU2bXhFRXBodFQzcUN0c1lXX01uZmxYNmF4T2NBU0lDS1A4alVWak5ucHBJOC1ScDdPd1JCWE83TDY4MGdVajZ1NjMyMWpFNFhXVVU5X3h2N2J5VzB1dWxpWnBnZzNnSU11QjJLRTJkQ0stbVFVUVdILVNYUw?oc=5",
     "source": "La Gazzetta dello Sport",
-    "date": "2026-12-08T21:40:18.000Z",
+    "date": "2026-12-08T22:03:12.000Z",
     "lang": "it"
    },
    {
-    "title": "Roma, 77 Daspo per gli ultras romanisti bloccati con materiale offensivo",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSGlSeUNfamlad0drX1hVdDl3NFNFREVUTVdjOUNEdHZvMWs1a3lJblNlRGxEZjR1VEo1Y3N4NVNqWWdHNG9wN2Z6NkJkQ09GQUlpbVM5dmgyckZWX1I1c3E3bXNRazRsREM5QXM0X1J0clpBTGk5bFpnV19mOXhaZEdFUQ?oc=5",
-    "source": "Telegolfo",
-    "date": "2026-12-08T19:44:35.000Z",
+    "title": "Dybala e Malen non sfondano, solo un pari per la Roma con lo Sporting",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNlgtT3otczc5dFgxaXY3bTJLakZ4MEtsUG9HcG1YS1lPYXh2NVBRWndGUGktWWx6Z1ExRkFDVWhoMFpQWmp1WkpZZUVfdnJpemRYMVg3MXhzMVpjQk5GLXdzckZFdTlIYWY4ZFllZWR5Y0x4VVlVUlZyY3hVYmNDV1JMRE5MUTV0SWoyZjNla3FJZXRFTmZtem5aeWlTLXZnOHZiYTRndmE4V3RfRGhyY1p4RjhFUi1PWk9aZk9tUEhtWnljN2dJa0FpX1lrVzZrb0t0bll3V1dxNThPckHSAeABQVVfeXFMUFd4U1RCVkVVSnZtSUpCVXlEdW9QY1JTM0xTWmtXbnF6THZwQzdHaTIyamcxY2Q1RlZrMS10MVlNRHhXLUE4dVJkTjF2elA5SjBSRVVfU3BqNzFJTS1QNjVNSFZVdkhuT1BHVldaeXVFek5uRDlhVkpaY2VqNW45STlyTDc3VFVQMUxHWjBZMDdYYXM1bElUQkZmVXU5aG9iRmh2U3Y4ZGV3d2JvT1Z2amRZQXQ4c0x1VDBuZ2NBaENBWUU3UFY3ZGhaRWVQNEkxN0lMdjd0MU11eWxySHp4cUE?oc=5",
+    "source": "Tuttosport",
+    "date": "2026-12-08T21:59:02.000Z",
     "lang": "it"
    },
    {
-    "title": "Dybala fuori dalla Roma contro lo Sporting: Malen guida l'attacco",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1Q2VlN2MDFfeFdYSEJfUnRsWTRzZWozTUxtQXBUbVZyUWlJWW5oWXBDSGpBY0RINjl1d1BwZU05a19aYi1LUXhFVVhoLU1QVmEyYjZ5MzlteHJfaGdqQWVpNWpiX0xkVEdPRGs0Y1MtV3hPX0d1b2M0QnI5aDRYVFhaWmhYYy0zZHhpWnB0RE5SU2l2Y0F1Z3h0bGctdlI0M0Q2Yw?oc=5",
-    "source": "Tu Futbolero",
-    "date": "2026-12-08T19:35:01.000Z",
+    "title": "FOTO - Anche Paredes fa il tifo per la Roma: lo scatto durante la gara con lo Sporting",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTG44MURKa0ZmSmxTRk04Wjl1M2ZnR3QyOFk0QkhzMmRlZjY3N2tlVVpyZnNEZFJWTWJGMklhb040aGVCT0xISFFERWRXMzBrUi1vVHZ3U1FmQ2xrVjhFWFdqZHlMYjN4c3JaTmhJTmJyNnhVODZrd0NQajdHd1U5X2g1Nm1ncS1XTjRvVFVDQzdKTXhXZ3dYMjhEWUNIdGZvTVlvOVRwNWJ5UTlaTHZ5ekQ2UVVqWDVEUllvc1p4aE51QS0xUzVZUFRn?oc=5",
+    "source": "IlRomanista.eu",
+    "date": "2026-12-08T21:16:41.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Champions League, la Roma ospita lo Sporting Lisbona: in palio punti per la zona play off (ore 21)",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXFma1czblJaSDlKZzFPYWZjUlh5RkkzQUsxc1J5OERkaU0yb0NleFNwZ2VkSDVlUWNFX1VVSFpWV0NoaHJCYXNDWld3cmhZNGV5bzNycjJlUVhVVHJVUXlGeFR6YWstMWl3elFHWWlaUWN2Q251SG9EaGNGemVxSFdnMlZLMk56R2pXTk1ZZkg0S051RzFia2lyWGxSTlhEZUNnTkgzLU55QTFyYVlIbWdqSXRmXzBFeEgzTWVBcjJkNHZIZUpzZQ?oc=5",
+    "source": "RomaLife24",
+    "date": "2026-12-08T19:31:48.000Z",
     "lang": "it"
    },
    {
@@ -28,6 +147,20 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS2dIUFRKYnBtTEtFZ2lwUlE5cm9pWUZsSjlyaHVuT3JmR2pieXN3c2Y1RFRSYnI5TEZzN3ZZYWdpSEZNQlZ3VVh1MFJHQkoxdHFGQXpkY2o2Vy1CeXpfdGc2MGs4WllyRGRaX25TVGljNmRaVXNNaTE0QmFSQkFxLWh0cXJvMEdBWm5TLWVSMk1QY0p6aF9SYXl3?oc=5",
     "source": "Abitare A Roma",
     "date": "2026-12-08T19:25:28.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "LIVE - Roma-Sporting 0-0: finisce in parità all'Olimpico",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVC12X1V3Q2VpUm5vckg1am56SHNXa243YWVHektKY1dsUGdsMEc2d2RHS0JxTDdGNEdFYU9pcHNmM3k1dmtsZDRDLTlaa2gwQVRMUThkTDUwSXBubG0zMGxFM1hJVlJQcmhadWNidGNHdFZidUs3THMyTjRqNjBRZUNNMWYxVFJVbGI2aGZhdHBJemhTaEJnY0MyTTVjdzZtX3QyRHZpWjc2dw?oc=5",
+    "source": "IlRomanista.eu",
+    "date": "2026-12-08T18:55:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Domani sciopero e flash mob dei giornalisti dell’AS Roma. Stampa Romana e Fnsi con i colleghi",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMmxyR2YybFkwU05ody1GS3NyVUxVR1JWODdHRkJGR0VrWU85aThuWlJXTmRuVUJ0MnRCZTI5TlA0WmlSWGd5X1pHelN5NDhpMjZnZlpVVUlKa2V1NFdkakNnYkdia1NlVWd6amFrVEhEMS1tTFBBM2E3WnhwTDJxeG1SSGZVQTFsMUZwbjBzbE10S3BBcDNKeENvUFJYYWZFeHh3c2ZjWDRfUWJGY2JBVV9sclRmREtDaTFDb24zU016clg3ZXc?oc=5",
+    "source": "Stampa Romana",
+    "date": "2026-12-08T18:00:06.000Z",
     "lang": "it"
    },
    {
@@ -66,13 +199,6 @@
     "lang": "it"
    },
    {
-    "title": "Domani sciopero e flash mob dei giornalisti dell’AS Roma. Stampa Romana e Fnsi con i colleghi",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMmxyR2YybFkwU05ody1GS3NyVUxVR1JWODdHRkJGR0VrWU85aThuWlJXTmRuVUJ0MnRCZTI5TlA0WmlSWGd5X1pHelN5NDhpMjZnZlpVVUlKa2V1NFdkakNnYkdia1NlVWd6amFrVEhEMS1tTFBBM2E3WnhwTDJxeG1SSGZVQTFsMUZwbjBzbE10S3BBcDNKeENvUFJYYWZFeHh3c2ZjWDRfUWJGY2JBVV9sclRmREtDaTFDb24zU016clg3ZXc?oc=5",
-    "source": "Stampa Romana",
-    "date": "2026-12-08T16:55:18.000Z",
-    "lang": "it"
-   },
-   {
     "title": "Uefa Youth League: la Roma vince con Paratici, Napoli ko con il Brugge",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXplWFUtRlc5c2dSWVR3cEI1emJTOEZxUjllNHM4Z004M2NuUkRINDZ5WTJqVE5iSWpJV3FzYmVjODNIYWlWcWd1d1ExNi03R1lINXBTdGxhZWdRUWVnSHJrRTlLLWtaMXlHZzR4VU9fdHVsckU5TjV2dFM0RzNtVU5XQ2ZmSjlyOW1LZ1Bva093UjZNWnlRdkh4MEt5ajBYX3c?oc=5",
     "source": "Sky Sport",
@@ -85,352 +211,233 @@
     "source": "Il Fatto Quotidiano",
     "date": "2026-12-08T16:15:51.000Z",
     "lang": "it"
-   },
-   {
-    "title": "Youth League: la Roma batte anche lo Sporting, Napoli eliminato",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOb0s1TkpVY29oTGtyUGg4MzhXdW1zZW5Scy1sWDYyYjBTaDRhNjY2RWliTzN4bS1YdkxRYVRVcjhPSUp1TUtJYTRNM21Ea0FaZzdneTZWcV9vb1VXTWl5YlkxdUpCeVEwN1JaeUZkU3UyamJUcXUwekZOQ2w2TTloeUVWUEUwMEdNNGJZUzlLZ2dKNGtBdTIxdkFqQmVCUTUzR0dtYzU1MFF5Znl6RTZCbzJEMV90Vlg0MER2RXM5emRKcjRCVU5QUS1rdHhxN0tfanNXdktUNzlzTk43RlFwNm9PTGNKSmFBRjJ1Sm5xUdIB8gFBVV95cUxQTUFwY3hLZk1tU1BVWm5tTEs0emh4ZTNHX3hsRXhHZFYxRmk2amI2M0t3Vml0UjA2enNyT3draVdvZDNuQ0lVTjV5T05WREE5eU9URlV4Z2ZFV3lQTElnZlNzVU5yaTBVQTFQbUlnc1M0b2c5UXMtLVpiWGN4WmpyWnJhaWtaU2haQ2ZJYVFRdXk2Ri11N25VMzROYmtvbFZMQndQSS1jZ3BVTGJGb2tONEEzS1ZESVF1MDhBT1c5dTBCUWVhc1hCbjdUZmNNNVlnM1pDNDdDeE9KN3FTdnNjNm11VlR2SDR4VnpkOHdEUTdRZw?oc=5",
-    "source": "Corriere dello Sport",
-    "date": "2026-12-08T15:35:13.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "PAGELLE ROMA - SPORTING! Paratici non smette di segnare, Falcetta illumina. Vasta con personalità",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSEJGMDFFcVUzblRTZ3JLNFIyTVZQYVJqVUFBdU8zWVJvYW9DOUg0LVlIQUQ3NnNROGk4TjZBWW5mV3pRUmd3VFE5UWVGYy0yNTFXRGVvX1VBQ01ZbXJodldULW9TNE14ME40Z3dmSGxpQmtJR1hGZng0cnBVTVJBTjBxV2FobmFXM1pQeUZWWUNXeVQyTzVaTjczQ2hIS1plYmNtOTVlWlhCQ2JFdW0ydUNDNmJrbTUwQm1lakY4NTBSNnVtLVV5SDhWQWhEeWFUdEljcXBQcGU2NGZVMjQ1QXhZeXdrVURrSkNNNmYtSzI?oc=5",
-    "source": "Gazzetta Regionale",
-    "date": "2026-12-08T15:16:00.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "UEFA Champions League: AS Roma - Sporting Lisbona - Tana dei Lupi - Forum | Seite 1",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZHhBOTBLSVVWLVRVaGJyZEphWE8zVEJobFo3YUJmbWcwU0Jja25ET1VveE9LUWkybUwzd3RGMmZwOGNPUWNWZjRpcmZwWUpLNTVvamt2MzY2RjZWaEV4YmNGbWkxWjRmc1NpLWFER1UyYkUzRkQ1TXJFLXBnSFozVk5ZaU00QVhWbmVoSVpuSTF6b1ZWY29sVXo0cnJLSTlZTHpjUllKVW1ldw?oc=5",
-    "source": "Transfermarkt",
-    "date": "2026-12-08T14:59:00.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "Roma, il sogno europeo continua: Falcetta e Paratici stendono lo Sporting",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVlE5cGZPNktQR2ZiUEgtTms2eHRuTFhiMDNrQi05azg4Y05zYjB6S3loR2RXQU0wRnhWN2J0a1o0aHg3dWJCeC1mYVEzMjllNkdMR0UxSUhIWGM1TGdTVzlfZmlkb0YtdGZHb1ZYV2UwQjU2aDZmcEY4LTY5V3BneDVTRVRkUHRCaFJGTDIybk14a2puelFPMnB1cVg3SkZQMVQtczNmendPQ0lTLU13eG9RMXNTT3Z1dTdMb3NFOWw2RzZXc1czTktlbVotN2hjQVpRSA?oc=5",
-    "source": "Gazzetta Regionale",
-    "date": "2026-12-08T14:56:00.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "Falcetta incanta, Paratici chiude: la Roma batte lo Sporting (2-0) e vola ai sedicesimi di Youth League",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdEg4SGxnSUcxUjJfcWdtcTBoUWFHQjlCekNLaHgzNE1QYWZEREprS0xaa0JVQm1wZ0pJcXpYOGI5dXRUMXNvb0FscGtIa19XSXZpOC0wcjFERXFoZVBjcWJrNHdwNnRfRjVaNndvNG5yUEZCSl9KNXJGSlc0QlhEanp5SFA0U2VLTDZZSm1oLXdBdVBWVTZOSnVUeVZETTdVaXpsTkE5VVhvNHdXcWJKeDJkcEF5UmZyYWlTbDdlLWs3bDZSZ3fSAcsBQVVfeXFMTlhJTnF5QzhLT3lESFVQOWhvakdfTkFsUFctTkxzODV3cW4tNTYxaVluYUNteWdnbExuakdqZUJSdVFsM3R5VUZrdE5zQTlhbXlRaVJEdkxUSUl2Qy1yN1ZHNDR3bGRBSktURTBIR1BybTRJdE5PV0VjVHVrenZsbUNsX2hNNFgxeE1Uc2RJalh6bWJBQnVOdVlBZTJJQmNfWEZKdTladndLMVlBdWJsTUtLVDVXTExLQ0lFQW1QRlB3YTJrdkEzSEpaVGs?oc=5",
-    "source": "Forzaroma.info",
-    "date": "2026-12-08T14:54:18.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "UEFA Champions League: AS Roma - Sporting Lisbona - Tana dei Lupi - Fórum | Página 1",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGpPd3lCdGpFWTFDamdKZFNYTDB3YzhDYTBEQkIzWVlPWU16a3EyYXJJSGJkeVQ3eEYwX2hpeThNZFp2R19VWHVpQnpCLUhKeWgxcU1LLWVrRTVQU29ubTBvVjJXX1BsVEhURHhiOC01YVZ6eGJ6VlFQS0lfeEZhd2ExbkpxQzBjbmtsa3l3LU9ueW5hNXVxQ2VCV1hiMWp3dmdiV3FnVVlGUQ?oc=5",
-    "source": "Transfermarkt",
-    "date": "2026-12-08T13:59:00.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "La Roma e il bilancio in rosso, cosa può succedere a gennaio? Se ne andrà un big?",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWUYxQ1VoSFh1S2Q5NG1iUTZtM3l6X3Ezb0d0QzFvaEdoTTRReUFpcjVrS3c5ZUZBUFpsSUlpYzQtRXBBMy1OMDVGS3prYjE2eWhERlluVWNjcTBVN0tMNDZ0dC0yWkc3U3ZnRFZXS1NaMnM2MlkwbE0xU0lPYzNLSWY1dmpfTDdwMjZmeGFORHVzU2p6WVBtaWJIVC0xa2VrZjl6SC1XS3VJN3pSdi1iVjB30gG3AUFVX3lxTFBjdjhwN2tsRDNvQ2NtQVF6OEdwYU9RWFhLUDhrZDhTXzBPOElPVjNraU9VdjVHaHg2S0V3Y0RUeVozcWtTTklubkdDXzRaWkx3aW56a3NXM1c4MmRQa3F1M3pUT1ZoSGZLazZPX19PMEdlVzZSemgwRWVHbUlGSkFtVkRNZ2VaMjZjclVuU3hGbUdYWFQtUjI5RVZrYVk1Ym9IWFh3bndmOWI0M2QxT09iWUxkcWdSZw?oc=5",
-    "source": "La Gazzetta dello Sport",
-    "date": "2026-12-08T13:25:56.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "I convocati giallorossi per Roma-Sporting CP",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVDFFWHp6TW15WHBXUVN1cVU5VW9sTVlMdlhNb18xdDRCUk95VG9acmtCQ3hfTDVJZEVaUUxPZWp6TFpHN19TaGVxa0dKamtuNWk4aXNfTmtBTU1LSXlqZFFuT0UzaUUwbGtPd2xaeWRZU0Y3UnBkc1Z0d25UY0JreFRlUy01ZTZQWHdYeA?oc=5",
-    "source": "AS Roma",
-    "date": "2026-12-08T12:54:14.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "Raid degli ultras dello Sporting Lisbona in centro a Roma: sassaiola contro una discoteca, ferito il titolare",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc0ZIZ3ZsbFplenhndVlyZ2ktM2VHSlYtQVluTzFibV80bUQxU095bTNZcmJWN0FlazJiV3o3U2Z2eWFwbFpQaWdzZnBMd1laazUyRTdNeVJ3bks0Ym1DbHNLTXJQVEVyd2xmU1g0bWRXeHEzU3NGOEM1SnNFTGhFWnBMdFE?oc=5",
-    "source": "RomaToday",
-    "date": "2026-12-08T12:42:00.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "8 dicembre 1929, il primo derby della storia di Roma: 97 anni fa il sigillo di Rodolfo Volk alla Rondinella",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1iT1hxb2dyZFVKbFdncjJFU3FCdmVUbTd2MGR0YXZWeE9hbVZWaDJHYVI1cHlFWXlDN0lr?oc=5",
-    "source": "Howl.Link",
-    "date": "2026-12-08T12:41:03.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "Roma-Sporting, dove vedere la partita di Champions League in tv e streaming",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTVJ5VFhSWm1wNGNuYVZ5MWRsXzFnYnhSNEJLdjlOVW8zVXZuWDBLaHF3M2EtTG02RFBja2hXT3BQSldSb2RLNFU1aUNGSC1kZzU4VklMd3Rhelc3YmM2aW1nbDB2Nld1WGhTcW1RUUxaajlNbzZpakswUHpoLXZQUENoUU04ODdvaW5Yakd2YjNYMzBaTW85TUJR?oc=5",
-    "source": "Sky Sport",
-    "date": "2026-12-08T11:30:01.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "Roma-Sporting, identificati 150 tifosi portoghesi: Daspo per 77 romanisti con bastoni e coltelli",
-    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTWNmSjN0ZFpvY0h3cWdCbEJ3ZDBOblRwX3gzUW1FRHk4RU9oY1o2blM2R290NEdBOXNlODJ6M0c5bUVCRFF6YnFxUVoteFNINjl3MkZPOHlzWWJlU2t6WFZMX0RCUEUxX01WcU5rb3FOZmJsOFI1Tk5JQ290bHVpMlBpbTlCWHZNMFYxUjVtY1oxR2k5MFgzWmJyejh1WXd0ZTFTazA4UG1iVlFoajhYLVB1ejliRUtrTnJYYW13QjFaZkJwemtVQkJPLUJHRERuNUo3MXlhc2xwNUNuTXJsVWNQa0NHdnRhY1ByU094ZGNxUVp3R185dkFxMUvSAXhBVV95cUxPOTNRaEtqUTkwM2FDVXpqR0MxMXQ0clZkUzNqM3Q0LVM2M2tfWE1mUjNVM0ZOS1k5ZXdTNk03QmdkNFNicXVUc1R6N2RmeUo5a2UtamJaSFd0NXVnRDZ1NGo3Y3gzSlJ3bF9wN3VfSENKVVlacjNlcU0?oc=5",
-    "source": "Sportmediaset",
-    "date": "2026-12-08T11:11:25.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "Roma, il rosso di bilancio spaventa: tutti i motivi per cui la società teme di dover fare presto cessioni importanti",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbU55T2dncFBnbXYxNmw3d2g5R1VfYWJuOGZvR0dOUFNYdXdkLTNyQzFXN09qaU5yVWRYTmx2bjhCTkh3ellvb2puWTlsZVJEVm1HSTJpejR0QjdubmRVS3k0T1VCRnFWQUtWN3cwNW9sazFjNE9yNkZ1WFh4eGdxdTBNOFRhYWh0UVZPRUllazd5bTlwT29TcHFKMEJNSWZHdjk3dVoyekw5OEEyTGlwVFV2TG1hWEFTWlc1dklvMGNtbGdZYWlLdWJtOHdhM0ttVzJfQl80b3dwbnBoUktRX1I2RWE0ZHphOWplS043N2tCVGlOYnh5M2tBT3JsLWFDNnc?oc=5",
-    "source": "Calciomercato",
-    "date": "2026-12-08T09:35:49.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "Champions, stasera in campo Roma e Napoli: il riscatto è d'obbligo - Botte da orbi tra ultrà di Roma e Sporting: 150 identificati",
-    "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQc3VJbUpTQzFIN0V2WmZuVFVReVl1RTJRWVVaVUw4OHhhVGRtY09FeGRKOE1YcEpzTTNDT1JiTFNvZE4yTDhsQWVuN25UbGR1Rm5EWjJoT2JDUWlUYkJEN2ZiMUZYMkZsLVNycEJpT1dadTRuSEk4Qk56YUtMRE5PV0dLRURia2ZOZXFKQUtVWExqY3BEcl83OUQ0elhkQ19NdGxCZFVfRDAtQmtiUHhyNlhnQlhvV1Y0OXJiM3NjYlh4ZHRFNHNDUVpPYTZpcGRyWXlHRzd6d28zUktUalNUaFhWaVl2UlhPSTM0OHVFcFFNZXY1S0N5SVBZZHZJVDlCMF9qY2hIWHJydWstTlJVYm1JTmZ2YndSb0lPM1J0d2VBZDBQNTIwVWZ5a0Z5LVg5bGdaenhzRW5RWVlDeUhVMmYyVEdYUnZhYWRsNkd1ajNBWmI2enkyUzRmWlNDMHpCYkg0enlSUGRyMVNXUmNNSzJoLXVtUmNleW8yUnhDc0NGUy1CeDNfTEhwQkhPaEXSAZQDQVVfeXFMUDExMEpjbHJTcmRQWDZoZ3JHTXRFMjdDYnE1bnJValJ6bjZNYUduVWlLRVEyQmdoZlg1Q1J1VDAyN01qb05PMHUtWFFqMTZJa2dTbkdETFc0SjJxTmJyVGE5Rm50Y3YwWndRTEZfUmlPdjdyVW9oazhWR212Z08zZHpPUXItZFRTZ0lGOHVmZldScEl1cXBKb01OWnFiamdXdFhhRnNVbjluYUtQQU9NLUFDd3JpZ2lnRG9DaTA5QkNGa2E5ajJqWl8wdXhyU0hsVTBxY21lVm5qZFVfbWNSYUljSDZ0Y3dCb2pHbjBxcEVDeW0tRm1PTHQ5aVY3YW9jTE1ESlRPOTA4dmZSdHNDR2o3NVFmYjhqblNhM2RUY3JCbzFZbGhIU2VwMVE3aTBVNkFzbzNscGZrTHE3RDdsR1ZyN1V6RDlVdHBtV3JKelp2dDRmLVdDTmxUcXhyWnZUa2JzOEFVWlRmQTBPQkRXc2ZIR245a1NFX0hMaTJjYlhvZFNHSDBBWHZsSjBLR2p5TDViV1A?oc=5",
-    "source": "RaiNews",
-    "date": "2026-12-08T09:01:00.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "AS Roma vs Sporting CP, anteprima: Chi segnerà per primo a Roma?",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNU9vRG52VFIxSUw2ZGhCSjRGcTQ4MzQ2TnluRWw2V3UtVV9CRV9aNzkzUkhJOE12YnFSYUx3M3Z3cERnd25Fek9wc1I3MmxIVU5nYnhZV2lYUEFkeTB6aXhJWjhBNVdreU5vQko3STZxejRwbTVJWjE5ZmpPRGJ5VF9RS2JRM0lDdzlkYXloLXFGU08zRExESHp5NA?oc=5",
-    "source": "Sofascore",
-    "date": "2026-12-08T08:44:42.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "Bilancio Roma, allarme rosso: perdite a 93 milioni, coppe a rischio. E potrebbe partire qualche big",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZFZDT3psNmRwaG5XN3VZZVFxdG1IUzZjWVJUc3FWQ3V3YlZBVUVWWW5wMXdMV0Fvc2tyTmNiUHdxX3I1b0xCWHRwb2lPR1N1MTNHeHp3NUxxeEoxREttd2RLdl9JSV9tdzBVNHhwRUZoS2dCalliOXA0bEZOX1BRZHloaVhtbzItUFNPY2NzMmtMVGZSWlVxbTdn0gGfAUFVX3lxTE4xTTVucXRWYUpuREd6SERRRDZONTN5V1JiZ2JCQUlaUE1BWWg5ZVZzY1dkVDB1YjJZLTcxd0lycjdMSF9sdzhmeDdrZG85OXFyN05STXRfQTg1TXNxX0xrUWZtUHphMnY2UmxlNTdyQVRvQjVpcFExQTh3TkVrNzhSSG5rbHhST3BhWEdyWTUwMVVhUkE4TF9PRHRPaVNZSQ?oc=5",
-    "source": "La Gazzetta dello Sport",
-    "date": "2026-12-08T08:37:26.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "Roma-Sporting Lisbona, le formazioni ufficiali: Gasperini sceglie Soulé e Malen",
-    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNVlh4QzNucU5ncVo2TEhNY1F5eXJiNTNhbkk3aE9CS09RcWxnaHNxNUxqYjE3YjdVUHcyMDRRcG5RSndTTFZ5T2xzSGFHX29pemM5WnFFMFdPWGduMDFGREFCay1UVjBFY3BvNWtOeGgtbGppQ21TbDY0dDRHSnpxdjhFNE8wU3FnZzBnTklrVy1RdV9uZ0NoRnVRNTFkUlRkbDFrbTh0QVFFT3ljNmloU1N4bUZUazlwT2NNRHhkU2dEbVVvUDZBY3JhX3VBN0hDcjQxdUZzT2t0SGx6RlFtX1JPSFF2enZrUTRXZWJ2ajdlMEpfd00zanZIRVBmdW9FcG5ZVDd5dXNUT244Vlg2bmktR28zdHRDbkh30gGeAkFVX3lxTE1QdHBvMkpwbTVqLTVkYlRiYVJJa1M4LXViMVczOEVxdnFhWXpwY0NDNzE1Q0FpWVgxNXNOYzYyMkxJcGJDSTBza2doTm1DZWxWRFkybDQ3N2FhVUlZYUw1dkFoQTNGbmpHLTFzWkQ4T0o3SUpmVjh3aGZYbXJmd1RiWDBXNlk5T1FoSFRZdzA5UlgyY09HYkNvNGMxdGtlMDBucVg2Z19zM1VOUEFBZ1U3aU1Ua2Y4NU14T21UZll2YlhiUWdUeUl2Nk5LaHRHdUdZZkRoMl9RS0pkXzh3QkRnMTVYVkI1b3gzeWJFTHFONVBCcXNyRTQtYzh4UDF5RUlfZzBLZEJuRzlzc0tJRmZndlFjbVB1RGdNSmFFUEE?oc=5",
-    "source": "Corriere dello Sport",
-    "date": "2026-12-08T07:49:12.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "Roma-Sporting ad alta tensione, bloccati 77 ultras giallorossi armati di coltelli e martelli",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1JnMWtKXy1kYWNhU3F3TmJfUmVkUDBlTzI4eEtQVEtKdkg3RUVySDRidm5SbmtVQmpfT3M1QUhCQ3hyNnR2akdDamhTRVJJa1g5WlprdV8ySndzUTZPSHhkWWs4ejlSQTJUNzBHSXFSOWxuN0wxc0hjUXY2NjN5SUF4Yk83Y05Xd1hKTGtR?oc=5",
-    "source": "RomaToday",
-    "date": "2026-12-08T07:48:22.000Z",
-    "lang": "it"
    }
   ],
   "boca": [
    {
-    "title": "Torneo Proyección Clausura 2026: La formación Albiazul para enfrentar a Boca Juniors",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNemxzYnVGYVd3OEkxUHpnZDRVQm10WlU0WmpxWHRJakR2WTdXQl9oVXJsQ3lkdUl5TXFuQm11aDMyMzViWGNOSnpGQUg5Tk9nR2RqNENfbE1QUWo0YmxhUnJ5N2NZR21UVzZLaHkzOVpsNl9KNGx4OGh3S3RDLXp1WWNSZGgtN1BQanp4Mmp6ZHgtR1FrNk5IemN1ckRaZHl5ZWZkSS1yZFo4OXRRVThHekNPcUMwNlE?oc=5",
-    "source": "Club Atlético Talleres",
-    "date": "2026-12-08T21:33:43.000Z",
+    "title": "Talleres venció a Boca y es campeón del Clausura de Reserva",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkh3UW1RR3hvS3RVb21oT2JsSG5Ra0k5a3pLYTNia1ZqMXVxX2h1Yzc0a0dCWWQtbVhxamVtalE4dHlKVW9JeWtlREhHZmp1bXVnV3FDV2tsaTZCTHM3b0FjdVhnaVEtWXAxX1ZkLVlkM3MtUjV3cU03WjlhajEtYkFmb2NkczhaNnAzeEZaeDBCVmc?oc=5",
+    "source": "Diario El Norte - San Nicolás",
+    "date": "2026-12-09T06:11:08.000Z",
     "lang": "es"
    },
    {
-    "title": "Boca vs. Talleres, por la final del Torneo Proyección: hora, formaciones y dónde ver EN VIVO",
+    "title": "La lista de 28 futbolistas de Boca Juniors que volverán luego de sus préstamos en otros clubes",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMTd1ZU5nbFdFQjJmNnZsZXZlUXZlRFdES2dMeFBlWWRvc21JOGNwNDRFM2xGc2t0a08wUUZJUHVtS3d4SmdTeEJmWGtoVGRYN1RjTjVLVHl6anNvdTdsRkMyOGRRaS1EalJ6RHJSMFI4dTIxZFBDU3o1a21HcUFBeVlITDEzR2c3akIxeERlMXdZRWo0TXQ3T2hoZkY2WG5IOW9lVTdEazhpRHpTUmNNd3J4TERRU2s4M0JkNWotal8wblRNMmhYVEtwdHhhSmE5R2oyS1Fn0gHwAUFVX3lxTE5NVnVlVDRWcFEtVG9vcnRqNXlKM0FnRjl5aWNaSG92MmE5eFdVdGFCOFBhUXVDaF93b3B4WU5TXzdrM3Y4enl4S0xQS0dielRsV1cxeXhiVEZPbjJWcUo4cmZTMnM2dmJZN2NJRzY1WEpBYzc0OHhwaG80aHZBWVlqNEdvb0tVb3pkMVlzYjFOOW04QldMZEdrRDlRemF0bzhSelJ5ZVNvWEZKa1IzX1poM00zdnYxdmRJWnh1SDhkS1VmWDk5Rnl4cjdpczFBNWF2cm1PV0VkU1pEa09uZVBhSUQtVVhjdGl6dm5jd1lpNQ?oc=5",
+    "source": "Infobae",
+    "date": "2026-12-09T05:53:00.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "El emotivo video de River para recordar la “Final Eterna” ante Boca a ocho años de la Libertadores en Madrid",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaGx5aGJzSjJvUUZ2a09md1Rmdlk0bE5pdzVnTnFFTk1jT3dfSFZVT0tFM3pvbWtrZzk1R2tVVUZiLUdJajFvQ2I4UW9veU94eWI2cGRXd19fVVNxdzJPSTRKbUx2TVctSVpKaUZhZlh4ejByV0Joa00xOUJkVzZadzdYZFI2NExpNzJ4Vy16aEdSWnJIeDVFU1pHUU1KYlFxRGZhQ0dYRWJLdGEyakw1Y2R2RTU2TDFpUnJnR0JEN0xwMG0tOE9iY2ZDUFA?oc=5",
+    "source": "Diario Panorama",
+    "date": "2026-12-09T04:16:06.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Palermo tras dejar Platense: \"Hay un amor incondicional con el hincha de Boca y va a ser así siempre",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUmhTblg4LWt3Y2hRYWV1cXVhb2V1ZWZjbkxwdnI1RTgteGFLSndpTmJUeG5vMU1GU1EyS2xmNnlPVDNoZ1dSNVhBdXcyQVZoUjl4R0NpOEN6SEVwVlpBQUlXR3M2VTVOVFQxV2FiTTBmNW0xVFNoc3lXdklrNklKYkpSMzh5eUJGSmlHQS1iR2NqaE5Wc3dLTy1GM0Rud0wzeEtEQmlvTk9jLXB6Tm5NMC1GQkcyUWxZcXEySEdCQ21iT3ctd2gxX2RYWWdVQQ?oc=5",
+    "source": "Radio Dos Corrientes",
+    "date": "2026-12-09T04:06:05.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Talleres derrotó a Boca Juniors en la final y se quedó con el título de Reserva",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWVITEhLWnJ6OWRvX0xrV3JobDhQdWtKTGJhX05vRm9WQnFoSjVpdU82YjZpM0Nna2I4anEyX3Q3VllTb2hWQk5RM2NjMmR4UFlrcXJHQkpTMXg0Z08yRW5YYTVTTHdIUXJ2Y2N1SGJZTkhOdlVpeW5DSGF1dWRVM3hsMkRIUEh5OTZFdDV2SGtWLWFQU3JraTdGXzlsc0hXTDl0ajhPU3pPeUpzVzAzSFdEaw?oc=5",
+    "source": "LA17",
+    "date": "2026-12-09T04:00:00.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "El día que River le ganó la final eterna a Boca en Madrid y se dictó el fallo histórico del Juicio a las Juntas: las efemérides del 9 de diciembre",
+    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQYUJCSm9MME1DN0dSUWQ5R0FQWDhNazBvLVhwQU5RaUhTOXVDNG1UUWlHNERILTI3d1ppbU5PVW1qSzR4U2JTZ0ljeDFEcUdKRlA5ZVRjakVlWFRPcUpibzlyN2hnb2wyQzAyTXNrdjMza05yVk9qM21oNnB3U1pMX2pLODFTbW9uQUh5cEdOaHk5eE56UG93ZTcxSTJRcEM0Y1NuREs3SExYU3NaZ3RCbVJOVUV1TjNfNmluc2hSM0lVWXlBcm55aXVfc2Q1bnY3Tlczc05lQV9QRXp6Z29INUk5WWlBUl8yZEFQUjZWTlZRRmdXSDNlOVpRT01tWWtOY3RtRVJxZTg2ZDZ2dDBTVkp3?oc=5",
+    "source": "La 100",
+    "date": "2026-12-09T02:23:06.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Talleres le ganó 1-0 a Boca Juniors en la final y se consagró campeón del Torneo Clausura de Reserva",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYVA4TlVRRjZrQUMyUmpLQmV1SnlwQmxSWk82R1FGOUpIY0h0amttZGxkQkNtRF9kTjIzWXZMam5RamdULVVVS2Roc1JWeC00QkhIQ3BmX2R3RGVkX25rRVRxUjZPZmhyZTNsSzNRNVJmS1FwMTVmM21hdWwtUGREbzF1cFVvX0xCRDZXTXBPMU1qT1pPTWN6d2NNcUtuSDRYM3k5ZmFKOTJJdnE4aUhjbjJ1UFpFZDJidi0zOGtwWVFvNDhpRkg3c3RCZ3hiN2dvSGt0SmItRWpBTnlGSUHSAfgBQVVfeXFMTk1XVVBZWXJZdUJLQlJOTGtzMm5yalgtSV9LYkpWU2RpQ04xMHhOdnlxV21nOUNtLUh6Q2xXMGlYY3FuWEExMXZlcTJqOWo4Y0tQOHhXSmxLRGFENjU0RTNENXZhMUJQWUtrVlY1VzZwNHFyMzM3R2NCenZTdEpYUWdJYjhrQ28tdEJnZU54T0t6aXhhODRVN0YtY2NmWkxkTmJQRS1lOVo4T1JULXJ0Z3cyb1lLWEtpMzVCOE5RQ1ZvT29YYnlwOU5waU4tNVJoWi14VzBJYlA4dDBwU1EtWW12ZzN5dUxraVBsZTRtUHdncEFVVGl3czU?oc=5",
+    "source": "Infobae",
+    "date": "2026-12-09T02:02:00.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Video: el gesto de Juan Román Riquelme con un niño en la final de la Reserva entre Boca y Talleres",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSkM3VHByeU53SWpFSEFiX3RPajBYOVQtTHd0SnlHREctLXJQNk1SWEhDbll3bEVYZmRzM0NOcE8xMFF2elJCeFlyeGwtR3J6RV9vQWJFMXkzdG1Bbm9JemNkZnU4bnphYkxCOGpWb09PZFZTWXRzM1hFYUNpX2FsMG1NeW9YNjJKbURkNmhqTEZQWWFMUGVidjM2ZnptTDNjbFo3c0NrQUVkcFllVXB1UEhuYzlVYnJoV2xjVGs0bjd5c1VTRFQwUXM0OHBjM3NJbEs0T0REZ0l4N0c4TllBamgzakZLVXM2MlhMNE85UmZzWU120gGIAkFVX3lxTE92OXR1dWpxNUhpZXlFLVlqVjVsTTBhMm10QkxWdWhZTUJhMVdxbW5ZZjRjMDltM2JXbW9GSnEwa0NsYmtEdWRFM2xwSmQ0dkJRak1wWkhfZG9IUlg1UnpkNnMzWEhIVFF3NWVYYnhXM25EZW9BZENKaFdLaVlHS0FzYlVhNnJlVDRmc2RxeDZZRW4zRERMdEVobjlncUl1VzBWYzd0OUdTQ0V2NkQzMTZBdDE2c3hjQ3VMdXE5dDdtWG1jd1NkY25yMkl5c3ZiOUpsMjhNWnJ0dS1GQTVqYnBiX3FSS3YzYlVaWFIxcGtBVFRhMDl0dUFieVBUZ2U1MTJHNkQ0OGQtWA?oc=5",
+    "source": "TN",
+    "date": "2026-12-09T01:44:00.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Reserva 2026: Boca no pudo con Talleres en la final",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWxVMFh1WFlkVHpEUjVpMFdxNnlkNDE1d3Q0Q01mV0laUERkNnBnOU5hbXVNd3U1VHc1UEJOOFlMUERuWWd0X3RDNUZzR1lHOXFMNlkyMmhHU1NCSDJ3YzQwSDhLQ2pISTVubXg2RXBEUlNHRl9OUUk2RFNzNlBmeUZ0eFdpVnBh?oc=5",
+    "source": "Diario Xeneize",
+    "date": "2026-12-09T01:30:00.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Jugadores de Boca Juniors son captados en una pelea con hinchas afuera de un negocio de hot dogs",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPamhsUmlsaGVYTDdQMkxwSXJUX2JEWFZMVjFINGNNa2hVckNmdHhtME9VQVl5YXRabGk5Y3BSNnlxUXYwNlo1V25JRDBtVE9qcUduVmctajR5M2J1MGh0Uzd3cXQ5Y1Q3VHhtZEhLNnRXbktScFFHOGpwNEM2SzhMNUtRaE4wUEkzTmR6NkVIQU0tVEdkLXo4VHV2bkc0MXhXd3NWeXhUNkswQmhLTEJQRmNGbGZSQmhX0gG4AUFVX3lxTE44QlFvY05ZcmMyRTJtYWVWWVp0cTVSNEVuaVU0aEQ0dWswb1hzQ2dsYnRhbEtNNGo2Z2VVNWdTUXVqU1BwTnNsXy1SbUpqNHBBdk9mS0hUbl9XREk5bG9SNTl3Mi1DV0ZmcHpHeHBrUFdqVVNUelBHanVQd3YtN2tlbXJpNVZ6UFpETG9EVnlDU3Y5NzF5b1EyMEdmeTNDVE1KLTRLZEFLMVYtZFdRaGMwZGEwNnRkNjg?oc=5",
+    "source": "MILENIO",
+    "date": "2026-12-09T01:02:00.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Boca abrirá La Bombonera para festejar el Día del Hincha: cómo asistir",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE43d3U4cG42Qy1Id0Q4ZUM2c0cza2NuN0xNSFdpcHlZQ1ZWT3ozS3d5WTdXQ200ODdZaG0xRWxxNGVkeEtyeGNGakFRVlROS3pQN3Y3MDBTV3JaNDhtaU54UXI4RGRIazl5Q3l6QzNzZEpMdw?oc=5",
+    "source": "La Número 12",
+    "date": "2026-12-09T00:50:39.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Día del Hincha de Boca: el club confimó qué tienen que hacer los hinchas para participar del festejo en la Bombonera",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNODAxejJGSXVJNUJKT2VYZXhKUEhpNnJNajYyY19INFQyd0haNmdvQW9sMklTVDI5aTNnR3MzRVhsbnRzRjR4d0dveWZxRnhUT3VxTWxvanRTMUlmWjFPaGE3ME1jOVg1TUZWX2NxcXBvZTJnSVZGdUo1Z2ZBOGoxZEVjVS00WnFMNTVfaFlnMWFCV0p2ZnY1ZDNrR1ZZMElybmtETEMyNDBlQzFrdTFNTkNVSUNud3RrTTQ4OUdVOVFVWWg2ZEhqYUVXMzNaUkN6cndxc2J2ZF9Xa2lkVkxHdTR0ckpvUUNZd204M0lBSmQ2dFdhdlV5aVBR0gGOAkFVX3lxTE5sdGk1MFJWWjBqMnhLWTR3WDdvNko1dmRkcHNCY3RIQzNha1FzRFNVenljd3FUNXpOWUp2SnpYRWc4SFl1SG03QVRQS0VvV1J5dXFiN182M3FNT19aeWFnUGRyb3dWQlJIUk1URE5ocjZiTVFsT1lxdkRTN3hMOWxiZklJSjZscHdiaUVSbGxTRk8zV1lXN0xNc3RCRS02Yy1fSFNlRkx4UkcyTzFrNmIyUG9lQmdOMnpvYjFkZjJtNlRoMXg3RFdhT0tmR2k4Y1hZdFpGOWhXdTNqaU00dUFLVjlHVEJuZGxBT0N0b2Nvb2hURG4xSDhjOHlaRlAwYUhrUEpRaFdzMUZHcVUtZw?oc=5",
+    "source": "TN",
+    "date": "2026-12-09T00:27:00.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Mariano Herrón y el saludo a los pibes de Boca",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWGRZelU3VUNFRVFlTWptdkpLYnhLNFo5bURBSGRobWZCUGNQbmFURm5zYzBROWVSR0IwSHlHT2FHeHZTZW1Pb21WUFBFNGZHVXBhZEpWT2V3TV9MQTBwUFRaYU5PN3BoN1Z4d2ktOXhZakx5LUhKcWZ6NlVWTUN5d0RuNGJvdl9oTjhaZzQ3UQ?oc=5",
+    "source": "Olé",
+    "date": "2026-12-09T00:23:39.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Talleres superó a Boca y es campeón de la Reserva: reviví lo mejor",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY1NEOTBLVDMyQWl0bTI1UnZmaXZYY1ZIT2VzT18wVWlBWGp3UjhnR3FWOHJKQjRXUVlLbkZ0cmN2clJGZ0FCVlNGZVFXRzdKei00Z0xpRUlYUkNocE01OW1EOV80OUxNYkViMHNNa3RnYjE0Q1d2XzE2SVltM1FzWjJONGFwQ1RFMVdxdG96cS00Nk5jYlpTM3M2REVHanBRM2s1NVhRZkJkMm1VSWp6cHU0WjNXUQ?oc=5",
     "source": "TyC Sports",
-    "date": "2026-12-08T21:30:41.000Z",
+    "date": "2026-12-09T00:20:59.000Z",
     "lang": "es"
    },
    {
-    "title": "Escándalo en Boca Juniors: Paredes y Merentiel, envueltos en una polémica con hinchas",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTkVfRGgxMExnWXdUX0Z1b1VLOVk2N3UtUHd0ZWRuZjRjTHJ6QTNSaDk2c2g5cEwwNmM4RlZCRVEyR0U0WHNlakJVdkxtSl9rTFg3b3ZMVkdmVkhLZ1RDVWF5WWdkRVFHNFE1U3pqcnpIMnQxbXJLM19nYS1XcngtRQ?oc=5",
-    "source": "365Scores",
-    "date": "2026-12-08T21:29:33.000Z",
+    "title": "VIDEO: el resumen de Talleres vs. Boca por la final del Torneo Proyección Clausura 2026",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU0s2SExhVkpFcW1fQ1JNV3BYRXFQcUJ1OFpUYzgtWm5WdkJIcDBtMlpZS1ViUmFLSFBRdTRlQnlsbkVPUHJfVWY0YUtHT3RvdURpQVJvX3hNb2Q2cUZsRkVSUTNnRGJKaVFiOTNFT05RM0tfVkprNm1feTVPM2JpX3owU0UwR044dTlRRl9JVUNVTmtTWUl1bUdIdTdzcDBNMk5QalFkczJqMkxoaU9aVjVibHlCck1OaERJSlFzbkdYN3FabEJPVg?oc=5",
+    "source": "ESPN Argentina",
+    "date": "2026-12-09T00:10:00.000Z",
     "lang": "es"
    },
    {
-    "title": "Talleres y Boca juegan la final de Reserva: seguilo en vivo",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmhPN3ZaUTR5OGF0c2JMcjhBYXl0NUpXRGR0UXpSYjJLeTB5WUVNSnlHYUstMGJ2Y2ptdWozMXZxbDR2a0FLejBOcXhUcTZ4eDhSYW91eTVVZHdTVHlYX1pxTGQ3SVliUFFPN0NUOGFtSEJGZGZUR0lacnlXVXlpTTZ6OTA5dWRYN1hJU0RoMHRLUzhFN3lUaHFnbGlwQlZvY0FQN0xaS2VEZ9IBrwFBVV95cUxQLU1GSmd5ajdxTzZicG5HWFRoQ0ZVcmZsS0JZR18xTXloelYtZ2RTY1pxcUxVM0tZQnQ5bWFTMF8tdHB5a3pCTmVCeHA0WHNyeUN1TmNSay1KdGI5dFNCLXZjdjJkY2E3THhOSUJGRDZmZThmcC1GQnJvZS1nVmduZ0ZNaWlNVS13VnFaZUZNZEJTUmc0eXk2QV91aklPTGw2bmR1aTMyMXBCNnY2UzVn?oc=5",
-    "source": "Cadena 3 Argentina",
-    "date": "2026-12-08T21:26:17.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Por dónde pasan la final de Reserva Boca vs. Talleres EN VIVO y qué canal lo transmite",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWm56V29talhyN1VLU2E2LXJmWG1sbk1nY2RQbGxtXzdabm5VQlNldWt0QkNvZV9kejBaSVV2SkF5ZktlMGF4UzhwNnRCMFFUNVlOTWJLaS1Vc19rbVFoMHJ6TGZrRU5kckJWTFVfMHh2STJYeGlpZ1RYdlVSR0txUkFDYW9abU9jVEVRYXdHUEV1MUpXYXVEM3JjVGdMdzl4M2xESWlqXzZzS2o1TlBvUVBWTzd0bmNnOUxYbzFYSlBWNWFjQkZPZnd5NWpsOWRFSHJDcA?oc=5",
-    "source": "TyC Sports",
-    "date": "2026-12-08T21:10:42.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "El Schalke 04 insiste por el volante de 20 años que Boca tiene en el mediocampo",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTkd6U2VGWUNzbngybzRQejBIVGNlV3d6aHVmemtoTG1XMUF1R3MyRUN3WGpRRnotWE5ydlhyeGFzbDd2RFU2bHl2YWc3QVczOUdqZ1l2OGdkTVg4UWFFNHh2SlZBeFRvR2o4VGpnbFBIYkdlcVRYV1Mxel9WRTlKWjRVQlRyMkhiRkx4eGplUGxRd19sR2p2TVhIZUNOblZBNzBjaFc2dEdqWXpyN1pfLUlfd04zaWc?oc=5",
-    "source": "El Intransigente",
-    "date": "2026-12-08T21:09:24.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "El micro de Boca ya está en el estadio de Banfield",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLXRrRzE5ZEp5Q1J4UjZMck91RXVoTGQ4YWFkRHNjcDJyeVJoN2pmb0UxekhLXzFWWkFUTFpWejFKVTJOVkt3N3Yxa2hOV3JRMFluZHk5ZmF5RF9DOFd1blYtSUhFeWVhVWw3NkFPQlZ6a2ZaWmozY3NhNHRzYzhRZ1QweWNoSG8w?oc=5",
-    "source": "Olé",
-    "date": "2026-12-08T21:08:20.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Leonel Flores, una de las promesas de Boca, está en la mira del Benfica de Portugal",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDFITFg1VmhKNGFZUmt1cFdfSGxtT1Z1WF91NW9aV1hGaU5uVWlISS1YNWtTQVBjenE5MmdGZnp6WDU0a0R4OTlzNUdKVDJabjZ4d0ZTNWpNbzA1Z09ZRlZKUTg4MVlZcDZfS3lYc1pfWExic0Ytcm1vTng5M2J3X09NRGNTWmQtb2I3MkVNbnd6NVVwODBxWmFmNU93M1p0S1JLVzJ1X240eUtPUS1LQVJoY0ZMUQ?oc=5",
-    "source": "Los Andes",
-    "date": "2026-12-08T20:50:00.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Velasco y su emotivo balance de un 2026 de revancha y títulos con Boca",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQVhvWjM5RzZWT0NfaEJYWHpiaWZmUFhlVnNIMy12SDItSGxUYjRwdXV1TGFxRWoxcEotU2F0RXBxVDI0VkJ3Vkx3RjZRbHhYcXlYSm9hOU9nUzZkRzZOa19COE10a3k0ZUZWaDhCVXUzUjBKd2hDcHRyRWtkRk5HRkdjYWhTV1ZKTEh4cHA1T1lmLUVKejNhSzJPOF9QOXcxWTBUcy1jQdIBrAFBVV95cUxPUlc1bGpGYmVHT0JJTTVCOC1SVDdXZ1RmekhCZm1GM1owOHlLQUo0enkwZVJSNTZsQ0o5YTUtSm1tc2ZZOGk3VmtPa0FyVnQ5MXZRNDVCczJqcWhaWnU3YUhsUEY1Ml95UDZhRWJJcDVxdy1nZ3daWkl5aFBsbXVBMVVkUkRpLVV2ZUNYaVFNUkloTGRhYzJUM3B1SHJFd3BxNE9rdHpsam14NUlp?oc=5",
-    "source": "Olé",
-    "date": "2026-12-08T19:50:06.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Leonel Flores, la joya de Boca, está en el radar del Benfica de Portugal",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ05kWUZmWmZkMmlRajdjbHREcEFEelJzbHdlbDBpMC00NEwtV20teUhqR0RHaDdsMTd1eVZiR1poNkJxQkJmSU9wR3dXWGlaLXA5YW9Pc3RqTWtSRzRfa3RVand0Y1pfa1lmblVxSFNPNDlJbjVNaURYeXV1czVqb1ZBVHhZeWR2VmNWVzI0c1REdUJxNmtkUUNOS0JzVDJhTDlDTkpEX19GdzVDbm5FUFU4Z2t2amNmZTluWjNwVQ?oc=5",
-    "source": "Cadena 3 Argentina",
-    "date": "2026-12-08T19:40:57.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Los puestos que buscará reforzar Boca en el próximo mercado de pases",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMm9rcTBNeW56T2hEaEFkWFBOZmxmV2l5WHVNaXBpSFRqU2t4N1M1bjdnNUkyNzZzNjZYQTdrV2t3NVF1QThKR1paallLSzZWODF6OXhoWUxzM0NVU2xoUE5ZNjFLR1NJcHloNjVGVE5aZ01uZ1F0amd2TS13NWZ4ajB2WjladUxidEpodjFJaEg3dXRoZzBDU2FLR21Md0ZJUDhBM0RXdUF5VVFLVFBQSg?oc=5",
-    "source": "TyC Sports",
-    "date": "2026-12-08T19:06:28.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "El emotivo posteo de la hermana de Leandro Paredes: “Vi en tus ojos a ese que no quería ir a River, que se quería quedar en Boca”",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMlRUZWhxRnpPdmRuNG5vVWlTVWFIQVQzbGFLSXZUWjBybm9xa3hUNWV5RGxueFBlSHlXWmo1VS1hRDhYbnRpTFFFV2xIcHl3TXQxbUl0RklCS2xHMzFLX3c0Y2cwcy0xanB5QkFBUnotUVdfRDc5b1k4b2w1UmM2RjhvdlVCQkhTWTZremlmdUgtVDNvVGJieUpGMjZCT0cxcjhNUTJQbTY1WmhlS3R2b1NZUmlMQllsNlpqendYbzdwVjVGRUZISjNBMm1jaDBQZ0hadFRJNW9YZFotaVNGVXE4ZUdsMl9NanlhVmo2U1o1dHNVWHVGZDl1TUR3eHPSAZoCQVVfeXFMUHJBdEhmZjk2Z0FkS2J6RUpIZ1hsQnhZSjNlTjUxRE5rZ0ZtM3B1OHRkQVB4NTYwSVBnYjUwMTMxWFpXNjNmVFhCLWhlM2lpcTEtc3A1N0NDSDBNbTNweHZaRkZTNXkyX0FKYnE1akNCZWlybUJYbkt6SmViR0c4Z2QzUGRvelhEY0VXbUItZmg2Zzl5RGFsZXdJMU9seWRRVjIyYzF2aDNZRlZsQ0ZlRmRGdlBWWEhMdTAwZGIwSUJqWEJObkpzNHhTNndZWHZNNEdkRGFPd3BWeXRwSjBZZnBnN2lpbnRpVXJSNjFXcWFDNUgzbTZ0QmJzYWNiSWFmZGx4aXdzVms1bmREdXBCa0xXM284Vkp2TFRn?oc=5",
-    "source": "Infobae",
-    "date": "2026-12-08T18:50:00.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Tiene 15 años, lucha contra un cáncer y sueña con un regalo especial: recibir un saludo de sus ídolos de Boca",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMENISzZBNnN0TWxkc0FsMU16OUZEWkxMUjdUeHZrZlJ6YjFVa3EwcHgyQnlEd1BHUi1Ua1lNRkJWVjJNM2lGQWF6dzRNaWx0ZnFVWVJVLXRib3NRUXd1YzRkR3haVUQ2NzBJQUZLdy02QjkweG14TzdURjRveXpqLXZzWDNWeFdRa0RaZ1p4bFJMRkhPWHFxQlhZaE1WbHRqTlVwX0ZnUGF4UU5yTE1oTklyZUM1RzY0NTBNaUVJOWNMSWNYQWdpUXFoX1dLNHpXQkZJa3VBc2Z0dEs1Yzk2UWszX1B3NVFzbWc?oc=5",
-    "source": "0223.com.ar",
-    "date": "2026-12-08T18:48:00.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Por qué Boca ya está clasificado a las primeras 2 ediciones de la Recopa de Campeones",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zajVSTEMyYzNYdWJCUlVJYnVhVmxkTV9ZMTNHNHRBSGRIckZZZ3pQdjgtc2oyajd1OWhLY0thWVJEM1A3VG5FSkJfRHFGbXJjV1lJazU1dFJnaVlVbkVsZWlhUWZEQ1k1aExRbkJxVG1Jc1E?oc=5",
+    "title": "La reserva de Boca cayó por la mínima ante Talleres en la final del Torneo Proyección Clausura 2026",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fTUNfeDkzR3BQRmc4SndvQW1sV3pxZmFzMi1ERUdQZXd6T2lfV0lyRE92eW1sQVU3a2NvcU1wbGdUbEZ1YVRpZktzaG8zdEtxNUU4Mi11dC1FSDY1Yk91TFFtUFhDazVCSFI2Z0RjRDc5N2ZYWUt0SHgwWW8?oc=5",
     "source": "La Número 12",
-    "date": "2026-12-08T18:41:58.000Z",
+    "date": "2026-12-09T00:02:09.000Z",
     "lang": "es"
    },
    {
-    "title": "Boca vs Talleres, por la final del Torneo Clausura Proyección",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeFVwNENPNlJEVUYtRTJXZVpVTzZJYVpRczdfb2FZSUFsalh6b29JU2NlNnZCbHhNX1NVdXpXZ0NxVjBHQnlJNmhWdE5veVV0dDFSVnV6R29JOFVPZmM5V05tN0c5OHpXVnphNFU5UXRPdkN6bDBJWkEzelhYMHphcF9PRzMtOUc5Y2Iwakg3emhnYm5TT0VUeG9yNlllcXBIVkNycmktQ1I?oc=5",
-    "source": "Perfil",
-    "date": "2026-12-08T18:39:30.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Martín Palermo rompió el silencio tras dejar Platense: Con el hincha de Boca hay un amor incondicional",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT3Z1R0hXd0tCMnpmcTVscFJac21EQ0ZwUFRMT2QzcFQwR3Jmbjh5TC1BQXpOWFdtM1JtY1FoVGNaT2Ezbnhzbnd4aFltZEFvWkpfOHJ4ODV2TU16M1FFS2pDaDc5d0tKRGZnRGxNdUIyMjJzUmlqRkQ0MmlwUnRNMGtUbTUyVUVGMnk2SDhJLVl2SmhsekhXYTdqeGswNDg5QmxrNExOQlRMRFVfM01WaGN2RDdCbWNOR2ZucDhkdXpnb3pGdm83b3lySU5zRTBxUG9aVEVn?oc=5",
-    "source": "Los Andes",
-    "date": "2026-12-08T18:33:51.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "La emotiva carta de la hermana de Paredes: los miedos de su vuelta a Boca y la confesión que torció la resistencia familiar",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWURiMkhsSmthYzZDUGNkLUZJcnNrUkpMUkJodDdhZWx2akRhRGdrMDEySWpreVBObzlGSWZrQU1sOXQ1S3lPazVDR1lYdkZZTl9USGd2cnRXVUtpNTR3OXpCNHFFaEZoZERrSmVaT29WYW11Q092ckZoNVJnbERSVG5XUTdkWERaWklwWHJud3hCMFJKRFRnMkFCZ3ZvRnNNWWg2cUJrQdIBrAFBVV95cUxPTExFdm1fdnBIMHVDR2RRNXVsbmxJUm1MbEUtYlBOR25XUTQyNHhLUEhGMjVpMHVTOFh3RzFHTlJyZWRjZ0FtazdWQTNjcWVXSGVQekVYOUdqZUNDaVJfM2hZM0R1Q1JRdG1TZ2lNLUVLUUV5aUFBRk14ZHpFMmhzanMwX3EybmJuc1R4OXJKMU45b1A5a29RVk9fek01dF82QW9VUTJjUXhjNEli?oc=5",
-    "source": "Olé",
-    "date": "2026-12-08T18:19:29.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Palermo se defendió de las críticas por perder la final de la Copa Argentina: \"Era el primero en querer ganarle a Boca...\"",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQXpQVnYzZnpCNkNaUm5RUUFYNks2VWVoVVp3cFhHbktVc0lwV0tmUGtEVmxtVlJndWhWNHZLS0ZlR0NVbDc4Q1dpUF9MaHY3eXhGWmhTMzMzX3dkTXlHYjRpOTliT2Y3V2g1ZVJFLUJjeDNPdjR1cHh1WXlNdGl4TmhKcnM2cHpwS2Z4X2NTalp1Y1RjZ2h2Z0dlZzdwdk3SAaQBQVVfeXFMUDJSWHZHUlhQSXFJR29lM2NFckpZZlpTX0dwX19lTnAydjMwalFFei1qYTlYNHNWTEV4VVZmRjlKa19Pb0xhQ1FpU2xXalFpRDM5WElnc005YllQdFZrc29NOFlXRGlDUGZiQldfS0lHLXhKbTB3YXMxSEh0S2tLZWRILVdGU2Q2dDZtd3Z6MTRNTWZyamlCM3llbmIxTVZfQUxXQzE?oc=5",
-    "source": "Olé",
-    "date": "2026-12-08T18:12:16.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Benfica pone la mira en la joya de Boca Leonel Flores",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVGVaXzdiTHBrekRoWjJmZ0Y4V3YzU01IOFl1bEhrdmFrVWZmM0hlLWw1R3E1cy15VFBLVnB0by1na2otWG94QXk4VXVobHlDeURVS085djNmUThHMlY3WDdZYjFDWjdYdFdJMi1DMHlIRGd4dDhxX3Y4Yk5BclRZVE5jaFVCU0F6VEpn?oc=5",
-    "source": "Diario El Norte",
-    "date": "2026-12-08T18:04:30.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Martín Palermo habló de su saludo a los hinchas de Boca que cayó mal en Platense: \"Hay un amor incondicional\"",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLWV1Z1g0aUc3dDltc0FiM3JnRGZMUi1yZVhXR3plN3pZd25jZG1uMUMtN1lUeVE4X0Nqc3hVOUl1Z213Y1ZXRkV3TTNrcWY4eWJpYkFPTno2SFcwcDVLaU5qRDlBNG1xQ2k4dlJPQXlia2x1d21sODZmX2NodGtpZ0RhVTItUUNmY3E3NWtzZ2x0akNnVkQxMThsYXJCOWJvc29aTjlmT25HVUN0QnVSNWRDdUlES25vV2Z3ekpuNk1OTTFqd3c?oc=5",
-    "source": "Clarin.com",
-    "date": "2026-12-08T17:58:08.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Martín Palermo: \"Con el hincha de Boca hay un amor incondicional, a quien le moleste se la va a tener que bancar\"",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNVNyNnpWZWFsR1BMeXFkQ1ZNcnFncmduNDlDdVR0eEhNS0JLSWJtX2FXWW5vZjJ0YV91MGFIU2o3WHRQY2VvVWk2Q2JSbzU0My1wUTdDUm05TnY1U0tabWlDMGFiWFktbVRTV2I2UWtScmdPeGdpRWJaVlNQTHZwNkZTZmJBUHBBWkpVbTJJTlZTd0JtUE5qbDdMVXU5UE1LaUlhNkdUbUtyTnZCWk5kSVI5V2NQcEd0akg3a1BPcjJKU3VfMWI5aEt3UWRjVEYyamNNeWJMOWRhNDFBSVRBOFBn?oc=5",
-    "source": "TyC Sports",
-    "date": "2026-12-08T17:57:01.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Boca pidió postergar la Recopa de Campeones",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MX3VMX1dZZDliTjQybC1xdDFURW4xU213TUlQM21RcWlXdkx1VmxXWnYyOGZoaWFoSFFWME5OczNXVnc2Ylh4XzNzaVBEd003UVJ4RVY5UVBRZDNQUWphOTZHQkNFRHcza1BacVFvYWxBelBicy1QNndtRlU?oc=5",
-    "source": "La Número 12",
-    "date": "2026-12-08T17:54:43.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Los refuerzos que busca Boca tras la reunión entre Riquelme y Arruabarrena de cara al mercado de pases",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOHdZWE0wOTdDUWsxRWR2MzYzWThYRTFSNzZzendKZTVDVGFMQWs3UW9fZGRjZmJaUkVnWUtWclhGU2pmSUQ0RDBFcF9GNlhtc1lRZFB3Rk9LMDBBNmE1cUI2RVRNMHdmckpuYlBoS2h2ek9lendYNzNPT1dvNTNSb2NCc1dXcEtfZUlyRFc0cGVZdXlhUHl3dGlmYWE1SVZMNlVlV25FWDA4dkl6VUlsZHdVQ29va0JjMld3SllVQ282TkxVSERCWEh30gHPAUFVX3lxTE9nNVMwblJtZVp2QnpVRk13Uk8xemdnYnI5a1VVN2Q0X21Qbjh0ZDltWWJBempVWHF5NjQ5Rk9sUFVTV3BCdzYwZF8tNjN0eTZsNS1NU1FQR09GU1NJbXBvMXQ5ZlZWenctV2E5VENXRE1udVhIVVVKc3pIcFRNYmdXYmhsWXB4RGZzY1lBZ1VIU3FGUWZRMU9sREdwNTlkQVlrdkJKa1NHbHp4QmlCV0hkSzNaSmlrV2ZrRFZ6aHVTN0ZHdnNndjY0RGl5ZzNxTQ?oc=5",
-    "source": "Bolavip Argentina",
-    "date": "2026-12-08T17:26:25.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Boca definió cuándo y dónde hará la pretemporada 2027",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QN2t0ZVY2TWxRT2t0SEFoS1lodlVxS3ZwcG9LcF9JMTlPaml6QWJUdVU3cDdOWUNHMzRtb2IxNk1XMGdtR2JCRWVWQ2lvVE8yak5NTWhKWUw3UXRRR1lGRHd0dnVCeGp4d2J0V1l3VWQxZXlqUktuRnd3?oc=5",
-    "source": "La Número 12",
-    "date": "2026-12-08T17:26:22.000Z",
+    "title": "Talleres derrotó a Boca y se llevó el Torneo Proyección Clausura 2026",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRlNMX3otdnlHUnluYkh2ajFfdTdpWUFmNE42UEdId29xejlFMi1TSHJBVDFYS3NvWDE0WkJ1c1RjT090NkliZ2lEbExfUVBmOHhQMWNxVDZPOGVjNUltUlFRQmtKdlFIcjZJcllaTlVSLXI1Z2ktRGd4eTJIZm9oQkxTLUVvTlJDQ01Ta29RbVNWTExaTGEyY3psMi1mWk9HR2s0cl9LQ0dZZDZNRDVOeUg2SVpVUDRTZ2Z3TjlsaV8?oc=5",
+    "source": "ESPN Argentina",
+    "date": "2026-12-08T23:56:00.000Z",
     "lang": "es"
    },
    {
     "title": "Qué refuerzos le pidió Arruabarrena a Riquelme en la reunión que tuvieron en Boca Predio",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbWxTemJwdjdmSmtDRjFDa2o5NWM1ODFnYzhVTzBya29aWTJYbk1RMmFhSmN4bDZrZG1XVUhUTWZnLVN6V19QLUVYQUZ2UDYzeXU0QXFRMGFWZWRGSExwVUtJdi1sZ21EQllKc3FJUHVRV0tQRDF1Z1pITzNJQ21oREt3NnVMNTRmM0NJQUpJYmR3SGd1UUJfMUdsdlUzRWg1SVV2Z0VvR0RHajdCeExoMWVwMUd6al9YSFJmdW04YmJkRFJzcGdwMHJ2NXhXdw?oc=5",
     "source": "Planeta Boca Juniors",
-    "date": "2026-12-08T17:08:00.000Z",
+    "date": "2026-12-08T23:43:40.000Z",
     "lang": "es"
    },
    {
-    "title": "Boca padrone d’Argentina: terzo titolo in un mese e non finisce qui, che festa",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWXB1UE1MbXB4enE2T0pNeU9JRU40Y1dQVjRidFpLNGNiWWp3bWVwUGJqR1UwVldQSHp6WGVsZWV0em1XaWNKdlNJN2xpNWZ4ZzJUQV9YS2lxTXU0NVdMamJYQUV5MXl0Ukc4T3RTYU84MElrc1dpUEFtS2wyMTljYWlNcVE5XzJxZmw3VGx0TkhQQWczR0pPWkd3NW85S2ZxQ2g0dHVBX0o3dWVIdDNKbGVLMA?oc=5",
-    "source": "Virgilio",
-    "date": "2026-12-08T16:30:53.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "La hermana de Paredes contó por qué se oponía a su vuelta a Boca",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNldtZmNtOXpySXY5S0V5Qm1ZSUs0cENQYzQtVlFwWkFhdEtFMnNIVjhEaHRMc2NrYVJKMnFGMkIxN0I5bUJ1WXB4T2JneFFwZnk2Q05jMzJSQW53cEg2a0NraUc3Wlgtb0ozSW5wUTd6Mmd5R1lMTUlWc0lvMWljOFdIZ0syNlRTVlB4SDFBanE0ZndPOW5jbVFoVU9kcDZKY3hOdXRJMTY0MUFnRFd5NDF6akMta3FwbkoxYkJXcjhqUWVsa3Ewb2otVzUtS245ZGpEOQ?oc=5",
+    "title": "Así fue el último festejo del Día del Hincha de Boca en La Bombonera.",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ1NhelhacUdCYXhtU3B2THRIYWZLX1pfaXg2eVRMR3R3My1zSngzSnJEMnMtVlc1QTNPOFpoX3FjcS15WElhN2o4cGppcHB3d09KYkE4TTdUclNpdEx4N3M4Zjg2cXpFdURrVGhYcmQxRTB2UGtKVFBJTXdfeFZ6OVp1OTFKZFhYSHVnZmdhbHpDbG0tcDdYTExJVTNJZURLbDlleDgtdXJzU0dwOHpHeUU0ZlRvMDJVNXlJa2ptcW1mWmhSQzA4?oc=5",
     "source": "TyC Sports",
-    "date": "2026-12-08T16:10:19.000Z",
+    "date": "2026-12-08T23:13:01.000Z",
     "lang": "es"
    },
    {
-    "title": "Por dónde pasan la final de Reserva entre Boca y Talleres y qué canal lo transmite en vivo",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPajFZSF9GWkRMdl9EdDFVa3NXQ211Wk9IQnRfbG42RWd3dk0xb3hnZ0lTbTAxOGVmREtfQ21wSHpIWFZMZkxsSFp2Y1ZmU1puSXZTYWx4aHZEYjJKeEp5ejUwX1Q3al9DVDlRYXZCclE2ZVZhQXZHV1hrVnU5N3MxR2FNNlowQWtidFpRaFJvMmpNclQ1cEluU3R4bV9KSXd1OWs5Q290SW9ZcmlxLUZIbWxBcEYySEZOb2hzTHlkZGdqdmtNbVdzVERiX3d6ZmhiWVRzMXFBRkZmaVZfMXRtcA?oc=5",
-    "source": "La Nación",
-    "date": "2026-12-08T16:05:00.000Z",
+    "title": "Boca confirmó detalles del festejo del Día del Hincha",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ2UxOVVrbmYxMW1tVVRVSmJabjRGZzY1T1RqQ2p3TXlIUVE0VXFoSW5Ua2hTVmN4aDV3NlR6YnVZa19mMGJuZlAwcnhDS0lDaVZsd3VIbkN2RnV5aEUtcUJOeC10c3FXblA4amx0WmN6M2ZJa0RLMWxxamZBMWhKYVJtV0JGcDVRVkt6UXk4TVg3WVdPNTN3b01sOEozbnphekN5YnFUSE9YaVBP?oc=5",
+    "source": "ESPN Argentina",
+    "date": "2026-12-08T23:01:00.000Z",
     "lang": "es"
    },
    {
-    "title": "Boca tendrá nueve competencias en 2027 y podría sumar más finales por títulos",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjc0ZURPeFRvTkxMNUJQTkV3emVvU3RJMUU1SEs1YlFJRVgwTXlZTVFGaVVQb3hNUkZpMkNheWk0cmJqZ3RoUjBkc2pqTk1GYVUyZnhYOVlUckhleGpMeFl3WDhkWm0zdWhTRkxLZ2toOFo5LWwwbHBOSVZDbTVBeUhxa0c3UF9VUWJTRkFpWGNVZERYNUhDVjdqakZ5XzV4UlBWZmN1NkdDVFdIV3hjbQ?oc=5",
-    "source": "LA17",
-    "date": "2026-12-08T16:00:00.000Z",
+    "title": "Por dónde pasan la final de Reserva Boca vs. Talleres EN VIVO y qué canal lo transmite",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWm56V29talhyN1VLU2E2LXJmWG1sbk1nY2RQbGxtXzdabm5VQlNldWt0QkNvZV9kejBaSVV2SkF5ZktlMGF4UzhwNnRCMFFUNVlOTWJLaS1Vc19rbVFoMHJ6TGZrRU5kckJWTFVfMHh2STJYeGlpZ1RYdlVSR0txUkFDYW9abU9jVEVRYXdHUEV1MUpXYXVEM3JjVGdMdzl4M2xESWlqXzZzS2o1TlBvUVBWTzd0bmNnOUxYbzFYSlBWNWFjQkZPZnd5NWpsOWRFSHJDcA?oc=5",
+    "source": "TyC Sports",
+    "date": "2026-12-08T22:54:20.000Z",
     "lang": "es"
    },
    {
-    "title": "Boca hoy: los posibles refuerzos, qué jugadores terminan contrato el 31 de diciembre y cuándo es el próximo partido oficial",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPanQtbzlKWDRDS19jeW16VXAxTnJvOEY1WWhDVS02RUxNalFteEFYQ1NwNFFNWmluOGFidkNYM3I1T2dueE5jQ2VyQ3pJdUMwLXpka1N1UG0wcV9DVVdBS2NmM0c2MWdfTmpZSXZCeHM2MEExbDlHSnF6SWhEdTNIUVVrRTBTelR1cGZ3UXlvTFBqRlJtSDVjTHh4OGpOQVF1WGFtazM0bTRlUzBDZmYwRkg5WW5uOS1HV0RQNy1hTXJkV2FSTEFpMHlCeGVEblo2czhudHJ3aUhFUXhTVjB4aTRkTjZpZUh0TmRaeHIzb2RqWl9Qd09UNnJB?oc=5",
-    "source": "Planeta Boca Juniors",
-    "date": "2026-12-08T15:51:08.000Z",
+    "title": "Boca festeja el Día del Hincha en la Bombonera: cómo será el 12/12",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdFl4b0UyT1NUMWE5anJaY00wc1dZNGVaNVNlRjNvSzZROGdlZlpSbFBVUjV4b1Vpc3d1MkJZdkRCMHlIdGdJOU5NQWtlaEtWRGNWNFlqWndYVGlpMzNUZktTVGhldjhlUEptNVljdVhTSjNDN2dEQndRb040T05yXzFTNEp2T0FiUmI3TWlSVDNGaFBJdmln0gGcAUFVX3lxTE5SazRldXRGLTVmRDhaN1FBWG51a2x3SlZvdzJud2pTVW9mNWQ1RjgxYVBTRHZBVWpRcmFycV9mLWxaQmN4NV9TR1FuT29HcUNjd2szUXh2Sk5CNUFMaloyaVlpT2tTRVp5TFdzc2M5Z1NZWHFuMWdDTVpSRld4T216QzllMURic2g2a081RldIdENuS1RWNktjejNLcQ?oc=5",
+    "source": "Olé",
+    "date": "2026-12-08T22:36:41.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Boca Juniors prepara el mercado de pases 2027: los tres puestos que busca reforzar para pelear la Copa Libertadores",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORGFIYTlYbUNkZkFLalE2ZllXX2xWNmxzNmFHNFYtcFhOR1F0NXhqQmVWcFJjb18tcnAxQlZXSjEzaTVYSzliWWU4VmRyTlA0N1EtUXByUnBrb3BKNWYzak1SdXdxRzJNVlY5eXBCMW9sYUxJbGl1RXA5WkVYb0lMbU5QZy16bFdYQk5SLXpOdzlyTkFEdmVTTU9rLWdOM0lFN3hRQVlfcHBzTGNJV055a0lmY2g4QU1NYllBR3dsVWs0R2d1eURnOXVBbnN2MWYzOWg2RklCZjdrVWhjTjdRTjJlNXowMlA3Si1Bb1hQbzE?oc=5",
+    "source": "Corrientes Hoy",
+    "date": "2026-12-08T22:31:07.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Boca abrirá La Bombonera para el Día del Hincha: entradas y los detalles del festejo",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM1JMaGdDVi05WGhfaDBBdnI1V1pQWmxfeEFfV2pEZ1NZYmY1cm1CQ2FkNDVTZ2ZJV2RUWDZGcmhKSm1QaGVsRHpYNEhqWTBvT2MzXzB0TjFHbHcxLUJFbWwzM0RlSnV6UkRVRDRmSEpiT3d1ZXllVF9wX2JrZ29wZXJiX0g0SU14clZsZWt6MTI2cVZnTkE4aGJTQkg4UWhjNFp3blNBY0plUVVsRUNDMHktM2NzREJYMlBuUmdWNjg?oc=5",
+    "source": "TyC Sports",
+    "date": "2026-12-08T22:29:25.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Los entrenadores de Boca predio asistieron a la final de reserva",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWGhqWjAwWkpFWXpBVUFRX3pXQWhNWDdqLWdGazMwdlh3cGNaZHIwNEo5M3ZVU01KMm5OckFrYXR1X3BNOTZ1UHZRWE1MelJrMG9Rdjh5RkIyRHgwUTYtSmVNZzRRQ0tyenpyM3hCWHoteHRjNEI3THZLN3F4a0tDZzFGS1RCcnppZEMwc3dWZEIyME4wRVFtODFuX0tUY2ZnUW01LW9R?oc=5",
+    "source": "Olé",
+    "date": "2026-12-08T22:16:16.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Diego Markic en la final de reserva: \"Hay mucho futuro en Boca Predio\"",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGY2ODloN1hsWU0wVmVDdU9JOUN1R2hFd3AwMzZpN0FqaUtkUXdaMWhCTzJWU2tZRFl6LTVyN0J6QV9HZWN0WXVlVWJvSHVWX0g3VmRJOEM4NDByTkVvWGQ2RFNBN3c3Z0tPd2pHN2JzeHlRWFNrRHloYXhHSHdXQXk2eWdqdFJVMHBpR2RHcjF5ZWJPbDZxQmhmYkljZXF2?oc=5",
+    "source": "Olé",
+    "date": "2026-12-08T22:07:55.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Martín Palermo se defendió tras saludar a hinchas de Boca: \"A quien le moleste, se lo debe bancar\"",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOWYxcjF4eXB6VmpHdXdXOC1rWnJZR1V6YUN2TDh5NzJhYmlEbVFxMHNsWEl6VFNpRGtFOWVjU3NoOEpWb1gxd2kweGEtcHhoQkFUUGMzSkRLUjk3Q1gtYjBzQnc4d1N1TWJMbWVwSlN1UFVoOGN2X0lSa3VRcUc0WHRYNFlGRHgtRVFXSkNYaGlVcTJ0YlZZM1QtaGFIZG9kRGZnQlVvRVNuVWQ4dkt2enRkQlh6anpPczlyVmdhTFBZRWVHcXAyZ1JDRVhjWHBRSzRPdGVQbmhwOFp6UWFF0gHkAUFVX3lxTE5TYmNiUnVxNG9QQkdkdTdERUZvQmNJZFF5dVVuOUpSenlpZ3BNVzdKaERPd2Myb0kxb05EV29ONWNzeU9tOFREOVZLN3dIN01icnRZWkNHaHlmRkV1bW9rTlVRbFhFTVNXV0Z5NUplM3Jkc3Rxd0Y5SFppcjFBRGJqVFo0RGM4U0g0R3Fobm50TWV5M056MW0wYUJ1UkdMdFhYVDctOWc1R3N0dVdLcndUQ09GX1hxUnR2em8zcFZ0NjM0T1JqcWg5bWtrNEVhQ0xJVmdnazgyaWdzMXA0U1Fzb3JGOQ?oc=5",
+    "source": "Cadena 3 Argentina",
+    "date": "2026-12-08T22:06:44.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Boca recibirá a sus hinchas en La Bombonera el 12 de diciembre: los detalles",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlxaG5vYXltN2c4OUhSaXd4bW1BcFdOWFBwdDV4bTB2N21rQm5LaE5laHdDdUhyRzZLZ3Nic1Y4ZGJSQS11bU5zQ2xKNm41WnRBSVQ5bVVfTUQ5Z0pHTE03ei0tdFJiQy1RNVM1ZWpUWHBURUFIYjl0Qm03Y2J0a3pKbTltVV8xVl9nYXhwM20yUWxmVjNXRW9xanNwSHFzMGstUmZn0gGrAUFVX3lxTFBlZzFaMU9rZzdaaDZwczY1R0J1OV85a0YwWG5Dd250T1E2WVdOR3JTZ0c0Nl9uVUpXSDhmM0ZPUW9FUHIwWkNtMXU0ckY4VnR1MGtNUWVCblozdUhRQWZQUzY1NDFncTBCQzZXQnpiWENTODlHX0h1bmNSOE9sQl9lOUJYN0RyNFdmTkZpUDJqNGlGVlBZV3lEMmdldVlTY1hwNlBueFNibjRMOA?oc=5",
+    "source": "Bolavip Argentina",
+    "date": "2026-12-08T21:59:04.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "La hermana de Paredes confesó que se opuso a su regreso a Boca: “Volvés para ser ídolo”",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU2VvSGc1aUlVMEwwUnBJRkRHUnFaZ2FwRVRxcWFValozcXRweUQxLVNxRnlmLXM0UjJoTldHekJTSnY4QUx5M0cwVkxKcVloMHVDQ1JIOG1iRFVHaVNHT2hiVVhvTGFGZDBsQmYyZTMyVHpJanRDY0xSUWtKRVBnZ1JXQXkxLUZZTXZBRTlKT2ZYY1FKSDlHdkEwaC1Ca2RILTJabXNfRFloVVYzSU82bEhn0gG3AUFVX3lxTE1mdGlUTkxPdkR3ZGdZdHY1SGlBa0FlTUF3am5wYjByUmZNVmZFOU03Nl9vTjJMcmZJZGZEYjVOZU9zQ2N0UllTelVDVzRiZGJUT0c5Wm9MTzlyZDU2SHVfVXVpbER2Nmp4Vi0zRGhIQktZX3dpRDEyRzJ0bDJIZUxIVC1wTVBOWnhBY1RrMGVlRXpWRDJWWS1DandodVlPZG9WRTBES2RmTExQSi1kdG5nMzZoUFd1Yw?oc=5",
+    "source": "Bolavip Argentina",
+    "date": "2026-12-08T21:39:47.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Torneo Proyección Clausura 2026: La formación Albiazul para enfrentar a Boca Juniors",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNemxzYnVGYVd3OEkxUHpnZDRVQm10WlU0WmpxWHRJakR2WTdXQl9oVXJsQ3lkdUl5TXFuQm11aDMyMzViWGNOSnpGQUg5Tk9nR2RqNENfbE1QUWo0YmxhUnJ5N2NZR21UVzZLaHkzOVpsNl9KNGx4OGh3S3RDLXp1WWNSZGgtN1BQanp4Mmp6ZHgtR1FrNk5IemN1ckRaZHl5ZWZkSS1yZFo4OXRRVThHekNPcUMwNlE?oc=5",
+    "source": "Club Atlético Talleres",
+    "date": "2026-12-08T21:33:43.000Z",
     "lang": "es"
    }
   ],
   "fortitudo": [
    {
-    "title": "Avellino Basket, sconfitta di misura al PalaDelMauro: la Fortitudo Bologna passa 64-67",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JYXAyUFZGT2Z1ODdyNG5wZVY0TFRmS0wyRU5vNFVNX3o1T0c5N2o4UmI4YS12ZjlWMy1HQmhENUtiRnVrQ01VTWpTb283ZzloWjM5bXhWUG9QTmZXTFdGZDRPOU5adXFtU0VhMlVxY0M?oc=5",
-    "source": "Orticalab",
-    "date": "2026-12-07T09:02:23.000Z",
+    "title": "Basket serie A2: l’intervista. Sarto: \"La Fortitudo è in crescita. Devo essere più solido in difesa. I nostri tifosi? Incredibili e unici»",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNakxWUDJpaGVmS3JIb2c3cjNVa0NGUW5CWXBDaXN4Ym1WVXk4UGFyT3Q2eU9uLUR1VUxjOWFBRHhLdWRNQUFtWklwVWhuOUVnX0NOSWVuZWZhNzVBam9xYjIyTzFvbGZkT2dnNEpZWWtueHE0cHlRRGJtTS03SkVyYjdDZWFZcWd1alBUWHVYWFZXZExSc21TV25QdS1Bd0lH?oc=5",
+    "source": "Il Resto del Carlino",
+    "date": "2026-12-08T07:11:25.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Pallacanestro Fortitudo Bologna - Rieti verso il sold out.",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdE8yY2IzTjJfbWhJX0JWemlQUndXTXlreDJkOXVlQm1udTZPV2JaYm05SG44RXNzc1VkVWMzYU44U3BvNjhadjVfOUJrWHVWU1FWMUR4MzMzb0lWUGFkWllsN2ZHcUhjcXY5Qm8zNHBfSmlOQ0pBUlprY0lYdXhyN3F1eDF0cWx3THFJSXpSbGpPZDg?oc=5",
+    "source": "Marche Sport",
+    "date": "2026-12-08T03:37:01.000Z",
     "lang": "it"
    },
    {
@@ -448,10 +455,10 @@
     "lang": "it"
    },
    {
-    "title": "BASKET: La Effe non si ferma: Avellino battuta, aggancio in testa",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc2c2VjlWRG03ZVYxbUg2Y3NtTkJHWU1SNzlLTkVZdmNMSkVwblBKR0lQYUhCSVAtV29EM3N6clBQQldnbzNRejFXZ2pEM0p6UE9xUFBaekdCZ002aFd0WFBSUzVoQ1pSNm5LNnpkTzhjRTNTN0lCSTBiMzZwZkRWQnhtTHo0YmhaM0xoWE10VUc5YW55blZud2NSRHU2dWZDQ0Y1ZQ?oc=5",
-    "source": "Teleromagna",
-    "date": "2026-12-06T09:14:00.000Z",
+    "title": "Halley Campania Avellino Basket-Fortitudo Bologna 64-67, gli highlights",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ1BmVzdNVFltUTZpdmp5NjBuNGRFWGYyTXhVYkg1ME1EYUNVODk5VDg2OUhmLUZsUVhBUVhtTGo3NlgxaW8yQjhoOFFtYUtQV2hfU0dsakZLVDlRUlNfQ2lROWw1WTMxc19nTUE3TEFCNHFKVTRGTWZpRHpvYkJTc0FqaENTRExfU2VwN3YzWHNuWUhuckVJV1dESDRSWVllTzZF?oc=5",
+    "source": "Avlive",
+    "date": "2026-12-06T09:44:59.000Z",
     "lang": "it"
    },
    {
@@ -483,6 +490,13 @@
     "lang": "it"
    },
    {
+    "title": "L'Halley Campania Avellino Basket cede in casa alla Fortitudo Bologna per 64-67",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdWFzdTB0YjFPVlU3QlpjVEV2X1RGZ29OOFJ2SFI5WjhQd0xMeFJ1UU54bnliMERjT3QzN2VCR2ZXbjlYOEp1WU1iUWduTXhsa09QbjVUeGZrbGNESE1pVlZfajRaX3p3UHR4RjBkb0lib0M4X01DNTdWLWVCakVmWEwxcm5WeEYyMGwzcVRvd1BJMkw3NXpvSFlzdHdnWXhuU2pjRUhsR2xtb0JzdUlR?oc=5",
+    "source": "Avlive",
+    "date": "2026-12-05T22:46:09.000Z",
+    "lang": "it"
+   },
+   {
     "title": "Fortitudo, colpo ad Avellino. Cavina: \"Vittoria dei ragazzi, saliamo la scala\". Le pagelle",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMENDY0dNdTMyQlJHNUlPQUY3VzlLN2Q1dHR4dTZVSEx3YVU4NTRlSGpSYnNlS0F6dHNrM2RqTGduclBkN2Y4dzhxU1ZpaGY0RzRnMjg0R2gxTmJSaElMMmNlOWxMUU1WYzZLOWhRMGZoRUpUbS0xckkxU1gwTHJBVzE0TEYyWmFKRmpWVEhNU0gybW4wYjFabGlRU2wxM1JrQmFxVm1OMDdfZzdTSjBQRFhibV82RUg0U0ZNVVp0YjBEeGU1OWo4UA?oc=5",
     "source": "BolognaToday",
@@ -490,17 +504,17 @@
     "lang": "it"
    },
    {
+    "title": "Avellino Basket ko contro la Fortitudo Bologna (64-67)",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTVlVUFZXbElyUVJYV1FuTVIwWF9TTjNoN0xleGt0V1N3ZGtzM1BEdl85enNrb3BNT2hGQ0k4QmtnNkkzeURBOXBMNmRiSVBpVGt5SGFUeV9TYUMwRnp4SFA1UTdvcEdwNnptMnI0MUY0VW9sUzRaSnc3ak02SWp0Z3BuZ1otMTRjNUVXcDVNX2swREY3ZXJDak0xS0x4S0tJMWlBeDYxQU5hSGVmNllIVdIBmwFBVV95cUxNX09Vc00zMzVTakZKek90VllJMmk4dlZZcC1IZGdFbkRtRktwSjl4U0s3YndnS2NRM1FESFN3QXMySHp4ZERuSm1fVkxyUXp5aWF2blowcVVfUnJ5RF9ScnVuRDdKMHF3Z0VrWXpSdHBGbE5oTlQ4b3dYVWdQZHhIX2lXaDBVTTk5ZDdDbXVYWDdWMGtiMEIxUDhmYw?oc=5",
+    "source": "Ottopagine",
+    "date": "2026-12-05T21:59:00.000Z",
+    "lang": "it"
+   },
+   {
     "title": "La Fortitudo Bologna sbanca ad Avellino e si prende tutto: vittoria e primato per una sola notte",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR21QU1lSWGlvOFVTQXFWdXIyTk1nc0hhUU5RY2Fhc3RYdTVlS3Z2OFZoWnp2Y3RpaTJjRzFIeU1NN2lLamQ4b0VLcjdTWnhpUXhuYmdJUnFNaU52OHpicDVjRjk3LXY3VTUyOVFReEZwVmlyUW1yOXNRM2RNcy1tN0xteDhwM2JyZkVwbWRIWnZGaW9NOHc?oc=5",
     "source": "Il Resto del Carlino",
     "date": "2026-12-05T21:47:12.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "La Fortitudo espugna Avellino e si prende la testa della classifica per una notte: le pagelle",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPMVJpZEhZek81SE5LZjZUR0w2T1h4d3VyMXZvZ2M1dnR4WXRvM1BUczYxbEJhSVo1R3RYVHRsd3RNajJCRHhIWWNtSlI1enFHV1pibThKVG1QclNfX2MwMU5ZaXBnQ3F6dmREdmh0WW02ME0xSURpVg?oc=5",
-    "source": "Backdoorpodcast.com",
-    "date": "2026-12-05T21:31:53.000Z",
     "lang": "it"
    },
    {
@@ -539,13 +553,6 @@
     "lang": "it"
    },
    {
-    "title": "Iscrizione al Codacons a 2 euro per gli abbonati Fortitudo",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMHhzemN6Q3daUnhCUENyM2NJRHpZNnpmdWNpSTNtOE41UTRNNU5SWkFENVRxYjRYQk92bXE4WndLNGE2T21WVXZXV3pWRHlsTUI5RHM4YjlEWm9fTTR2YVNJcWRKRFlNdzdlcjhiaTlqdlJoOEVQSkRuRWd4bDZtNjF6MTFjQnpUZ182QTZsRXRUbTAtRHA2ZThlV1RwWlltYUY0RVRLeXk?oc=5",
-    "source": "Bologna Basket",
-    "date": "2026-12-05T12:51:11.000Z",
-    "lang": "it"
-   },
-   {
     "title": "Gameday: oggi Halley Campania Avellino Basket-Flats Service Fortitudo Bologna alle 20",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcmFUcWk5Ymdlb2hLUll5WjFnN1BESHZucm9Bb1VUbjB1WXdEM0VZMGNTUmZGZTh5VVBNSnl0RlhKOURUWV9YSlJ4NVhoMzdxWGdsR2NVWTNaMEZGbEVsSGl0RjVDNzgtaEk1RGFvN3YzUUZzRjRXajZ0c0JESy13c0wzel9WTnNMeTBGTU43cDRTazdPRS11N2RoNzBoNEdfQmZxNXRMZzFxOXZObXBGYUFCYUVUY1F3MzFMdTAzd3E2QjFOb09kRlkxSm8?oc=5",
     "source": "Bologna Basket",
@@ -581,24 +588,10 @@
     "lang": "it"
    },
    {
-    "title": "Fortitudo Bologna - Sassari Altre partite: Live Basket Aggiornamenti",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOclBFbVFTMUxIUS1qR0xoS3dKSkYwbnVsd0lnYW1Edmw5R0xTY0x4Y1VtZlhaa3hSYzRIeUNZX28xYkE1VEQ4Y2cwSVVyTnZ5ZEdEMTNpZFA4VnZVTkNXR25jYnl1cjRfWi1RNFZEVGlGQk9OMUNvXzJBVWhmaXctZFMySVVfZmJmZ0M2YndOWklFNXJBMlMxMnNSQnhyaTh4SFcwVkNPZUQ?oc=5",
-    "source": "www.eurosport.it",
-    "date": "2026-12-04T14:14:53.000Z",
-    "lang": "it"
-   },
-   {
     "title": "Fortitudo Bologna ad Avellino per puntare alla vetta, Rimini a Pistoia per continuare a sognare",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZzRBSmZtR3A4RXEybTkzb2wxQ1N3czl2X3FjXzB1Mnc2QVpUdGJYSC1RZmtpV2NKRXBjRnVOWV9USFdfNmFtTWZhSGpLSEwtN3FENElfWUQ4Z19nb3dnMEtkMVBXTGNLaEtuUk1wTmZ2RmQ3Rk43X3FfU296V1pPR1ZLNG5lV0g1TGxWODBuU0FyQXp6X08waXVUQTRXb3pnM3lyN0dLa3h3cDV1Rk5TLUtEOTRGN2xkZzBnMlJoTGYzVmROMW5FYVFDQjVpNzYzUUNha1lPVzhISl9jWEgwZg?oc=5",
     "source": "San Marino Rtv",
     "date": "2026-12-04T11:32:00.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "La scomparsa di Franco Rizzardi, ex dirigente Progresso e Fortitudo",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeGhkU0tCWXlQdW5hb05KdUEwWS1RYm5DdFluckw2YVVXTDFFQkUzZkFoaURwVEtHRGItTVQ3bTUtaHp0WDY1RE9fdkhlT1lsczUwZ01oXzVIbUZHcGUzV2NVTFZxZXpBQVdQWGg1a28tRnB4cGpZaWlia054UklhZFIwTU80dTRSc3UwMG1kbzUyeDF1TmptdktMRFNwRGxfTVptcFA3VnVWYVQ2UkZWLXNBUmE?oc=5",
-    "source": "Bologna Basket",
-    "date": "2026-12-04T10:51:00.000Z",
     "lang": "it"
    },
    {
@@ -627,6 +620,13 @@
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR05GM1F2R1hLb2FvS3EycjVzQ2RvQ0RUWFNUeThDeUEyT3AyNVNWdHFQVXNKMzlEa3ZFOUY3bFV3NnVvX1U3bXFua0NmTGpNWmtQbDcxV1BMLXdtbWhYQi1SU0dZb2lDWUxscHhiMkFHS29IUFpGV0ZkOURMZXFRcHNlUHRVYVZWWG1qYzdxRHc5UW0yTVBKSGlieG82M2d4MWJiWTJOSXE?oc=5",
     "source": "eurosport.it",
     "date": "2026-12-02T20:10:09.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "La Fortitudo Bologna continua a vincere, Forlì cade a Sassari",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN19yWEU5NGU2LU9rb3h5Zjk5Ykg4MjdlTjFFZ2p0YXRHaWpEWDgyMnJvU2tpXzJFMmhCMVlKQlMzcEp5Sms3bG5odkQwWlJ3VmFpcEtpc3BVV09EOGVMS2Q4amp0YjAxdjU4Nm10WFhOSVdGZGFFX0JzRDBDSFphNHJtYnYyc0h4YWtYQ1Raalg3VGtJeGJxbjBsdVBxQjlpenZQVjNJcUZjeVZ2S01UTTd4TQ?oc=5",
+    "source": "San Marino Rtv",
+    "date": "2026-11-30T18:31:00.000Z",
     "lang": "it"
    },
    {
@@ -664,6 +664,13 @@
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZDZvZ0N1OEx5QWY5ZjZ5U2VGTTRrWWtIR2hBVzFEQmpTOWRwWWhwYkFUWGNwVEwyZEhnVGUya3J1ODB6ZlFOd3ZnWFFvcUNLcjdXVGVVcTZwTXJJS2tCV1FPR2xsa2dYcDVZRlJBWmptTUpLekh5M0VTVzVDb3NwU3ZhRVdJQzA4cFJqQUZxaVhpZWNuWGVWN0dFVDhSQnFHODhmdi15TV9lakFoSWFwTlNCSVB3YjNuM2JHR1dUbk5nckd1NmNJU1BpYXBiRnFFRDRlcktERGs3NUs3ZWdF?oc=5",
     "source": "Vu Nere Bologna",
     "date": "2026-12-06T14:01:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Juvecaserta, trasferta delicata a Cento: Lardo cerca la prima vittoria lontano dal PalaPiccolo",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWJYWFZ0bXZFWmpuLXJIV1I4M0J0aEJRcDYwT1FlUUNKOGNZYW9YM3IxWW5Oc2pKR0E1OXlGdnBTektFN2xDdzZfVjFzNjdxZ0R4R19tWmpNanhNcTNMblhxRU5KOHBOaldGeXQ0WmJCa0JERFZmNVlqZXlpem55T2l0dFZCZTBqclU4b3VhZC1mbmplOFQw?oc=5",
+    "source": "CasertaNews",
+    "date": "2026-12-05T11:38:48.000Z",
     "lang": "it"
    },
    {
