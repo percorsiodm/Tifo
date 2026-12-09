@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:24:33.466Z",
+ "updated": "2026-12-09T21:32:22.412Z",
  "matches": [
   {
    "team": "roma",
@@ -10,26 +10,48 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 1
-    },
-    {
-     "name": "Prime Video",
-     "n": 1
+     "n": 5
     }
    ],
    "sources": [
     {
-     "title": "Serie A | Lazio-Roma, dove vedere il derby in tv e in streaming",
-     "link": "https://www.lalaziosiamonoi.it/news/serie-lazio-roma-dove-vedere-derby-tv-streaming-256787",
-     "source": "La Lazio Siamo Noi",
+     "title": "Lazio-Roma sar&#224; gratis, dove vedere il derby in tv e streaming",
+     "link": "https://www.siamolaroma.it/2026/12/09/lazio-roma-sara-gratis-dove-vedere-il-derby-in-tv-e-streaming/",
+     "source": "Siamo la Roma",
      "channels": [
-      "DAZN",
-      "Prime Video"
+      "DAZN"
+     ]
+    },
+    {
+     "title": "Lazio-Roma: probabili formazioni, biglietti, dove vederla in tv e streaming",
+     "link": "https://www.ilromanista.eu/news/as-roma/174949/lazio-roma-probabili-formazioni-biglietti-dove-vederla-in-tv-e-streaming-1",
+     "source": "Il Romanista",
+     "channels": [
+      "DAZN"
+     ]
+    },
+    {
+     "title": "Lazio-Roma sar&#224; trasmesso gratis in streaming: ecco dove",
+     "link": "https://www.laziopress.it/news/495979499014/lazio-roma-gratis-su-dazn-orario-e-accesso-al-derby",
+     "source": "LazioPress.it",
+     "channels": [
+      "DAZN"
      ]
     }
    ],
-   "articles": 2,
-   "checked": "2026-12-09T06:24:35.951Z"
+   "articles": 8,
+   "checked": "2026-12-09T21:32:29.723Z"
+  },
+  {
+   "team": "roma",
+   "id": "401874813",
+   "date": "2026-12-19T19:45Z",
+   "home": "AS Roma",
+   "away": "Juventus",
+   "channels": [],
+   "sources": [],
+   "articles": 0,
+   "checked": "2026-12-09T21:32:30.999Z"
   },
   {
    "team": "fortitudo",
@@ -45,8 +67,8 @@
     }
    ],
    "sources": [],
-   "articles": 0,
-   "checked": "2026-12-09T06:24:37.083Z"
+   "articles": 1,
+   "checked": "2026-12-09T21:32:32.329Z"
   },
   {
    "team": "fortitudo",
@@ -63,7 +85,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-09T06:24:38.064Z"
+   "checked": "2026-12-09T21:32:33.133Z"
   },
   {
    "team": "juvecaserta",
@@ -80,7 +102,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-09T06:24:38.932Z"
+   "checked": "2026-12-09T21:32:33.960Z"
   },
   {
    "team": "juvecaserta",
@@ -97,7 +119,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-09T06:24:39.919Z"
+   "checked": "2026-12-09T21:32:34.904Z"
   }
  ]
 }
