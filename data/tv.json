@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:32:22.412Z",
+ "updated": "2026-12-10T09:58:01.509Z",
  "matches": [
   {
    "team": "roma",
@@ -10,7 +10,7 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 5
+     "n": 3
     }
    ],
    "sources": [
@@ -31,16 +31,16 @@
      ]
     },
     {
-     "title": "Lazio-Roma sar&#224; trasmesso gratis in streaming: ecco dove",
-     "link": "https://www.laziopress.it/news/495979499014/lazio-roma-gratis-su-dazn-orario-e-accesso-al-derby",
-     "source": "LazioPress.it",
+     "title": "Lazio-Roma e Milan-Como in streaming gratis: su DAZN due big match di Serie A in chiaro | DAZN News Italia",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWmFBOUJKaWFGZGFpUElxTmZxOGpBWE85V05saE1jMlRGTEV5ejhPSW1vRnRGazdlb09rVUpzYjVyVGdQVWp4SUcybDBRTW1GTmw5cmRGbkFnbVFuaFgzbnB4TVFLOUlCWG8yUkJyR3FYNFNuZ1J5RGhLb21OWG1UMDhZdjlNZkFrdDd3Q1lZUFZZNzgwREZyYzlDRmo0TU0yeEJneFZtdjZsVVZnVGpVUHp0d1ZaOGs?oc=5",
+     "source": "DAZN",
      "channels": [
       "DAZN"
      ]
     }
    ],
    "articles": 8,
-   "checked": "2026-12-09T21:32:29.723Z"
+   "checked": "2026-12-10T09:58:07.476Z"
   },
   {
    "team": "roma",
@@ -51,7 +51,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-09T21:32:30.999Z"
+   "checked": "2026-12-10T09:58:08.620Z"
   },
   {
    "team": "fortitudo",
@@ -68,7 +68,7 @@
    ],
    "sources": [],
    "articles": 1,
-   "checked": "2026-12-09T21:32:32.329Z"
+   "checked": "2026-12-10T09:58:09.757Z"
   },
   {
    "team": "fortitudo",
@@ -85,7 +85,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-09T21:32:33.133Z"
+   "checked": "2026-12-10T09:58:10.594Z"
   },
   {
    "team": "juvecaserta",
@@ -102,7 +102,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-09T21:32:33.960Z"
+   "checked": "2026-12-10T09:58:11.411Z"
   },
   {
    "team": "juvecaserta",
@@ -119,7 +119,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-09T21:32:34.904Z"
+   "checked": "2026-12-10T09:58:12.212Z"
   }
  ]
 }
