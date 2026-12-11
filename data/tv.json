@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:02:47.886Z",
+ "updated": "2026-12-11T19:21:18.358Z",
  "matches": [
   {
    "team": "roma",
@@ -10,10 +10,30 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 5
+     "n": 7
+    },
+    {
+     "name": "Sky Sport",
+     "n": 2
     }
    ],
    "sources": [
+    {
+     "title": "Lazio-Roma: dove vederla (gratis), orario e probabili formazioni del derby della Capitale",
+     "link": "https://www.ilmessaggero.it/sport/schede/lazio_roma_dove_vederla_gratis_dazn_come_fare_formazioni_derby_orario_serie_a_classifica-come_vedere_il_derby_gratuitamente-4-9945526.html",
+     "source": "Il Messaggero",
+     "channels": [
+      "DAZN"
+     ]
+    },
+    {
+     "title": "Lazio-Roma: dove vedere la partita, probabili formazioni e quote",
+     "link": "https://www.diretta.it/news/calcio-serie-a-lazio-roma-dove-vedere-la-partita-probabili-formazioni-e-quote/YgMui8dk/",
+     "source": "Diretta.it",
+     "channels": [
+      "DAZN"
+     ]
+    },
     {
      "title": "Lazio-Roma sar&#224; gratis, dove vedere il derby in tv e streaming",
      "link": "https://www.siamolaroma.it/2026/12/09/lazio-roma-sara-gratis-dove-vedere-il-derby-in-tv-e-streaming/",
@@ -21,27 +41,10 @@
      "channels": [
       "DAZN"
      ]
-    },
-    {
-     "title": "Formazioni Lazio-Roma: le ultime sulla partita e dove vederla in tv e streaming",
-     "link": "https://www.goal.com/it/notizie/formazioni-lazio-roma-le-ultime-sulla-partita-e-dove-vederla-in-tv-e-streaming/blt99745730b382ce60",
-     "source": "GOAL",
-     "channels": [
-      "DAZN",
-      "Sky Sport"
-     ]
-    },
-    {
-     "title": "Lazio-Roma, probabili formazioni e dove vederla",
-     "link": "https://www.lazialita.com/2026/12/10/lazio-roma-probabili-formazioni-e-dove-vederla-3/",
-     "source": "Lazialit&#224;",
-     "channels": [
-      "DAZN"
-     ]
     }
    ],
    "articles": 8,
-   "checked": "2026-12-11T03:02:55.502Z"
+   "checked": "2026-12-11T19:21:24.615Z"
   },
   {
    "team": "roma",
@@ -52,7 +55,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-11T03:02:56.848Z"
+   "checked": "2026-12-11T19:21:25.936Z"
   },
   {
    "team": "fortitudo",
@@ -85,7 +88,7 @@
     }
    ],
    "articles": 3,
-   "checked": "2026-12-11T03:03:02.464Z"
+   "checked": "2026-12-11T19:21:31.640Z"
   },
   {
    "team": "fortitudo",
@@ -102,7 +105,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-11T03:03:03.404Z"
+   "checked": "2026-12-11T19:21:32.588Z"
   },
   {
    "team": "juvecaserta",
@@ -113,19 +116,19 @@
    "channels": [
     {
      "name": "Rai Sport",
-     "n": 5
+     "n": 8
     },
     {
      "name": "Canale 5",
-     "n": 5
+     "n": 7
     },
     {
      "name": "RaiPlay",
-     "n": 4
+     "n": 7
     },
     {
      "name": "LNP Pass",
-     "n": 3
+     "n": 4
     }
    ],
    "sources": [
@@ -151,19 +154,19 @@
      ]
     },
     {
-     "title": "Juvecaserta, arriva l'Urania Milano. Lardo: «Un altro scontro molto delicato e difficile»",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPajNvVkNGa0prTFRCLWg3VzBzcUF3UkQ3VWFLM2hHakpGbm05d01HZEppejlEZG8tTXprTy11V01tcUYwMm51ajNweFRSVG01TXliby1EZ1lQb3dENVBTS2pTNUVidWdNR0I4d2xheFZ5Z3RTcExhMHlUZTRqRUk2TFJUUGhZYXh6aEdVeWFqZjl2TVN0UE9WWXpkX3NvNlZtdDY3TFkwaUtwYmVJemZTcjBJQTZpWFg3Y2hKYVdVSQ?oc=5",
-     "source": "Pianeta Basket",
+     "title": "Juvecaserta-Urania Milano: dove vedere la partita in tv e streaming | Basket Serie A2",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdmpuVEFVMG5VOFozVUlRYWEtZWlCTmtoOHBpWGY0ZVNfUW9xTG1Ld2VXTEJ1Wl9obGdmWEQzTGtPb1BjRlV6Q2JZUy1DOG1xTkpSUm42d084QjJzeTB5NFZpckFzLWNmQjdQcjNzQkVCV0dZMWoyblpWTEFPZ0wzSXZQaG9uOXJILW1vY0Q1Z3lFUVowUzBtNVN3Z2pKQURIckl3SWF1dFEwVWtmSFBfTHFGQ3VlX001R1lvRFZsR1JhdHUtZGdKMFJqSkVLWGRJWU9kLWRsSQ?oc=5",
+     "source": "Vu Nere Bologna",
      "channels": [
-      "Rai Sport",
       "Canale 5",
+      "Rai Sport",
       "RaiPlay",
       "LNP Pass"
      ]
     }
    ],
-   "articles": 6,
-   "checked": "2026-12-11T03:03:10.826Z"
+   "articles": 8,
+   "checked": "2026-12-11T19:21:41.684Z"
   },
   {
    "team": "juvecaserta",
@@ -180,7 +183,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-11T03:03:11.701Z"
+   "checked": "2026-12-11T19:21:42.866Z"
   }
  ]
 }
