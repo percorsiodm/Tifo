@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:58:01.509Z",
+ "updated": "2026-12-11T03:02:47.886Z",
  "matches": [
   {
    "team": "roma",
@@ -10,7 +10,7 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 3
+     "n": 5
     }
    ],
    "sources": [
@@ -23,24 +23,25 @@
      ]
     },
     {
-     "title": "Lazio-Roma: probabili formazioni, biglietti, dove vederla in tv e streaming",
-     "link": "https://www.ilromanista.eu/news/as-roma/174949/lazio-roma-probabili-formazioni-biglietti-dove-vederla-in-tv-e-streaming-1",
-     "source": "Il Romanista",
+     "title": "Formazioni Lazio-Roma: le ultime sulla partita e dove vederla in tv e streaming",
+     "link": "https://www.goal.com/it/notizie/formazioni-lazio-roma-le-ultime-sulla-partita-e-dove-vederla-in-tv-e-streaming/blt99745730b382ce60",
+     "source": "GOAL",
      "channels": [
-      "DAZN"
+      "DAZN",
+      "Sky Sport"
      ]
     },
     {
-     "title": "Lazio-Roma e Milan-Como in streaming gratis: su DAZN due big match di Serie A in chiaro | DAZN News Italia",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWmFBOUJKaWFGZGFpUElxTmZxOGpBWE85V05saE1jMlRGTEV5ejhPSW1vRnRGazdlb09rVUpzYjVyVGdQVWp4SUcybDBRTW1GTmw5cmRGbkFnbVFuaFgzbnB4TVFLOUlCWG8yUkJyR3FYNFNuZ1J5RGhLb21OWG1UMDhZdjlNZkFrdDd3Q1lZUFZZNzgwREZyYzlDRmo0TU0yeEJneFZtdjZsVVZnVGpVUHp0d1ZaOGs?oc=5",
-     "source": "DAZN",
+     "title": "Lazio-Roma, probabili formazioni e dove vederla",
+     "link": "https://www.lazialita.com/2026/12/10/lazio-roma-probabili-formazioni-e-dove-vederla-3/",
+     "source": "Lazialit&#224;",
      "channels": [
       "DAZN"
      ]
     }
    ],
    "articles": 8,
-   "checked": "2026-12-10T09:58:07.476Z"
+   "checked": "2026-12-11T03:02:55.502Z"
   },
   {
    "team": "roma",
@@ -51,7 +52,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-10T09:58:08.620Z"
+   "checked": "2026-12-11T03:02:56.848Z"
   },
   {
    "team": "fortitudo",
@@ -62,13 +63,29 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 0,
-     "always": true
+     "n": 2
     }
    ],
-   "sources": [],
-   "articles": 1,
-   "checked": "2026-12-10T09:58:09.757Z"
+   "sources": [
+    {
+     "title": "Basket A2/M, Brindisi-Fortitudo Bologna: big match al PalaPentassuglia",
+     "link": "https://www.antennasud.com/basket-a2-m-brindisi-fortitudo-bologna-big-match-al-palapentassuglia/",
+     "source": "Antenna Sud",
+     "channels": [
+      "LNP Pass"
+     ]
+    },
+    {
+     "title": "Vexuvo match sponsor Valtur Brindisi-Flats Service Fortitudo Bologna",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNXFnYjdVTl9QZVRpeEp2SC02bWRDVEs0X01tel9oTFplckpyXzNuM0Fac2p1dVFGZWdidWZtby1aelRzSkozM1lEbnhUYU1fRXJObERPd0otQU1qU2ZBaDNSNEFoMlVydFlzOTZYSzdNUFo0Um5zVllvclphcGQxSEFEcFh4aFFBeUU0djlBSFhJa1gwY29jTkQyVDdtY18zUXF3blFGS2I3QQ?oc=5",
+     "source": "Brundisium.net",
+     "channels": [
+      "LNP Pass"
+     ]
+    }
+   ],
+   "articles": 3,
+   "checked": "2026-12-11T03:03:02.464Z"
   },
   {
    "team": "fortitudo",
@@ -85,7 +102,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-10T09:58:10.594Z"
+   "checked": "2026-12-11T03:03:03.404Z"
   },
   {
    "team": "juvecaserta",
@@ -95,14 +112,58 @@
    "away": "Urania Milano",
    "channels": [
     {
+     "name": "Rai Sport",
+     "n": 5
+    },
+    {
+     "name": "Canale 5",
+     "n": 5
+    },
+    {
+     "name": "RaiPlay",
+     "n": 4
+    },
+    {
      "name": "LNP Pass",
-     "n": 0,
-     "always": true
+     "n": 3
     }
    ],
-   "sources": [],
-   "articles": 0,
-   "checked": "2026-12-10T09:58:11.411Z"
+   "sources": [
+    {
+     "title": "Juvecaserta, arriva l'Urania Milano. Lardo: &#171;Un altro scontro molto delicato e difficile&#187;",
+     "link": "https://www.pianetabasket.com/serie-a2/juvecaserta-arriva-lurania-milano-lardo-un-altro-scontro-molto-delicato-e-difficile",
+     "source": "Pianeta Basket",
+     "channels": [
+      "Rai Sport",
+      "Canale 5",
+      "RaiPlay",
+      "LNP Pass"
+     ]
+    },
+    {
+     "title": "Juvecaserta-Urania Milano: sfida all'ex Sacripanti e ai fratelli Gentile",
+     "link": "https://www.casertanews.it/sport/basket/juvecaserta-urania-milano-raisport-xiv-giornata.html",
+     "source": "CasertaNews",
+     "channels": [
+      "Rai Sport",
+      "Canale 5",
+      "LNP Pass"
+     ]
+    },
+    {
+     "title": "Juvecaserta, arriva l'Urania Milano. Lardo: «Un altro scontro molto delicato e difficile»",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPajNvVkNGa0prTFRCLWg3VzBzcUF3UkQ3VWFLM2hHakpGbm05d01HZEppejlEZG8tTXprTy11V01tcUYwMm51ajNweFRSVG01TXliby1EZ1lQb3dENVBTS2pTNUVidWdNR0I4d2xheFZ5Z3RTcExhMHlUZTRqRUk2TFJUUGhZYXh6aEdVeWFqZjl2TVN0UE9WWXpkX3NvNlZtdDY3TFkwaUtwYmVJemZTcjBJQTZpWFg3Y2hKYVdVSQ?oc=5",
+     "source": "Pianeta Basket",
+     "channels": [
+      "Rai Sport",
+      "Canale 5",
+      "RaiPlay",
+      "LNP Pass"
+     ]
+    }
+   ],
+   "articles": 6,
+   "checked": "2026-12-11T03:03:10.826Z"
   },
   {
    "team": "juvecaserta",
@@ -119,7 +180,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-10T09:58:12.212Z"
+   "checked": "2026-12-11T03:03:11.701Z"
   }
  ]
 }
