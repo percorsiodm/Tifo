@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:21:18.358Z",
+ "updated": "2026-12-12T10:16:45.841Z",
  "matches": [
   {
    "team": "roma",
@@ -10,11 +10,7 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 7
-    },
-    {
-     "name": "Sky Sport",
-     "n": 2
+     "n": 8
     }
    ],
    "sources": [
@@ -27,11 +23,12 @@
      ]
     },
     {
-     "title": "Lazio-Roma: dove vedere la partita, probabili formazioni e quote",
-     "link": "https://www.diretta.it/news/calcio-serie-a-lazio-roma-dove-vedere-la-partita-probabili-formazioni-e-quote/YgMui8dk/",
-     "source": "Diretta.it",
+     "title": "Lazio-Roma, dove vederla in tv e streaming: canale, orario, formazioni del derby",
+     "link": "https://www.calciomercato.com/notizie/lazio-roma-dove-vederla-in-tv-e-streaming-canale-orario-formazioni-del-derby/blt5bba9b3a760532c7",
+     "source": "Calciomercato.com",
      "channels": [
-      "DAZN"
+      "DAZN",
+      "Prime Video"
      ]
     },
     {
@@ -44,7 +41,7 @@
     }
    ],
    "articles": 8,
-   "checked": "2026-12-11T19:21:24.615Z"
+   "checked": "2026-12-12T10:16:53.676Z"
   },
   {
    "team": "roma",
@@ -54,8 +51,8 @@
    "away": "Juventus",
    "channels": [],
    "sources": [],
-   "articles": 0,
-   "checked": "2026-12-11T19:21:25.936Z"
+   "articles": 2,
+   "checked": "2026-12-12T10:16:56.204Z"
   },
   {
    "team": "fortitudo",
@@ -66,7 +63,7 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 2
+     "n": 1
     }
    ],
    "sources": [
@@ -77,18 +74,10 @@
      "channels": [
       "LNP Pass"
      ]
-    },
-    {
-     "title": "Vexuvo match sponsor Valtur Brindisi-Flats Service Fortitudo Bologna",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNXFnYjdVTl9QZVRpeEp2SC02bWRDVEs0X01tel9oTFplckpyXzNuM0Fac2p1dVFGZWdidWZtby1aelRzSkozM1lEbnhUYU1fRXJObERPd0otQU1qU2ZBaDNSNEFoMlVydFlzOTZYSzdNUFo0Um5zVllvclphcGQxSEFEcFh4aFFBeUU0djlBSFhJa1gwY29jTkQyVDdtY18zUXF3blFGS2I3QQ?oc=5",
-     "source": "Brundisium.net",
-     "channels": [
-      "LNP Pass"
-     ]
     }
    ],
    "articles": 3,
-   "checked": "2026-12-11T19:21:31.640Z"
+   "checked": "2026-12-12T10:16:58.669Z"
   },
   {
    "team": "fortitudo",
@@ -105,68 +94,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-11T19:21:32.588Z"
-  },
-  {
-   "team": "juvecaserta",
-   "id": "2584930",
-   "date": "2026-12-11T20:00:00.000Z",
-   "home": "JuveCaserta Basket",
-   "away": "Urania Milano",
-   "channels": [
-    {
-     "name": "Rai Sport",
-     "n": 8
-    },
-    {
-     "name": "Canale 5",
-     "n": 7
-    },
-    {
-     "name": "RaiPlay",
-     "n": 7
-    },
-    {
-     "name": "LNP Pass",
-     "n": 4
-    }
-   ],
-   "sources": [
-    {
-     "title": "Juvecaserta, arriva l'Urania Milano. Lardo: &#171;Un altro scontro molto delicato e difficile&#187;",
-     "link": "https://www.pianetabasket.com/serie-a2/juvecaserta-arriva-lurania-milano-lardo-un-altro-scontro-molto-delicato-e-difficile",
-     "source": "Pianeta Basket",
-     "channels": [
-      "Rai Sport",
-      "Canale 5",
-      "RaiPlay",
-      "LNP Pass"
-     ]
-    },
-    {
-     "title": "Juvecaserta-Urania Milano: sfida all'ex Sacripanti e ai fratelli Gentile",
-     "link": "https://www.casertanews.it/sport/basket/juvecaserta-urania-milano-raisport-xiv-giornata.html",
-     "source": "CasertaNews",
-     "channels": [
-      "Rai Sport",
-      "Canale 5",
-      "LNP Pass"
-     ]
-    },
-    {
-     "title": "Juvecaserta-Urania Milano: dove vedere la partita in tv e streaming | Basket Serie A2",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdmpuVEFVMG5VOFozVUlRYWEtZWlCTmtoOHBpWGY0ZVNfUW9xTG1Ld2VXTEJ1Wl9obGdmWEQzTGtPb1BjRlV6Q2JZUy1DOG1xTkpSUm42d084QjJzeTB5NFZpckFzLWNmQjdQcjNzQkVCV0dZMWoyblpWTEFPZ0wzSXZQaG9uOXJILW1vY0Q1Z3lFUVowUzBtNVN3Z2pKQURIckl3SWF1dFEwVWtmSFBfTHFGQ3VlX001R1lvRFZsR1JhdHUtZGdKMFJqSkVLWGRJWU9kLWRsSQ?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "Canale 5",
-      "Rai Sport",
-      "RaiPlay",
-      "LNP Pass"
-     ]
-    }
-   ],
-   "articles": 8,
-   "checked": "2026-12-11T19:21:41.684Z"
+   "checked": "2026-12-12T10:16:59.556Z"
   },
   {
    "team": "juvecaserta",
@@ -183,7 +111,24 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-11T19:21:42.866Z"
+   "checked": "2026-12-12T10:17:00.294Z"
+  },
+  {
+   "team": "juvecaserta",
+   "id": "2584949",
+   "date": "2026-12-20T17:00:00.000Z",
+   "home": "New Basket Brindisi",
+   "away": "JuveCaserta Basket",
+   "channels": [
+    {
+     "name": "LNP Pass",
+     "n": 0,
+     "always": true
+    }
+   ],
+   "sources": [],
+   "articles": 0,
+   "checked": "2026-12-12T10:17:01.177Z"
   }
  ]
 }
