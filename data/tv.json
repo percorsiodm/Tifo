@@ -1,58 +1,30 @@
 {
- "updated": "2026-12-13T02:12:15.244Z",
+ "updated": "2026-12-13T16:26:10.590Z",
  "matches": [
-  {
-   "team": "roma",
-   "id": "401875007",
-   "date": "2026-12-13T11:30Z",
-   "home": "Lazio",
-   "away": "AS Roma",
-   "channels": [
-    {
-     "name": "DAZN",
-     "n": 7
-    }
-   ],
-   "sources": [
-    {
-     "title": "Lazio- Roma: dove vederla in diretta tv e streaming, probabili formazioni",
-     "link": "https://www.repubblica.it/sport/calcio/serie-a/2026/12/13/news/lazio_roma_dove_vedere_tv_probabili_formazioni-425791048/",
-     "source": "la Repubblica",
-     "channels": [
-      "DAZN"
-     ]
-    },
-    {
-     "title": "Lazio-Roma, dove vederla in tv e streaming: canale, orario, formazioni del derby",
-     "link": "https://www.calciomercato.com/notizie/lazio-roma-dove-vederla-in-tv-e-streaming-canale-orario-formazioni-del-derby/blt5bba9b3a760532c7",
-     "source": "Calciomercato.com",
-     "channels": [
-      "DAZN",
-      "Prime Video"
-     ]
-    },
-    {
-     "title": "Lazio-Roma: probabili formazioni, dove e come vedere la partita gratis",
-     "link": "https://it.blastingnews.com/calcio/2026/12/lazio-roma-probabili-formazioni-dove-e-come-vedere-la-partita-gratis-004219303.html",
-     "source": "Blasting News",
-     "channels": [
-      "DAZN"
-     ]
-    }
-   ],
-   "articles": 8,
-   "checked": "2026-12-13T02:12:21.430Z"
-  },
   {
    "team": "roma",
    "id": "401874813",
    "date": "2026-12-19T19:45Z",
    "home": "AS Roma",
    "away": "Juventus",
-   "channels": [],
-   "sources": [],
+   "channels": [
+    {
+     "name": "Sportitalia",
+     "n": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Juventus-Roma Primavera: dove vederla in diretta TV e streaming",
+     "link": "https://www.ilbianconero.com/liste/juventus-roma-primavera-dove-vederla-in-diretta-tv-e-streaming/blt3cf72d6f94a57e80",
+     "source": "il BiancoNero",
+     "channels": [
+      "Sportitalia"
+     ]
+    }
+   ],
    "articles": 2,
-   "checked": "2026-12-13T02:12:24.137Z"
+   "checked": "2026-12-13T16:26:13.749Z"
   },
   {
    "team": "fortitudo",
@@ -69,7 +41,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-13T02:12:25.152Z"
+   "checked": "2026-12-13T16:26:14.606Z"
   },
   {
    "team": "fortitudo",
@@ -86,7 +58,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-13T02:12:26.286Z"
+   "checked": "2026-12-13T16:26:15.601Z"
   },
   {
    "team": "juvecaserta",
@@ -103,7 +75,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-13T02:12:27.165Z"
+   "checked": "2026-12-13T16:26:16.739Z"
   },
   {
    "team": "juvecaserta",
@@ -120,7 +92,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-13T02:12:28.095Z"
+   "checked": "2026-12-13T16:26:17.727Z"
   }
  ]
 }
