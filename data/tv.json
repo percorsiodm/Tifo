@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:16:45.841Z",
+ "updated": "2026-12-13T02:12:15.244Z",
  "matches": [
   {
    "team": "roma",
@@ -10,14 +10,14 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 8
+     "n": 7
     }
    ],
    "sources": [
     {
-     "title": "Lazio-Roma: dove vederla (gratis), orario e probabili formazioni del derby della Capitale",
-     "link": "https://www.ilmessaggero.it/sport/schede/lazio_roma_dove_vederla_gratis_dazn_come_fare_formazioni_derby_orario_serie_a_classifica-come_vedere_il_derby_gratuitamente-4-9945526.html",
-     "source": "Il Messaggero",
+     "title": "Lazio- Roma: dove vederla in diretta tv e streaming, probabili formazioni",
+     "link": "https://www.repubblica.it/sport/calcio/serie-a/2026/12/13/news/lazio_roma_dove_vedere_tv_probabili_formazioni-425791048/",
+     "source": "la Repubblica",
      "channels": [
       "DAZN"
      ]
@@ -32,16 +32,16 @@
      ]
     },
     {
-     "title": "Lazio-Roma sar&#224; gratis, dove vedere il derby in tv e streaming",
-     "link": "https://www.siamolaroma.it/2026/12/09/lazio-roma-sara-gratis-dove-vedere-il-derby-in-tv-e-streaming/",
-     "source": "Siamo la Roma",
+     "title": "Lazio-Roma: probabili formazioni, dove e come vedere la partita gratis",
+     "link": "https://it.blastingnews.com/calcio/2026/12/lazio-roma-probabili-formazioni-dove-e-come-vedere-la-partita-gratis-004219303.html",
+     "source": "Blasting News",
      "channels": [
       "DAZN"
      ]
     }
    ],
    "articles": 8,
-   "checked": "2026-12-12T10:16:53.676Z"
+   "checked": "2026-12-13T02:12:21.430Z"
   },
   {
    "team": "roma",
@@ -52,32 +52,7 @@
    "channels": [],
    "sources": [],
    "articles": 2,
-   "checked": "2026-12-12T10:16:56.204Z"
-  },
-  {
-   "team": "fortitudo",
-   "id": "2584931",
-   "date": "2026-12-12T19:30:00.000Z",
-   "home": "New Basket Brindisi",
-   "away": "Fortitudo Pallacanestro Bologna",
-   "channels": [
-    {
-     "name": "LNP Pass",
-     "n": 1
-    }
-   ],
-   "sources": [
-    {
-     "title": "Basket A2/M, Brindisi-Fortitudo Bologna: big match al PalaPentassuglia",
-     "link": "https://www.antennasud.com/basket-a2-m-brindisi-fortitudo-bologna-big-match-al-palapentassuglia/",
-     "source": "Antenna Sud",
-     "channels": [
-      "LNP Pass"
-     ]
-    }
-   ],
-   "articles": 3,
-   "checked": "2026-12-12T10:16:58.669Z"
+   "checked": "2026-12-13T02:12:24.137Z"
   },
   {
    "team": "fortitudo",
@@ -94,7 +69,24 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-12T10:16:59.556Z"
+   "checked": "2026-12-13T02:12:25.152Z"
+  },
+  {
+   "team": "fortitudo",
+   "id": "2584947",
+   "date": "2026-12-20T17:00:00.000Z",
+   "home": "Forli",
+   "away": "Fortitudo Pallacanestro Bologna",
+   "channels": [
+    {
+     "name": "LNP Pass",
+     "n": 0,
+     "always": true
+    }
+   ],
+   "sources": [],
+   "articles": 0,
+   "checked": "2026-12-13T02:12:26.286Z"
   },
   {
    "team": "juvecaserta",
@@ -111,7 +103,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-12T10:17:00.294Z"
+   "checked": "2026-12-13T02:12:27.165Z"
   },
   {
    "team": "juvecaserta",
@@ -128,7 +120,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-12T10:17:01.177Z"
+   "checked": "2026-12-13T02:12:28.095Z"
   }
  ]
 }
