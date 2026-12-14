@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:26:10.590Z",
+ "updated": "2026-12-14T06:40:06.772Z",
  "matches": [
   {
    "team": "roma",
@@ -7,24 +7,10 @@
    "date": "2026-12-19T19:45Z",
    "home": "AS Roma",
    "away": "Juventus",
-   "channels": [
-    {
-     "name": "Sportitalia",
-     "n": 1
-    }
-   ],
-   "sources": [
-    {
-     "title": "Juventus-Roma Primavera: dove vederla in diretta TV e streaming",
-     "link": "https://www.ilbianconero.com/liste/juventus-roma-primavera-dove-vederla-in-diretta-tv-e-streaming/blt3cf72d6f94a57e80",
-     "source": "il BiancoNero",
-     "channels": [
-      "Sportitalia"
-     ]
-    }
-   ],
+   "channels": [],
+   "sources": [],
    "articles": 2,
-   "checked": "2026-12-13T16:26:13.749Z"
+   "checked": "2026-12-14T06:40:08.701Z"
   },
   {
    "team": "fortitudo",
@@ -41,7 +27,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-13T16:26:14.606Z"
+   "checked": "2026-12-14T06:40:09.396Z"
   },
   {
    "team": "fortitudo",
@@ -58,7 +44,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-13T16:26:15.601Z"
+   "checked": "2026-12-14T06:40:10.360Z"
   },
   {
    "team": "juvecaserta",
@@ -75,7 +61,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-13T16:26:16.739Z"
+   "checked": "2026-12-14T06:40:11.164Z"
   },
   {
    "team": "juvecaserta",
@@ -92,7 +78,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-13T16:26:17.727Z"
+   "checked": "2026-12-14T06:40:11.868Z"
   }
  ]
 }
