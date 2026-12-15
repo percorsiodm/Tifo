@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:09:52.114Z",
+ "updated": "2026-12-15T23:39:22.544Z",
  "matches": [
   {
    "team": "roma",
@@ -10,11 +10,11 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 1
+     "n": 2
     },
     {
      "name": "Sky Sport",
-     "n": 1
+     "n": 2
     },
     {
      "name": "NOW",
@@ -22,6 +22,15 @@
     }
    ],
    "sources": [
+    {
+     "title": "Roma-Juventus, dove vedere il match in TV e diretta streaming: tutte le info",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObEtUR215TmdJZ3lYUnF3ZGhyVDVJNVMwTUxucTdtOVVtelpmTDJ2MGtvVi1TMkNwMWg1aV9aSWZSLURTc0Zwb091TlY5alp0VHA2YnRhX2RaMTNvWkhNUEEzRzRqcThZbkxuVjFPM0NMaDU1UlNBNVZtZkhMcEJoVEpROVlYYmlSSU9VTGdKcjdKOUpDbjR1c1VaVS05Y3Q3Rk5OcWtR?oc=5",
+     "source": "Pagine Romaniste",
+     "channels": [
+      "DAZN",
+      "Sky Sport"
+     ]
+    },
     {
      "title": "Dove vedere Roma-Juventus in diretta TV e streaming",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVEFBZ3VfYUJMQlh6anRYOHZxZDVjWUtkaG9CdGhjTC1OSExiTllYOVJOYUtuMEpjaENreDZndW9SdTlPWWZWMUpZZDRtZXQzQVNIWGdrVjBlZllCVmdNOTRjdmlaTjRjOVlqVFNVaDVDS29GY1NUQ3J5YW1JOFlqYmFYRm9OWmVNWFZUbG4tLXU5UFd5aVE?oc=5",
@@ -34,7 +43,7 @@
     }
    ],
    "articles": 6,
-   "checked": "2026-12-15T03:09:58.020Z"
+   "checked": "2026-12-15T23:39:28.987Z"
   },
   {
    "team": "fortitudo",
@@ -51,7 +60,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-15T03:09:59.499Z"
+   "checked": "2026-12-15T23:39:30.199Z"
   },
   {
    "team": "fortitudo",
@@ -68,7 +77,7 @@
    ],
    "sources": [],
    "articles": 1,
-   "checked": "2026-12-15T03:10:01.375Z"
+   "checked": "2026-12-15T23:39:31.814Z"
   },
   {
    "team": "juvecaserta",
@@ -79,13 +88,37 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 0,
-     "always": true
+     "n": 4
     }
    ],
-   "sources": [],
-   "articles": 0,
-   "checked": "2026-12-15T03:10:02.353Z"
+   "sources": [
+    {
+     "title": "Juvecaserta, ritorno a Vigevano dopo la finale promozione. \"Serve una reazione immediata\"",
+     "link": "https://www.casertanews.it/sport/basket/juvecaserta-trasferta-vigevano.html",
+     "source": "CasertaNews",
+     "channels": [
+      "LNP Pass"
+     ]
+    },
+    {
+     "title": "Basket, infrasettimanale di A2: Juvecaserta sul parquet lombardo di Vigevano",
+     "link": "https://www.stiletv.it/news/125709/basket-infrasettimanale-di-a2-juvecaserta-sul-parquet-lombardo-di-vigevano",
+     "source": "StileTV",
+     "channels": [
+      "LNP Pass"
+     ]
+    },
+    {
+     "title": "Juvecaserta, trasferta a Vigevano per riscattare l’ultimo ko",
+     "link": "https://www.anteprima24.it/caserta/juvecaserta-trasferta-a-vigevano-per-riscattare-lultimo-ko/",
+     "source": "Anteprima24",
+     "channels": [
+      "LNP Pass"
+     ]
+    }
+   ],
+   "articles": 8,
+   "checked": "2026-12-15T23:39:41.561Z"
   },
   {
    "team": "juvecaserta",
@@ -102,7 +135,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-15T03:10:03.405Z"
+   "checked": "2026-12-15T23:39:42.521Z"
   }
  ]
 }
