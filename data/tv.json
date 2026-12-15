@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:40:06.772Z",
+ "updated": "2026-12-15T03:09:52.114Z",
  "matches": [
   {
    "team": "roma",
@@ -7,10 +7,34 @@
    "date": "2026-12-19T19:45Z",
    "home": "AS Roma",
    "away": "Juventus",
-   "channels": [],
-   "sources": [],
-   "articles": 2,
-   "checked": "2026-12-14T06:40:08.701Z"
+   "channels": [
+    {
+     "name": "DAZN",
+     "n": 1
+    },
+    {
+     "name": "Sky Sport",
+     "n": 1
+    },
+    {
+     "name": "NOW",
+     "n": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Dove vedere Roma-Juventus in diretta TV e streaming",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVEFBZ3VfYUJMQlh6anRYOHZxZDVjWUtkaG9CdGhjTC1OSExiTllYOVJOYUtuMEpjaENreDZndW9SdTlPWWZWMUpZZDRtZXQzQVNIWGdrVjBlZllCVmdNOTRjdmlaTjRjOVlqVFNVaDVDS29GY1NUQ3J5YW1JOFlqYmFYRm9OWmVNWFZUbG4tLXU5UFd5aVE?oc=5",
+     "source": "Voce Giallorossa",
+     "channels": [
+      "DAZN",
+      "Sky Sport",
+      "NOW"
+     ]
+    }
+   ],
+   "articles": 6,
+   "checked": "2026-12-15T03:09:58.020Z"
   },
   {
    "team": "fortitudo",
@@ -27,7 +51,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-14T06:40:09.396Z"
+   "checked": "2026-12-15T03:09:59.499Z"
   },
   {
    "team": "fortitudo",
@@ -43,8 +67,8 @@
     }
    ],
    "sources": [],
-   "articles": 0,
-   "checked": "2026-12-14T06:40:10.360Z"
+   "articles": 1,
+   "checked": "2026-12-15T03:10:01.375Z"
   },
   {
    "team": "juvecaserta",
@@ -61,7 +85,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-14T06:40:11.164Z"
+   "checked": "2026-12-15T03:10:02.353Z"
   },
   {
    "team": "juvecaserta",
@@ -78,7 +102,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-14T06:40:11.868Z"
+   "checked": "2026-12-15T03:10:03.405Z"
   }
  ]
 }
