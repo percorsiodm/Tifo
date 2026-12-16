@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:39:22.544Z",
+ "updated": "2026-12-16T10:55:44.018Z",
  "matches": [
   {
    "team": "roma",
@@ -10,11 +10,11 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 2
+     "n": 1
     },
     {
      "name": "Sky Sport",
-     "n": 2
+     "n": 1
     },
     {
      "name": "NOW",
@@ -22,15 +22,6 @@
     }
    ],
    "sources": [
-    {
-     "title": "Roma-Juventus, dove vedere il match in TV e diretta streaming: tutte le info",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObEtUR215TmdJZ3lYUnF3ZGhyVDVJNVMwTUxucTdtOVVtelpmTDJ2MGtvVi1TMkNwMWg1aV9aSWZSLURTc0Zwb091TlY5alp0VHA2YnRhX2RaMTNvWkhNUEEzRzRqcThZbkxuVjFPM0NMaDU1UlNBNVZtZkhMcEJoVEpROVlYYmlSSU9VTGdKcjdKOUpDbjR1c1VaVS05Y3Q3Rk5OcWtR?oc=5",
-     "source": "Pagine Romaniste",
-     "channels": [
-      "DAZN",
-      "Sky Sport"
-     ]
-    },
     {
      "title": "Dove vedere Roma-Juventus in diretta TV e streaming",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVEFBZ3VfYUJMQlh6anRYOHZxZDVjWUtkaG9CdGhjTC1OSExiTllYOVJOYUtuMEpjaENreDZndW9SdTlPWWZWMUpZZDRtZXQzQVNIWGdrVjBlZllCVmdNOTRjdmlaTjRjOVlqVFNVaDVDS29GY1NUQ3J5YW1JOFlqYmFYRm9OWmVNWFZUbG4tLXU5UFd5aVE?oc=5",
@@ -42,8 +33,8 @@
      ]
     }
    ],
-   "articles": 6,
-   "checked": "2026-12-15T23:39:28.987Z"
+   "articles": 7,
+   "checked": "2026-12-16T10:55:51.405Z"
   },
   {
    "team": "fortitudo",
@@ -60,7 +51,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-15T23:39:30.199Z"
+   "checked": "2026-12-16T10:55:52.439Z"
   },
   {
    "team": "fortitudo",
@@ -76,8 +67,8 @@
     }
    ],
    "sources": [],
-   "articles": 1,
-   "checked": "2026-12-15T23:39:31.814Z"
+   "articles": 0,
+   "checked": "2026-12-16T10:55:53.497Z"
   },
   {
    "team": "juvecaserta",
@@ -118,7 +109,7 @@
     }
    ],
    "articles": 8,
-   "checked": "2026-12-15T23:39:41.561Z"
+   "checked": "2026-12-16T10:56:03.822Z"
   },
   {
    "team": "juvecaserta",
@@ -135,7 +126,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-15T23:39:42.521Z"
+   "checked": "2026-12-16T10:56:04.799Z"
   }
  ]
 }
