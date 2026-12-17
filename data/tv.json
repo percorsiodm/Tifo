@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:01:55.811Z",
+ "updated": "2026-12-17T19:40:48.541Z",
  "matches": [
   {
    "team": "roma",
@@ -10,18 +10,28 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 5
+     "n": 4
     },
     {
      "name": "Sky Sport",
-     "n": 5
+     "n": 4
     },
     {
      "name": "NOW",
-     "n": 2
+     "n": 3
     }
    ],
    "sources": [
+    {
+     "title": "Serie A, Roma-Juventus: dove vedere la partita, probabili formazioni e quote",
+     "link": "https://www.diretta.it/news/calcio-serie-a-serie-a-roma-juventus-dove-vedere-la-partita-probabili-formazioni-e-quote/8zyPiyqI/",
+     "source": "Diretta.it",
+     "channels": [
+      "DAZN",
+      "Sky Sport",
+      "NOW"
+     ]
+    },
     {
      "title": "Roma-Juventus, all’Olimpico &#232; gi&#224; decisiva: probabili formazioni e dove vederla",
      "link": "https://www.torinotoday.it/sport/calcio/roma-juventus-formazioni-dove-vederla.html",
@@ -40,19 +50,10 @@
       "Sky Sport",
       "NOW"
      ]
-    },
-    {
-     "title": "Roma-Juventus, dove vedere il match in TV e diretta streaming: tutte le info",
-     "link": "https://pagineromaniste.com/roma-juventus-dove-vedere-il-match-in-tv-e-diretta-streaming-tutte-le-info/",
-     "source": "Pagine Romaniste",
-     "channels": [
-      "DAZN",
-      "Sky Sport"
-     ]
     }
    ],
    "articles": 8,
-   "checked": "2026-12-17T15:02:05.416Z"
+   "checked": "2026-12-17T19:40:56.092Z"
   },
   {
    "team": "fortitudo",
@@ -69,7 +70,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-17T15:02:06.732Z"
+   "checked": "2026-12-17T19:40:57.797Z"
   },
   {
    "team": "fortitudo",
@@ -86,7 +87,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-17T15:02:07.970Z"
+   "checked": "2026-12-17T19:40:58.898Z"
   },
   {
    "team": "juvecaserta",
@@ -103,7 +104,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-17T15:02:08.930Z"
+   "checked": "2026-12-17T19:40:59.951Z"
   },
   {
    "team": "juvecaserta",
@@ -120,7 +121,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-17T15:02:09.923Z"
+   "checked": "2026-12-17T19:41:01.027Z"
   }
  ]
 }
