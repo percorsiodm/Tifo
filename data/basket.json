@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:14:01.783Z",
+ "updated": "2026-12-17T01:30:26.066Z",
  "season": "2026-2027",
  "teams": {
   "fortitudo": {
@@ -225,15 +225,16 @@
      "date": "2026-12-16T19:00:00.000Z",
      "round": "15",
      "league": "Italian Serie A2",
-     "status": "NS",
+     "status": "FT",
      "homeId": "137319",
      "awayId": "135381",
      "home": "Fortitudo Pallacanestro Bologna",
      "away": "Victoria Libertas",
-     "homeScore": "",
-     "awayScore": "",
+     "homeScore": "84",
+     "awayScore": "65",
      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/o3b8lm1677775500.png",
-     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/2kz5wc1696582653.png"
+     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/2kz5wc1696582653.png",
+     "stats": []
     },
     {
      "id": "2584947",

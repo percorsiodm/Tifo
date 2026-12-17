@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:10:39.034Z",
+ "updated": "2026-12-17T01:33:10.169Z",
  "matches": [
   {
    "team": "roma",
@@ -19,6 +19,10 @@
     {
      "name": "Sky Sport",
      "n": 1
+    },
+    {
+     "name": "Prime Video",
+     "n": 1
     }
    ],
    "sources": [
@@ -29,29 +33,13 @@
      "channels": [
       "DAZN",
       "NOW",
-      "Sky Sport"
+      "Sky Sport",
+      "Prime Video"
      ]
     }
    ],
    "articles": 8,
-   "checked": "2026-12-16T20:10:45.241Z"
-  },
-  {
-   "team": "fortitudo",
-   "id": "2584940",
-   "date": "2026-12-16T19:00:00.000Z",
-   "home": "Fortitudo Pallacanestro Bologna",
-   "away": "Victoria Libertas",
-   "channels": [
-    {
-     "name": "LNP Pass",
-     "n": 0,
-     "always": true
-    }
-   ],
-   "sources": [],
-   "articles": 0,
-   "checked": "2026-12-16T20:10:46.314Z"
+   "checked": "2026-12-17T01:33:18.490Z"
   },
   {
    "team": "fortitudo",
@@ -68,48 +56,52 @@
    ],
    "sources": [],
    "articles": 1,
-   "checked": "2026-12-16T20:10:48.343Z"
+   "checked": "2026-12-17T01:33:21.060Z"
   },
   {
-   "team": "juvecaserta",
-   "id": "2584934",
-   "date": "2026-12-16T20:00:00.000Z",
-   "home": "Vigevano",
-   "away": "JuveCaserta Basket",
+   "team": "fortitudo",
+   "id": "2584960",
+   "date": "2026-12-23T19:30:00.000Z",
+   "home": "Fortitudo Pallacanestro Bologna",
+   "away": "Cividale",
    "channels": [
     {
+     "name": "Rai Sport",
+     "n": 1
+    },
+    {
+     "name": "RaiPlay",
+     "n": 1
+    },
+    {
      "name": "LNP Pass",
-     "n": 5
+     "n": 1
+    },
+    {
+     "name": "Sky Sport",
+     "n": 1
+    },
+    {
+     "name": "Canale 5",
+     "n": 1
     }
    ],
    "sources": [
     {
-     "title": "Juvecaserta, ritorno a Vigevano dopo la finale promozione. \"Serve una reazione immediata\"",
-     "link": "https://www.casertanews.it/sport/basket/juvecaserta-trasferta-vigevano.html",
-     "source": "CasertaNews",
+     "title": "Serie A2 oggi in campo per la 15ª giornata: spiccano Fortitudo-Pesaro, Pistoia-Avellino e Livorno-Cividale",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51TWc0WEpiMG5GRGVESjB4VzE0dFhheVZFQU5nWlh3U192aFItZTZld2JpOTZxSW9HY0JMWEZfMDJoR2tmc19LVGU5N1c2Rk9OSGpuTXNVMkNOYzhPSnkzR3dQMFByT0JzRTBGMzhPUE1FYmQxbVE?oc=5",
+     "source": "Sportando",
      "channels": [
-      "LNP Pass"
-     ]
-    },
-    {
-     "title": "Basket, infrasettimanale di A2: Juvecaserta sul parquet lombardo di Vigevano",
-     "link": "https://www.stiletv.it/news/125709/basket-infrasettimanale-di-a2-juvecaserta-sul-parquet-lombardo-di-vigevano",
-     "source": "StileTV",
-     "channels": [
-      "LNP Pass"
-     ]
-    },
-    {
-     "title": "Juvecaserta, trasferta a Vigevano per riscattare l’ultimo ko",
-     "link": "https://www.anteprima24.it/caserta/juvecaserta-trasferta-a-vigevano-per-riscattare-lultimo-ko/",
-     "source": "Anteprima24",
-     "channels": [
-      "LNP Pass"
+      "Rai Sport",
+      "RaiPlay",
+      "LNP Pass",
+      "Sky Sport",
+      "Canale 5"
      ]
     }
    ],
-   "articles": 8,
-   "checked": "2026-12-16T20:11:02.363Z"
+   "articles": 1,
+   "checked": "2026-12-17T01:33:23.384Z"
   },
   {
    "team": "juvecaserta",
@@ -126,7 +118,24 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-16T20:11:03.379Z"
+   "checked": "2026-12-17T01:33:24.311Z"
+  },
+  {
+   "team": "juvecaserta",
+   "id": "2584958",
+   "date": "2026-12-23T19:30:00.000Z",
+   "home": "JuveCaserta Basket",
+   "away": "Rimini",
+   "channels": [
+    {
+     "name": "LNP Pass",
+     "n": 0,
+     "always": true
+    }
+   ],
+   "sources": [],
+   "articles": 0,
+   "checked": "2026-12-17T01:33:25.344Z"
   }
  ]
 }
