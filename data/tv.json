@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:37:27.943Z",
+ "updated": "2026-12-18T09:08:38.319Z",
  "matches": [
   {
    "team": "roma",
@@ -33,6 +33,15 @@
      ]
     },
     {
+     "title": "Roma-Juventus, all’Olimpico &#232; gi&#224; decisiva: probabili formazioni e dove vederla",
+     "link": "https://www.torinotoday.it/sport/calcio/roma-juventus-formazioni-dove-vederla.html",
+     "source": "TorinoToday",
+     "channels": [
+      "DAZN",
+      "Sky Sport"
+     ]
+    },
+    {
      "title": "Roma-Juventus: orario e dove vederla in TV e streaming",
      "link": "https://www.fantacalcio.it/news/calcio-italia/17_12_2026/roma-juventus-orario-dove-vedere-tv-streaming-sky-dazn-data-diretta-501998",
      "source": "Fantacalcio",
@@ -41,19 +50,10 @@
       "Sky Sport",
       "NOW"
      ]
-    },
-    {
-     "title": "Probabili formazioni Roma-Juventus: Dybala pi&#249; di Mora, riecco Kolo Muani",
-     "link": "https://www.fantamaster.it/probabili-formazioni-roma-juventus-16-giornata-seriea-2026-2027/",
-     "source": "FantaMaster",
-     "channels": [
-      "DAZN",
-      "Sky Sport"
-     ]
     }
    ],
    "articles": 8,
-   "checked": "2026-12-18T02:37:36.646Z"
+   "checked": "2026-12-18T09:08:43.251Z"
   },
   {
    "team": "fortitudo",
@@ -69,8 +69,8 @@
     }
    ],
    "sources": [],
-   "articles": 0,
-   "checked": "2026-12-18T02:37:38.046Z"
+   "articles": 1,
+   "checked": "2026-12-18T09:08:45.688Z"
   },
   {
    "team": "fortitudo",
@@ -87,7 +87,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-18T02:37:39.110Z"
+   "checked": "2026-12-18T09:08:46.652Z"
   },
   {
    "team": "juvecaserta",
@@ -104,7 +104,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-18T02:37:40.033Z"
+   "checked": "2026-12-18T09:08:47.670Z"
   },
   {
    "team": "juvecaserta",
@@ -121,7 +121,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-18T02:37:41.065Z"
+   "checked": "2026-12-18T09:08:48.769Z"
   }
  ]
 }
