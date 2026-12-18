@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:19:28.687Z",
+ "updated": "2026-12-18T23:50:54.114Z",
  "matches": [
   {
    "team": "roma",
@@ -18,29 +18,10 @@
     },
     {
      "name": "NOW",
-     "n": 4
+     "n": 3
     }
    ],
    "sources": [
-    {
-     "title": "Roma vs Juventus: dove vedere la partita di Serie A in TV e streaming",
-     "link": "https://www.tomshw.it/offerte/roma-vs-juventus-dove-vedere-la-partita-di-serie-a-in-tv-e-streaming",
-     "source": "Tom's Hardware",
-     "channels": [
-      "DAZN",
-      "Sky Sport",
-      "NOW"
-     ]
-    },
-    {
-     "title": "Roma - Juventus: diretta live streaming",
-     "link": "https://www.mondocalciomagazine.it/live/roma-juventus-diretta-live-streaming/",
-     "source": "MondoCalcio Magazine",
-     "channels": [
-      "DAZN",
-      "Sky Sport"
-     ]
-    },
     {
      "title": "Formazioni Roma-Juventus: le ultime sulla partita e dove vederla in tv e streaming",
      "link": "https://www.goal.com/it/notizie/formazioni-roma-juventus-le-ultime-sulla-partita-e-dove-vederla-in-tv-e-streaming/blt56fd1e3837b8a34c",
@@ -50,10 +31,30 @@
       "Sky Sport",
       "NOW"
      ]
+    },
+    {
+     "title": "Serie A, Roma-Juventus: probabili formazioni, orario e dove vederla in diretta tv e streaming",
+     "link": "https://www.ilfaroonline.it/2026/12/18/serie-a-roma-juventus-probabili-formazioni-orario-e-dove-vederla-in-diretta-tv-e-streaming/664377/",
+     "source": "Il Faro Online",
+     "channels": [
+      "DAZN",
+      "Sky Sport",
+      "NOW"
+     ]
+    },
+    {
+     "title": "Roma-Juventus: orario e dove vederla in TV e streaming",
+     "link": "https://www.fantacalcio.it/news/calcio-italia/17_12_2026/roma-juventus-orario-dove-vedere-tv-streaming-sky-dazn-data-diretta-501998",
+     "source": "Fantacalcio",
+     "channels": [
+      "DAZN",
+      "Sky Sport",
+      "NOW"
+     ]
     }
    ],
    "articles": 8,
-   "checked": "2026-12-18T20:19:34.655Z"
+   "checked": "2026-12-18T23:51:01.095Z"
   },
   {
    "team": "fortitudo",
@@ -93,8 +94,8 @@
      ]
     }
    ],
-   "articles": 5,
-   "checked": "2026-12-18T20:19:49.811Z"
+   "articles": 4,
+   "checked": "2026-12-18T23:51:15.718Z"
   },
   {
    "team": "fortitudo",
@@ -111,7 +112,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-18T20:19:50.845Z"
+   "checked": "2026-12-18T23:51:16.705Z"
   },
   {
    "team": "juvecaserta",
@@ -128,7 +129,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-18T20:19:51.761Z"
+   "checked": "2026-12-18T23:51:17.844Z"
   },
   {
    "team": "juvecaserta",
@@ -145,7 +146,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-18T20:19:52.673Z"
+   "checked": "2026-12-18T23:51:18.758Z"
   }
  ]
 }
