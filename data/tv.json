@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:56:08.894Z",
+ "updated": "2026-12-18T20:19:28.687Z",
  "matches": [
   {
    "team": "roma",
@@ -10,15 +10,15 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 4
+     "n": 5
     },
     {
      "name": "Sky Sport",
-     "n": 4
+     "n": 5
     },
     {
      "name": "NOW",
-     "n": 3
+     "n": 4
     }
    ],
    "sources": [
@@ -42,9 +42,9 @@
      ]
     },
     {
-     "title": "Roma-Juventus: orario e dove vederla in TV e streaming",
-     "link": "https://www.fantacalcio.it/news/calcio-italia/17_12_2026/roma-juventus-orario-dove-vedere-tv-streaming-sky-dazn-data-diretta-501998",
-     "source": "Fantacalcio",
+     "title": "Formazioni Roma-Juventus: le ultime sulla partita e dove vederla in tv e streaming",
+     "link": "https://www.goal.com/it/notizie/formazioni-roma-juventus-le-ultime-sulla-partita-e-dove-vederla-in-tv-e-streaming/blt56fd1e3837b8a34c",
+     "source": "GOAL",
      "channels": [
       "DAZN",
       "Sky Sport",
@@ -53,7 +53,7 @@
     }
    ],
    "articles": 8,
-   "checked": "2026-12-18T15:56:15.883Z"
+   "checked": "2026-12-18T20:19:34.655Z"
   },
   {
    "team": "fortitudo",
@@ -64,7 +64,7 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 2
+     "n": 4
     }
    ],
    "sources": [
@@ -83,10 +83,18 @@
      "channels": [
       "LNP Pass"
      ]
+    },
+    {
+     "title": "Unieuro Forlì-Fortitudo Bologna, Mazzola: “Vogliamo continuare a fare bene fuori casa”",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS3p3d2dCNGZOVlhpUzlmNzJsa0c5QXJGbmo1ZVdJWHpmOTVCWnZJY29DMXhBWmlvaHl0WnN4dUpLOG84SDdtZ19DWERRWUhQT2JBVEJtQ0ItbVhpV0NuYTc4dUo3VE05bm5uQ1VnTElINmNjTmhGcl9uOTJIYkRmWk9yMXgzYmt3cVg2TlUxMjNVQjNabS1DNGNsVm9RUU1hdDhaVFhLdEYwUHRRQnlISnQwUzRGSzRm?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "LNP Pass"
+     ]
     }
    ],
-   "articles": 2,
-   "checked": "2026-12-18T15:56:24.314Z"
+   "articles": 5,
+   "checked": "2026-12-18T20:19:49.811Z"
   },
   {
    "team": "fortitudo",
@@ -103,7 +111,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-18T15:56:25.303Z"
+   "checked": "2026-12-18T20:19:50.845Z"
   },
   {
    "team": "juvecaserta",
@@ -120,7 +128,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-18T15:56:26.360Z"
+   "checked": "2026-12-18T20:19:51.761Z"
   },
   {
    "team": "juvecaserta",
@@ -137,7 +145,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-18T15:56:27.299Z"
+   "checked": "2026-12-18T20:19:52.673Z"
   }
  ]
 }
