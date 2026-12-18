@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:21:27.957Z",
+ "updated": "2026-12-18T02:37:27.943Z",
  "matches": [
   {
    "team": "roma",
@@ -10,22 +10,22 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 4
+     "n": 3
     },
     {
      "name": "Sky Sport",
-     "n": 4
+     "n": 3
     },
     {
      "name": "NOW",
-     "n": 3
+     "n": 2
     }
    ],
    "sources": [
     {
-     "title": "Roma vs Juventus: dove vedere la partita di Serie A in TV e streaming",
-     "link": "https://www.tomshw.it/offerte/roma-vs-juventus-dove-vedere-la-partita-di-serie-a-in-tv-e-streaming",
-     "source": "Tom's Hardware",
+     "title": "Serie A, Roma-Juventus: dove vedere la partita, probabili formazioni e quote",
+     "link": "https://www.diretta.it/news/calcio-serie-a-serie-a-roma-juventus-dove-vedere-la-partita-probabili-formazioni-e-quote/8zyPiyqI/",
+     "source": "Diretta.it",
      "channels": [
       "DAZN",
       "Sky Sport",
@@ -43,9 +43,9 @@
      ]
     },
     {
-     "title": "Roma-Juventus, all’Olimpico &#232; gi&#224; decisiva: probabili formazioni e dove vederla",
-     "link": "https://www.torinotoday.it/sport/calcio/roma-juventus-formazioni-dove-vederla.html",
-     "source": "TorinoToday",
+     "title": "Probabili formazioni Roma-Juventus: Dybala pi&#249; di Mora, riecco Kolo Muani",
+     "link": "https://www.fantamaster.it/probabili-formazioni-roma-juventus-16-giornata-seriea-2026-2027/",
+     "source": "FantaMaster",
      "channels": [
       "DAZN",
       "Sky Sport"
@@ -53,7 +53,7 @@
     }
    ],
    "articles": 8,
-   "checked": "2026-12-17T23:21:36.032Z"
+   "checked": "2026-12-18T02:37:36.646Z"
   },
   {
    "team": "fortitudo",
@@ -70,7 +70,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-17T23:21:37.339Z"
+   "checked": "2026-12-18T02:37:38.046Z"
   },
   {
    "team": "fortitudo",
@@ -80,42 +80,14 @@
    "away": "Cividale",
    "channels": [
     {
-     "name": "Rai Sport",
-     "n": 1
-    },
-    {
-     "name": "RaiPlay",
-     "n": 1
-    },
-    {
      "name": "LNP Pass",
-     "n": 1
-    },
-    {
-     "name": "Sky Sport",
-     "n": 1
-    },
-    {
-     "name": "Canale 5",
-     "n": 1
+     "n": 0,
+     "always": true
     }
    ],
-   "sources": [
-    {
-     "title": "Serie A2 oggi in campo per la 15ª giornata: spiccano Fortitudo-Pesaro, Pistoia-Avellino e Livorno-Cividale",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51TWc0WEpiMG5GRGVESjB4VzE0dFhheVZFQU5nWlh3U192aFItZTZld2JpOTZxSW9HY0JMWEZfMDJoR2tmc19LVGU5N1c2Rk9OSGpuTXNVMkNOYzhPSnkzR3dQMFByT0JzRTBGMzhPUE1FYmQxbVE?oc=5",
-     "source": "Sportando",
-     "channels": [
-      "Rai Sport",
-      "RaiPlay",
-      "LNP Pass",
-      "Sky Sport",
-      "Canale 5"
-     ]
-    }
-   ],
-   "articles": 1,
-   "checked": "2026-12-17T23:21:39.090Z"
+   "sources": [],
+   "articles": 0,
+   "checked": "2026-12-18T02:37:39.110Z"
   },
   {
    "team": "juvecaserta",
@@ -132,7 +104,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-17T23:21:39.993Z"
+   "checked": "2026-12-18T02:37:40.033Z"
   },
   {
    "team": "juvecaserta",
@@ -149,7 +121,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-17T23:21:41.010Z"
+   "checked": "2026-12-18T02:37:41.065Z"
   }
  ]
 }
