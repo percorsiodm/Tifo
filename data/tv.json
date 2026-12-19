@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:50:54.114Z",
+ "updated": "2026-12-19T03:43:22.724Z",
  "matches": [
   {
    "team": "roma",
@@ -18,14 +18,14 @@
     },
     {
      "name": "NOW",
-     "n": 3
+     "n": 5
     }
    ],
    "sources": [
     {
-     "title": "Formazioni Roma-Juventus: le ultime sulla partita e dove vederla in tv e streaming",
-     "link": "https://www.goal.com/it/notizie/formazioni-roma-juventus-le-ultime-sulla-partita-e-dove-vederla-in-tv-e-streaming/blt56fd1e3837b8a34c",
-     "source": "GOAL",
+     "title": "Roma-Juventus: dove vederla in diretta tv e streaming, probabili formazioni",
+     "link": "https://www.repubblica.it/sport/calcio/serie-a/2026/12/19/news/roma_juventus_dove_vedere_tv_probabili_formazioni-425808676/",
+     "source": "la Repubblica",
      "channels": [
       "DAZN",
       "Sky Sport",
@@ -33,9 +33,9 @@
      ]
     },
     {
-     "title": "Serie A, Roma-Juventus: probabili formazioni, orario e dove vederla in diretta tv e streaming",
-     "link": "https://www.ilfaroonline.it/2026/12/18/serie-a-roma-juventus-probabili-formazioni-orario-e-dove-vederla-in-diretta-tv-e-streaming/664377/",
-     "source": "Il Faro Online",
+     "title": "Roma vs Juventus: dove vedere la partita di Serie A in TV e streaming",
+     "link": "https://www.tomshw.it/offerte/roma-vs-juventus-dove-vedere-la-partita-di-serie-a-in-tv-e-streaming",
+     "source": "Tom's Hardware",
      "channels": [
       "DAZN",
       "Sky Sport",
@@ -54,7 +54,7 @@
     }
    ],
    "articles": 8,
-   "checked": "2026-12-18T23:51:01.095Z"
+   "checked": "2026-12-19T03:43:27.307Z"
   },
   {
    "team": "fortitudo",
@@ -95,7 +95,7 @@
     }
    ],
    "articles": 4,
-   "checked": "2026-12-18T23:51:15.718Z"
+   "checked": "2026-12-19T03:43:40.923Z"
   },
   {
    "team": "fortitudo",
@@ -112,7 +112,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-18T23:51:16.705Z"
+   "checked": "2026-12-19T03:43:42.007Z"
   },
   {
    "team": "juvecaserta",
@@ -129,7 +129,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-18T23:51:17.844Z"
+   "checked": "2026-12-19T03:43:42.950Z"
   },
   {
    "team": "juvecaserta",
@@ -146,7 +146,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-18T23:51:18.758Z"
+   "checked": "2026-12-19T03:43:43.828Z"
   }
  ]
 }

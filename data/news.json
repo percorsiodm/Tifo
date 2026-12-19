@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:48:07.169Z",
+ "updated": "2026-12-19T03:40:35.518Z",
  "teams": {
   "roma": [
    {
@@ -21,13 +21,6 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMjlIWHRZakprSWo2V1RmWDNrU2VET0pZY3lWY3hqV3ZlWTd4VllOM3I5R1BEVjc3WU5nSmtrLXpNRl9VME1pSUc5WTE2aTh1aE1EX3E3UEV5NnMtMWt3c04yZHhFZWI5c1hjdDJzc0JHSnJIV2VWamotamVwb254ZXB5enBUMG4yUUNpZDdfTTg4aTVwUmVLNVRwM1RYZDlHUkFodzRob9IBogFBVV95cUxOTkpDak4ydFdtSFpWSXVnM1VpMUthX21jNVFOZXEwd1hETERpR050TXJCUFJneFV5Y3l6Q2ZyRVRRb0lmOWFzT2pzQngyTEJpTGVVVHV5dWpmWU1XVjVPbTFaZWVQTHZ6WUl4c0kwMUdiSjVxT045SmJSZzZXbGdCVUg5SjJpWkdQcTk5MDZ4SGt2VVJXR0N1VDl3SWxsWTlRSXc?oc=5",
     "source": "Il Messaggero",
     "date": "2026-12-18T21:45:49.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "Calciomercato Roma, Mourinho si tiene stretto Endrick: spunta il post sui social",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ2ZxRFZJZGZkaE9DbEo0b05QVkhrdWZmRWZnQWItRVR2UjNhUkUyM09MSEpXbTEzQUQ2LUhpQU01Q3JsSzR5UW1YclBDTFJpSXg2UUppSmllYjNBVFpRUE9lSTdyalJJcHZOeHRISV9GdzM4N0pMV2R6OWJERjhRSU5pb25lZ1VDc3ExOUJ6R3VKRUVBTk1EV0g3a3N0TGdreGJBbUQ5aFNFakNsQzg1MEIwSXQ5NmVl?oc=5",
-    "source": "Siamo la Roma",
-    "date": "2026-12-18T20:29:00.000Z",
     "lang": "it"
    },
    {
@@ -97,7 +90,14 @@
     "title": "Dal trionfo di Doha alla doppietta in giallorosso: la Roma si gode il suo campione del mondo",
     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOXgwS0NyUjNkU3podVc3RWRhVkhNZU5HdXlheHRyWFhWN0dMSFhtNjY4ZGN5bDkydmlpZkJFeDNXVHFlbXZLXzFHdm9sT0hnWDF5clJ3b0hrRHVXSTQ1N1pMc3Jvb0NPeVlzWWlsalR4NUw1dTRaTUhib3FSdE1iWmdMYi1HVV9VaWRCN0VQNTI2dnUzODhQenRJS2tiVkdTanBMMkN2aDFpeWkwS2NjTTc1MWVqSExrZXV0bFZPbGR0N1lWeHBqRmxaVVBrMmxENXR3Q09jbHhfQm9UNjJTM1B6MlBreDRzRUtuUXAwdw?oc=5",
     "source": "Gazzetta Regionale",
-    "date": "2026-12-18T10:57:08.000Z",
+    "date": "2026-12-18T10:57:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Federico Chiesa tra Roma e Lazio: il nodo ingaggio",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUlhTWVRbTJyeXdtMk1vUEhqU2Z3ZVRjSkt3bkJGaVI1SE85VmN4OXpxTXBKQmZwTHVDVjh1cU9wVUFORnNuT2RBZzJaN2M3SkU1UHhwOTFCbUJFUGhWUFd3ZG43Q0NkY0hlR0lFVTlKMXBvZTljUHVXaFR6VzZfR1N0eThrZDh4Um1ib0E3SVZwTVVJa1hVeVllandvWlR2?oc=5",
+    "source": "CalcioStyle",
+    "date": "2026-12-18T09:57:53.000Z",
     "lang": "it"
    },
    {
@@ -110,13 +110,6 @@
    {
     "title": "Roma-Juventus: dove vederla (Dazn, Sky), orario, probabili formazioni e classifica Serie A",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSmFFR1hvZlRCeHJsNld1eWRGSVBCTllnMlFEdkxPd29pT1BwS1huNG1wVWdLVkRPRngzS1dzcEsyQmNWazJ3aF9KM2otcVhuWmtPc1FLMC1Ebmt5enQwbEVYdEpHZzRHMHNhUDg0LTVrMFpDRzhLWGJlcE0zRlZEUlFyNkVUajlSWUQ1NXlCMU9uc2lTVWR3ZDM3VklQUzRoUlgwbXhSeVNJT1hDcVNzNUZWdGtFWHZoT3AtbTQwRldOSTdoeDQ1bFBBTWpkZUN0LXfSAdcBQVVfeXFMTW05RExWWEJ6dmUwRlU0XzdRTjI4bHVNc2pWX2I3ank5TEZoNV8tX3BBdDJ1TFlYU2NRYWVPcHJIdEduZmlTVDBMRjd6dmpJc0hNVDBMR3NLeHVmWUNobXRqQkZPYkhfb2xtN0pnUkJGZHoydVpUemNSYll0dHptd1BiVUd0RGIxTVBpSkhUMDhSb09XTmIxM2JWYVVDOXJOOHVyRlNVemxnS3JrVUhDa2xWQTJsa1FwSTUxR25FemI1SUdQS0hFS0FiSmE4OV8xemhOSjliZ0E?oc=5",
-    "source": "Il Messaggero",
-    "date": "2026-12-18T08:47:22.000Z",
-    "lang": "it"
-   },
-   {
-    "title": "Roma-Juve, probabili formazioni e dove vederla. Gasp (squalificato) si affida a Malen, Spalletti punta su Woltemade",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUmNGREdCeU9nZG5UVVY0WG54dy12by02RUJST0xPV2dVbUM1V1pxWkdBREZFZWhLSUlZYXNxblQ4ck9rWmpGamxIZUR1TlFkNkE5MmQ3U2ROb2JJZ0NUdE5DOEpSbFZYLTZTanNlZlc2V1Y2TGY1dFVSSHB3aDVnR0puWVRLWUhDMzJrZ2dBRkFtZE3SAZgBQVVfeXFMT21vMW1TMGdkUFJmamdpTDV3WmZUZmVwWjJrcUFuYzVwVnVLMjB0LTNjcW5NY1otbTI4bUJlcW10ZnVwaGdVYzY2bEZlemFuNktxYkdPaVI0WVVVc0o4VWtmQjQ1ZUtiMmw2TUVGdGdfT2tzTzdDTV80cGlPSUJ4Sm5PSG1PZkF5cFptNjdSMnlicGR2bHhHeWE?oc=5",
     "source": "Il Messaggero",
     "date": "2026-12-18T08:47:22.000Z",
     "lang": "it"
@@ -185,6 +178,13 @@
     "lang": "it"
    },
    {
+    "title": "AS Roma - sito ufficiale",
+    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFA0aVlXQ3JYdkVNejdtejZEREVQa0NlR21SMHhydEUtVko0ck8xUHN2WEV5THBxS2FTanQ3dThB?oc=5",
+    "source": "AS Roma",
+    "date": "2026-12-17T00:37:11.000Z",
+    "lang": "it"
+   },
+   {
     "title": "AS Roma sceglie WTW come Official Risk Advisor",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSzBZWXVCaGxBaUhYeW5Dd3JJblNWT000eERkdFlkSk5XaUN3ZjRnclQ4NVgwTVhjeUg0SmJPRWJlUkItd3ViT0lsLXdSMFBmMlYzeXNTYUhKRS14WTRVSFBTdDd6d0x5bnR4enBxU0I2OHl4NVNidksxRjlUd1Qta3lVQTNqVjEtYlVGR1dyQQ?oc=5",
     "source": "AS Roma",
@@ -215,6 +215,34 @@
   ],
   "boca": [
    {
+    "title": "Arruabarrena dio el OK y Boca cerraría un acuerdo con Independiente del Valle",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMWpGU2ZCN25Mc3R4VXVRT0hxb2pPWW5sWjlkclp1NS1uVTI5aEVteHAwUEJqOUxCUjlMSFRlcGJTNXZvZklGd3FZTGs3N2pzNGxTX2g4MGE0NllnWWI4NGRsNF9xOGpKZ0NCSVg0NmZZSEtmdU0wZm9JVkpKMGIwUmNaOXhTN0d4NTZhWjFJUWlPbUNRWGN1NkpSek45X0V1MUNn?oc=5",
+    "source": "El Intransigente",
+    "date": "2026-12-19T00:50:09.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Boca de Tintina celebró sus 85 años con cena a la canasta, folklore y compromiso comunitario",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQWtZcVluRkxmTVBxNXFkWEpkam50SWMyZ2l0bEdob2dYVEVPeEJQclBQWElqazV1VHYwUEtGTkZ5M3EzWEJXdl81d3V3b0Q3TXoxNFJoSW14dHc2TFFOZGFIZXZRZHJQNTZTOGFpUjluXzBYQnNfVG1CZWx1cld6X2VkSEpRVEVoQ2lhMmRUZE1OWUlFUEt1X3Q2MUZtX2RxVnAyQUJMdXNaSW9aU1ZQbVFwa3pNaGNnT3VsalhHUUszbjJOc1ZUWGQ5a1IzdU8ydnlKQm9YOFd0UDVBMzJTdDNsTXphal9Ob1FB?oc=5",
+    "source": "Nuevo Diario Web",
+    "date": "2026-12-19T00:22:00.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Boca 2027: puesto por puesto, los refuerzos que quiere Arruabarrena",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaUVHRnhBSXdxbWo5ckdMQmJnM2JacE5sQjlYaHcyUFF4Q09DY2hLMXFYYmFtN3c5VE1OTlhORlQyTV92U0NkNUhMZkNwWWNlYkNmUmxxeHZVVFQzYnhkTldsNk1fZ0xCVi1nU3VmMThkX1NUUjdaSExreHllWjQwc0VSZTVTYzFqT0RteHVXT29MLVdCSG55RFh5LWstVHBrdXpNNVgtWkk0MGvSAbABQVVfeXFMT2VRcEhpcXIzTEJSdkpUcTNIeXFQNWo5MEtETWZKYXlka2FzdU9sbnF0SGdPY3FmMDR0NF9uSG02bGMtajVxN2tubkFyeTVoZVZQSkpkVjhwMU1RWkVzT29uaC1MU2lMQmtldDYyczFSamJBMWlqZlkxdHVpVzlMcW9ZUVpKTXJZY1FVakVjaDhyWGk2bDFPNXNJX0JNMXp3VEs2Ylo3Rk9pLWNIUEVwaW0?oc=5",
+    "source": "Olé",
+    "date": "2026-12-19T00:03:09.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Sin lugar en Boca: Milton Giménez en la mira de un club argentino",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNejU1Zm9tZVg1cU5DejNNcllZeWF4eE5sQ1N4dnNucG13cldBYnpRNjNsVmUzYUU4Y2syMnZVV1N2OWhNTFZtT0EyLXY3ZFc5ZnFzX1NUN3p2dkp4TWJ0aHJFVmo5VW1HbG9HYkNxemU2SFlNQk9VWWJDd0IzRzAzWEhvdko3QnhmMXYtMUdYcjZsZTYzT3BKY3pCMUd6cUZydEtvYkh6ckRPSFU50gHAAUFVX3lxTE9QNFZSck10ZkJPTmdRSEc4R1N4c3VBVzI3eE1KSXFaX05MUXNMWVNvVzVtQTBGX0RPaHlwd19UV0daNFg3UjJ0R2IwTWJEMXdGdEZELXM0YzlMbzNmaDd3SnNyVGhGZUMtNzJ2UVdySGVGdFVKcVo3b016U3FRSlR6ODFiMTFvb2szZXVlVGZQd0RJYm9TU1FIaTQ5OXkxdGt5MUJHRm5OcnhmQnNKc3laY2hWSUlsemFZWE1LR2s4Sw?oc=5",
+    "source": "El Destape",
+    "date": "2026-12-18T23:46:40.000Z",
+    "lang": "es"
+   },
+   {
     "title": "Arruabarrena no lo tendrá en cuenta en Boca y se acerca a Godoy Cruz",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWoySHU1S3ZDUDM5VGl1ZmdWcmFtYkg1V2QzR081dEVXdEd0YUJCY0JmbmxCYkplQnJHZGNWYzBUTkhoblU3RUpQWVlhX1FETUhCajRFZHJPRG1RYzZlWjlZcF90eFBnNnNNWmFwNk0tdHl4Z1l4R25Zakd4YjBMeHVudjBTNjQtTjdJWjBzQi1JdHJORk9qRHhmcW4xUDY1VEloQnBfcDNDd9IBqgFBVV95cUxOUWoySHU1S3ZDUDM5VGl1ZmdWcmFtYkg1V2QzR081dEVXdEd0YUJCY0JmbmxCYkplQnJHZGNWYzBUTkhoblU3RUpQWVlhX1FETUhCajRFZHJPRG1RYzZlWjlZcF90eFBnNnNNWmFwNk0tdHl4Z1l4R25Zakd4YjBMeHVudjBTNjQtTjdJWjBzQi1JdHJORk9qRHhmcW4xUDY1VEloQnBfcDNDdw?oc=5",
     "source": "Mendoza Post",
@@ -243,20 +271,6 @@
     "lang": "es"
    },
    {
-    "title": "Camilo Rey Domenech: Universidad de Chile mejora su oferta a Boca Juniors por el volante que pidió Gago",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMzl2cUFMNnJocUZzdm9jMkdFeFo1WVNsWTdTRElrajRwcFNKQnJ1V1dUa3JoWmx6MmdnUTRxaVk4T2VYSVB0Wk5zeS1PTVNrR3kwU3puNnRqb2dkVDd6cWxXcWxGdklvMkp2UlpFRXBIQ2w1TDl6RnV1Wno2akJjLS1lWHdDRGxZS1VNckVLNlp5RXV6SVBRVUcySWlMbHBSNjRVSFVITDhLU2thQXBEMDFOekE0aDJ2dndWdm40dWZLUFBkV045eHhKRmIxYU0?oc=5",
-    "source": "Canal ViaX",
-    "date": "2026-12-18T21:44:49.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Boca Juniors se fija en Alan Franco más allá del mediocampo",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdFZITHZFckZXNGpTMjVxdkNYc2ZNRm9KUERpWTE3RjZkdENLa2U3UTZoS1RCSjNvdC1FbEN6LWl4QVhsWTNJWldJa1NKWnVvcksydms0bVp5dGVBcFlsRnByUVZFWng2SXZWa2FRTjY5OGtXSjY1MXVMN1ZOMi1HRnc2enQzSG5jNWxkb21Haw?oc=5",
-    "source": "El Comercio",
-    "date": "2026-12-18T21:43:39.000Z",
-    "lang": "es"
-   },
-   {
     "title": "Se destaca en un grande de Brasil y el Vasco Arruabarrena lo pidió como refuerzo para Boca",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTXI0ME1HS2NzdlNOUzhuTEdLNGhMbFVJa1NhVFlfWEZhOGppQUVkZy1qWFlwMmZvQ19YMHJBb29hdFlUY0t4czgzXzk3T3hPb1hjYmNkRUNTOXFkTEx0aW0ta09YenM2XzBHNDhNd0xZdThGU3lPQWprLWV4VHRPNnh1MW1yMEVfb2hFbi1IRm52bDlqc2lPTW9TUDAwbV92X0gwUGlFbk9PaGFGXzlQQURnZ3ZNMnphN0toQVFoWm9sUUVIcWpDMnpVNzE5a3lqcnNnWnFYWFpvcVdfLUE?oc=5",
     "source": "MDZ Online",
@@ -282,13 +296,6 @@
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaXJLSlItWUFTX2UwUmxqZjdxdzJpcmFtRVY5amk4M2pKM2NDUUdLT3c3Q1l4dUVWSDY2TlA3bHhidGZHazhOdm5PbXFPaGZCZVE4ZVItandRZ2t0SU9Ed1U1QjZoeFoxR1Fza3Z1TTd1TjJXNW5xcHB1WFc5RE9YM0hjdFhSdUZGdEdILTVjQVB1eVZJVlhYMTZ1UHhUeE83WkVSRDlSR2w3RlA2YnlyamVfRXZyN3FKWElwUWtEcXZKdWJXWXRwTTlGTjlwZlAz?oc=5",
     "source": "TyC Sports",
     "date": "2026-12-18T21:02:46.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Boca vs. Palmeiras, por la Recopa Sudamericana: cuándo se jugarán los partidos",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZEZnM2pjT0VnZ2VwNlFTMnhtWFJRUzVwZ1h3ckxxNmg0aXdPZmd4aDVhTFV0akdsLTFFYmUtUmkxVjFqTkZFeXNmNFo3ZUZZVHJ6SW40UlpKc1RicHJuUGRTa3RrUFJMZTMxdjROODlRYzdGTWx0d29PLW42UmhUZjNBdGloTE51NHVuLWJHZzVqdlRiNTFvVXdTMi1iYXJGLS05RHBuYjNRc0N0RVlKc3lkVTRxbVN3LUVpRlNpbG8tdWtVTjJacHB5eTdhR3JZQlE?oc=5",
-    "source": "RPP Noticias",
-    "date": "2026-12-18T20:58:24.000Z",
     "lang": "es"
    },
    {
@@ -341,6 +348,13 @@
     "lang": "es"
    },
    {
+    "title": "Boca tiene cronograma para enfrentar a Palmeiras",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd3R4a2xPZ21OU2JOWHpDd3FTMmEzYTV0YWtpaG14Sjc5UUtIODFXS1JXTThia0stRWJHOG8zcGU1OFlHcWpLT1lBTHo3WHM1WnQ1emhhZTlySmQycUlXcnNwZ1lveUo5RWoxMVA4bXRnVlZjTGhNS3dOTlpSQ2ZRcGVTYjF6SGtGN3c?oc=5",
+    "source": "El Eco",
+    "date": "2026-12-18T19:45:00.000Z",
+    "lang": "es"
+   },
+   {
     "title": "Mercado. Pavón a Talleres y Galarza a Boca: qué falta para cerrar los pases",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd18wLUY2MVhYYjRTVk82N1p3MlBXcEZHQzFlVEJTWEpvWWo5bTFVWVBsTUdBdXNpTVlRMDI1b3M1c0RiVmd3Z1d6S0ZQcmg1ZTJ4bVc1UmNzVGlzOHE2WXp1ZUZZWDFRX1FNcUpMRG1Xc3VOc1NhMDdTMGE0QXpHcG1NZ2pIVkxlRzhrY0ZtYlIyWVhxdzg0MFVFd2tWMTQ?oc=5",
     "source": "La Voz del Interior",
@@ -348,10 +362,10 @@
     "lang": "es"
    },
    {
-    "title": "Newell's quiere a un jugador de Boca que Arruabarrena descartó: los detalles",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWnZKdjM3YnN1YVhXVEM4TkdXQkkwYmp6MmM3U0VWaURpTVJXZXVPaHk2d2R4Y2twRDE0Tnc3MzJ3ZVVUaDM1TE9kLTFLVGVDbGRIbUJubHk1dV9IdC15Y2dRWnd1MWJmdlhuRjVvRzNVX1JMRFp1R3NjbE9CNjd2T1JRTVZxUk9BcGx5X0ZhdjZyMFBkbXVmNG1PbGhJS0k1RGJhQnJUVjk2SjlacFp3?oc=5",
+    "title": "Ángel Romero jugará en Cerro Porteño tras su salida de Boca",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaUdxRFpzZ0RXNVJwbEUwMHUxaVV6Q1AybHFpanc4ZDk0d3NNZENNNGpZbVo3WmJTQXd2eXI1NUZJa0hpOExoR0I1WVBma3l3cGlOYXZvQjZPdklpQkExbmtndzhGRm9SNUxkelM2S0FNV1hjSmpLbjBjOHBYUWl5Y0tpbXBOcDcwNGZFT09qWktoQ2hSWXZnbXNRYUt3Y0g1anVEa0RDRQ?oc=5",
     "source": "Planeta Boca Juniors",
-    "date": "2026-12-18T19:30:50.000Z",
+    "date": "2026-12-18T19:31:28.000Z",
     "lang": "es"
    },
    {
@@ -376,13 +390,6 @@
     "lang": "es"
    },
    {
-    "title": "Boca busca mejorar el contrato de Jagger Herrera ante el interés de cinco europeos",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMlZ1bzdDczVGZXg2Q29NUFk3MEYzaTlCUFl1WjNlak1sWnY0YXF3SmkwNW1ESE5WMjNzc01qR1NGYkUyd2pQREo5dWVFRUJycU5RM292SXp2Yl9UM3VlRDFLYk9Wc1oyU1poTENIX0tYcTIzb0Q5bDkyeF9yVU4tSmpBT2pwUG9ENlJoSS1DTVN1dnprYVJzTl80SHRuMWozTlNfQjhWYkg?oc=5",
-    "source": "El Intransigente",
-    "date": "2026-12-18T19:17:15.000Z",
-    "lang": "es"
-   },
-   {
     "title": "Le preguntamos a una leyenda de Boca Juniors por Carlos Palacios y así respondió: duro mensaje",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZk8wUUtsUWJycHBPTWpPaFlLWkhLX0RJZmNjYXZ4ajVJWHI0clJJUnpmSXVhME5fN1dmTWZPMnkyRWU5YmtOaHRjaE80TDlFZnRXVzV2bF81TkhSZG9NMVB3Y2t0dXZkdzl0U0wyTlBiRWxMSlFseWRmSDdLYXJjd1ZodFQtLTE4bGJoTXlrTkpuOXg1N3NYNjM4WHRSNURxckoyUU45Ykt1bzVSYk85LU9fZFFrT1ZveDlmZU5aSGpsajBKcEw5MUdKS07SAeABQVVfeXFMTy1tQTluNHhmaVBEM2F3YnlPdXVKcEg2ZTh5TEhHMzV1dk5sVTNhSHJWRmxEZzZVNjdCSk9RMUFoVm5kalNFVkszUTdoWVh5OGRnMGlpdU0yeE1jUU1WWFJwMDgxQ2tiLXh3eHc4azloeTd5aE1wZ2ZISUpXZkRaNzFYdWdtSzZlMHVUVnM3dzNKdG1oNHB0bmVKamxyWHFzQ2xWaXh3ZnJHSG00cG93alVKM2VGVUlsZ2NpemQ4UGxpM3Q3QndOUDU0V1cwWE5haWlpY0tnTmJhMFZXSEdNU2c?oc=5",
     "source": "AS Chile",
@@ -404,10 +411,10 @@
     "lang": "es"
    },
    {
-    "title": "Ante la complicación en el pase de Galarza, Boca sigue de cerca un posible retorno de Alan Varela",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQlFJaVlaNWZvSlp5TmJWQlhWS0s5WWhRcVNlb29VQ1NGd0QzanlDYURhaEVLQkxDUXhLdmJWVkxWWmlVXzZqeGtLeDB0WDVSdGxfcVV2U3pveWZMem51NXdLX1FQRnRzaHhLZlpOUFdhX29HaGpNVVhCR0hub3dYUWkzRzRQcmE4cmZJWXNwSm43ZUlScjVkUlU0OTRFOE9xOUlFTmJfaUNFTTdOV1p4UmE1blhBMUptX0hYVE41NThwcjJHYTN0djc5V1BUOTVGcEcydlp2TW91MVRmd2k5SVJtTThnZzDSAewBQVVfeXFMUHlpX2NINHl2bXBoYTg1VU1uVTIyTnE4bDRHZE40T185QjhmOE9pdzBSLTQ1V2c3MmxQWUZfTkRQNTQ1WWpoMjN2bXBqeFh4Y2hUVW43dnFZOE5DTEtjTjNwekxvNi1iOFdHaGM0Wl9oVm1MaFN4N1VRUlMxN0ZFRk5GeTlaQ0FaVml3XzZhbXBsOHI4SlZPUzdTRkJIV0tmQmx5SDVGbFlxZnRrQlQxWENfa2t4MEcyeWJaWU1MN0ZtR1VkLVpjaGI3bWxOb2IyMW1FRVMwNkh6RHI4U3otaHFtMkpxVUYydlFJQzA?oc=5",
-    "source": "DSports",
-    "date": "2026-12-18T18:42:38.000Z",
+    "title": "Boca 2027: los tres refuerzos que pidió Arruabarrena en el mercado de pases",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQjY2bnVVVFFVM1dDQWFpZEtlekNocDk2NExOeVY3Z05raHpQQU1MVVl3YmE5YW4yY192blppbHNZTFJ2eVpPTUdGNTJ3MW1KbFJfaEN1a3hYTWRnT1h6N2daM3V5MENCMk1XOE9yWFVubUo1cUMwWlNiNzdRTUZZeUhKcEx2SGY3T19BU3AtRGJOMnp3Tm9WUDhfYnlxRXFTQWZ6RE1IUXY4VGJtR1d4LThR0gG3AUFVX3lxTFBHZUFpOFFaMzFWTE95ajJsWmVCUmZqYU91Sk9laTB1Sm16V2JWbThlaE9neFNCajRFc1Jxb3dVX2x2RkZDR3dvbFY5ZkRlSlBXZkMzbVRYeWl1aTJGZm1ZZUdnLVNHUFRxZFBBbWJFSnRRTFpETUd5UHRTcHVNUVpyMjVYMFktc2VKNnpJbjdyX1ZCc1lISkNaYTJSTC1kWGFEUWxlMlI0dFlpM2c1OWlGZEJDRFh0VQ?oc=5",
+    "source": "La Gaceta",
+    "date": "2026-12-18T18:37:13.000Z",
     "lang": "es"
    },
    {
@@ -415,13 +422,6 @@
     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdzdPSUVUbDZuU0lvYWJSRGZ5eWNqNFpxeWNibGtFb2FkU0Q2cUpLNnFBZG5tZHJZY2hsRGxFeUdiUVVvV2ZCTk44YVduM0lNVVM4VlN1SWxub05yczVJMndpQnNNTmtsSm9LMTIwSU5scnFfRGo0RkZEaTRNdUNfZGxiSVl0bDAwdzg4eXFILUc4S3B2QzljQVRfbm1qT2kyQkhLYmp2NmFjd3JGMkhwS1BmX2NZZndyQ0xHYjBreTUtZlp5QlE4T1huVlpvS2x0dVBCckVhSGdxdWk0amhZbEJrUFZaZlpfZmJOWjNQOHBVWkpZb1Nid0p2a9IBlgJBVV95cUxPemhOdFdicUE4ZzhBVmJ0cWJYX0otQU5DWkZKTFNMRHJtNXRSV1RtYnhFeDdOSGh6YWpzM21nRDNlZTQ0Q2lVb0NHaW96eVFrel9pSlBHc1ZsQk51SFhvYlJfdXZNN0hmM1llU2pUQTh4V1YyX1hDT3M2ZE5WZ2dRc1NuVm5jTzVzZ3VaNEpuakkzRXhIVUJZTFI4ek9ySnNRYUkyb2FhMWVzMXhxd0hVN2d6b015RzJBYXFoY2liLTdTalBYUEV4ZEFHeXdic0hwUFBvV0M4M0FISmdDRWIzYkZ2TzdIdWRXSUVjZU5nNXVWN0I4SC1tZXZEbzh4dmZzRTBsRDRTZDY0VUFYUF82QlVlcnBRZw?oc=5",
     "source": "Infobae",
     "date": "2026-12-18T18:36:00.000Z",
-    "lang": "es"
-   },
-   {
-    "title": "Los tres refuerzos que quiere Boca y son prioridad en el mercado de pases",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeUFtUkZyWjJHTGlMXzBUNExVdTZTWmZxVklDRzlDZTk4N3MxcUh5Y3ZtcVByUFJ4aGhwY0Myd1NGejJKSlgxMEg3VlJmYnFlRDdnYlJWRTFVS2phWVBVNkkyX0l2YTNRYWlrR3BzckhnMGRHREdkbEd3MUxReTkwbzFVYW5jRTRYVVQ3UE5lYWtSNllHa0tiMjR5aElwbjgzNEpOS2x6Rm9QX0hBdHhxTXV2TFRJZnBuMXRYeE1n?oc=5",
-    "source": "TyC Sports",
-    "date": "2026-12-18T18:31:49.000Z",
     "lang": "es"
    }
   ],
@@ -455,10 +455,10 @@
     "lang": "it"
    },
    {
-    "title": "Fortitudo Bologna, il 23 dicembre sarà ritirata la numero 6 di Stefano Mancinelli",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWlkzOUpBZUJFUkNPb1RQclFVbW1UMFZhQUxudFo3NWpaWDRpajlnc0xoNWVGMHUzeFo1MG96M1RqSTJEXy1QUGJrYTBJTWVZUGtuX1R3ZGtCLUR1MnZEWFU2d3FKWWVxX19sSkRoTnM4RWV6eDZQemhzeXlkeXFzblhQUFlnTWRXUkhtODROa05YNldGUTBkUWpsSTlLU0N5azB5SG9FTlByQnIxRkJv?oc=5",
-    "source": "Sportando",
-    "date": "2026-12-18T08:43:00.000Z",
+    "title": "La Fortitudo Bologna ritira la maglia di Stefano Mancinelli il 23 dicembre",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSnFiVndGWS02VkhqcEw3NC12QlRJcFVyVHRTdFU0YWlibC1tZ1hUb3Z3NWFuYW1abEt5T3V0dTNPR3JDcjVhUHpGYzNTVlhGYl9vWFM4YXpoQkxjX015X3MydE1wcFNiUXFJcVZ3aVJpYXZyN2d6SFVYODFKZ2lEYjkwLTVlODlUTWt1RjlPZTd1NFpxc1B3aU5rZlRGeHh2TEpmZGtFY19wa1RTeDdpNjNDdw?oc=5",
+    "source": "Pianeta Basket",
+    "date": "2026-12-17T18:07:00.000Z",
     "lang": "it"
    },
    {
@@ -657,6 +657,13 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTndiek5DM0dSVV9BbEgzQnpkNms0eTNHSHdnejBvQkNrOUh0ZVVZUldDYzNfZzdWZ0hWUGMzaUNUWnV6TmlhcW5ObE9wRkdpaWwza19SSjlTdGEyZkJ4ZEh2S2w1NDExb0RXbXVnZmFEenl5bXY2eGpiMVczSFNaNW0tSXl6MXBDeENOOVo2MkVVV043QzNRdU12U0xjY2RKVDFBOV9POFh1Q25BNnc?oc=5",
     "source": "StileTV",
     "date": "2026-12-15T08:46:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Basket, il PANATHLON Club festeggia la \"JUVECASERTA 2021\"",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYTlfQmVha3VIVTEzalV1aThOWnJNQy1PVjl4blRUSFJ1RTBETDVld3Jmd3FtdjFiMWxnd0VVZEZjSlpUTkxKN0c2ZWVlX1dhRVhRb28xbU9DUEJJVnB6cl9McE1kMjBnZ2E4NEd4TnUzSlp5MG1YWWpEMFBEdTlrYVB6TENOdE5IXzd0RUlGSG51ZlE?oc=5",
+    "source": "StileTV",
+    "date": "2026-12-15T08:40:00.000Z",
     "lang": "it"
    },
    {
