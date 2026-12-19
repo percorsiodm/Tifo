@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:22:48.010Z",
+ "updated": "2026-12-19T19:15:32.451Z",
  "matches": [
   {
    "team": "roma",
@@ -10,51 +10,48 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 5
+     "n": 6
     },
     {
      "name": "Sky Sport",
-     "n": 5
+     "n": 6
     },
     {
      "name": "NOW",
-     "n": 3
+     "n": 4
     }
    ],
    "sources": [
     {
-     "title": "Roma-Juventus: dove vederla in diretta tv e streaming, probabili formazioni",
-     "link": "https://www.repubblica.it/sport/calcio/serie-a/2026/12/19/news/roma_juventus_dove_vedere_tv_probabili_formazioni-425808676/",
-     "source": "la Repubblica",
+     "title": "Serie A, oggi Roma-Juventus: orario, probabili formazioni e dove vederla in tv",
+     "link": "https://www.adnkronos.com/sport/serie-a-oggi-roma-juventus-orario-dove-vederla-tv-probabili-formazioni_39hYZunubc7GhTuxJWBBun",
+     "source": "Adnkronos",
      "channels": [
       "DAZN",
+      "NOW"
+     ]
+    },
+    {
+     "title": "Roma-Juventus, dove vedere la partita in tv: gli orari",
+     "link": "https://sport.sky.it/calcio/serie-a/2026/12/19/roma-juventus-dove-vedere-tv-streaming",
+     "source": "Sky Sport",
+     "channels": [
       "Sky Sport",
       "NOW"
      ]
     },
     {
-     "title": "Roma vs Juventus: dove vedere la partita di Serie A in TV e streaming",
-     "link": "https://www.tomshw.it/offerte/roma-vs-juventus-dove-vedere-la-partita-di-serie-a-in-tv-e-streaming",
-     "source": "Tom's Hardware",
+     "title": "Roma-Juventus come e dove vederla: Sky o DAZN? Canale tv, diretta streaming e orario",
+     "link": "https://www.virgilio.it/sport/dove-vedere-roma-juventus-sky-o-dazn-2638278",
+     "source": "Virgilio",
      "channels": [
       "DAZN",
-      "Sky Sport",
-      "NOW"
-     ]
-    },
-    {
-     "title": "Formazioni Roma-Juventus: le ultime sulla partita e dove vederla in tv e streaming",
-     "link": "https://www.goal.com/it/notizie/formazioni-roma-juventus-le-ultime-sulla-partita-e-dove-vederla-in-tv-e-streaming/blt56fd1e3837b8a34c",
-     "source": "GOAL",
-     "channels": [
-      "DAZN",
-      "Sky Sport",
-      "NOW"
+      "Sky Sport"
      ]
     }
    ],
    "articles": 8,
-   "checked": "2026-12-19T15:22:59.112Z"
+   "checked": "2026-12-19T19:15:41.238Z"
   },
   {
    "team": "fortitudo",
@@ -68,11 +65,25 @@
      "n": 6
     },
     {
+     "name": "Prime Video",
+     "n": 3
+    },
+    {
      "name": "Rai Sport",
-     "n": 2
+     "n": 3
     }
    ],
    "sources": [
+    {
+     "title": "Unieuro Forlì-Fortitudo Bologna: anteprima derby Serie A2",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONjdOZ0NqRC1kV2V0cTRsV0ZsVERqYUtDaDk4aW42cWVQQkRCb2hWWHowSVJ0MnRtN0hXUFc0SlhLdk1DZWJ1UVp4Q3Rlbk4yWUNoZHo0Q0lRVTFhMUpkeWFBZWRXN3gyT2NMaG4yV01MTmFUYjFJa3J1cHY1cWU3UDd3c2N6d1pza1piTXBlc0xNTXhHZ1VQd0FKaEZTSEtTdEp4S0VfWTdWQQ?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "Prime Video",
+      "LNP Pass",
+      "Rai Sport"
+     ]
+    },
     {
      "title": "Unieuro Forlì-Fortitudo Bologna, arbitrano Catani, Foti e Picchi",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZXYwdlhmSV9zVW1IbVEyVzFRVXhvU1JUTFNyOC1mVDgzb0pUYWNVUU9HRWNLQ09HTU9MMWxMeUZPM2hDdDFfNzFDMnZINXRtc3ZFQUk3MnlkaE1LMUIwWW9Rc3QzYXFBZzJRUUo5QjdxZ3lveWpuczV1bnpzT2JuVUt1UjdSUUx5WHdzXzlZaWJUMHpPNUxyc2FFSGkwVW10Yk1mM2Y1Mk1raG1lRVNGN251UUxqekNz?oc=5",
@@ -83,26 +94,17 @@
      ]
     },
     {
-     "title": "Serie A2, Fortitudo Bologna a Forlì: scenari di classifica",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0dTTmc4TlV3aHhZYXhuUmxFa0FCci0xTURLOXNqa1J3dEhScWNpaTRIRzFVV250dTBHaHJwYWNNdmlDWHJuMi03S1JhR0dYeHVRcnhGRDVGX0J5dHE0X1V0alV3amhGTVVya0p3cTQ0VlVQeVV3cHZpaDU3bjIyVGRBRU9ZeFlOVno3SXZFVll2N0taRnhkRGtkeVY1MXBJeE9KSnhhVlJNVEJCN09B?oc=5",
+     "title": "Unieuro Forlì-Fortitudo Bologna, Cavina in sala stampa",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVVDQkt0ZDEtQzE0cDlqUXBuN2tITkt6UjFrWUxKRFB0SHNtaE5lV0YzOG1xVXpjSDZsaG8tRFZSdlRGN043RlU2RzVMdkZEblFlclppLUFxT0c1R0FYY0Y2NE8zODgyY2Jlb0tjOVp2UVFncEtjcDlYbVBQNk5HWWVCNkVOOS1sOGRfVU5xLVZ1VzhicGZwVHRJMDZGeV93WHA4azNqODZyNXk4cGc?oc=5",
      "source": "Vu Nere Bologna",
      "channels": [
-      "Rai Sport",
+      "Prime Video",
       "LNP Pass"
-     ]
-    },
-    {
-     "title": "Serie A2, 16ª giornata: programma e calendario, Fortitudo Bologna a Forlì",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRXZHNVVDVk43Ui02VTIxOFZzVDY2TGw5UVpabXhTMFY5cXVXWnpxUGsxdmdTbWNMNGdnRGxfLXhESzIySVVTampkYWZYdnRtaThubjVsbVJZUDBmZnY2OUdYVWR3dzJlcWdYeEhMYnBPM2ZHU3ZkLTlfUUp6N0FKZVZkcnM5aEtzd3dWQTBqZW5GdlkweXVzM3VpUkdXc3ZTU08xZ2FOdWxuSFhPSEdpM1padlExTmU0OWNXUXh2ajJUSFJmMnhsNzVGeUFNV2k5b2sxTGVkZ0I?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass",
-      "Rai Sport"
      ]
     }
    ],
    "articles": 8,
-   "checked": "2026-12-19T15:23:22.419Z"
+   "checked": "2026-12-19T19:16:02.385Z"
   },
   {
    "team": "fortitudo",
@@ -119,7 +121,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-19T15:23:23.508Z"
+   "checked": "2026-12-19T19:16:03.358Z"
   },
   {
    "team": "juvecaserta",
@@ -130,11 +132,11 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 2
+     "n": 1
     },
     {
      "name": "Rai Sport",
-     "n": 2
+     "n": 1
     },
     {
      "name": "RaiPlay",
@@ -151,19 +153,10 @@
       "Rai Sport",
       "RaiPlay"
      ]
-    },
-    {
-     "title": "Juvecaserta ancora in trasferta: c'&#232; la sfida contro Brindisi",
-     "link": "https://www.casertanews.it/sport/basket/presentazione-gara-juvecaserta-trasferta-brindisi.html",
-     "source": "CasertaNews",
-     "channels": [
-      "LNP Pass",
-      "Rai Sport"
-     ]
     }
    ],
    "articles": 4,
-   "checked": "2026-12-19T15:23:28.737Z"
+   "checked": "2026-12-19T19:16:08.491Z"
   },
   {
    "team": "juvecaserta",
@@ -180,7 +173,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-19T15:23:29.700Z"
+   "checked": "2026-12-19T19:16:09.367Z"
   }
  ]
 }
