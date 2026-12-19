@@ -1,58 +1,6 @@
 {
- "updated": "2026-12-19T19:15:32.451Z",
+ "updated": "2026-12-19T22:28:32.078Z",
  "matches": [
-  {
-   "team": "roma",
-   "id": "401874813",
-   "date": "2026-12-19T19:45Z",
-   "home": "AS Roma",
-   "away": "Juventus",
-   "channels": [
-    {
-     "name": "DAZN",
-     "n": 6
-    },
-    {
-     "name": "Sky Sport",
-     "n": 6
-    },
-    {
-     "name": "NOW",
-     "n": 4
-    }
-   ],
-   "sources": [
-    {
-     "title": "Serie A, oggi Roma-Juventus: orario, probabili formazioni e dove vederla in tv",
-     "link": "https://www.adnkronos.com/sport/serie-a-oggi-roma-juventus-orario-dove-vederla-tv-probabili-formazioni_39hYZunubc7GhTuxJWBBun",
-     "source": "Adnkronos",
-     "channels": [
-      "DAZN",
-      "NOW"
-     ]
-    },
-    {
-     "title": "Roma-Juventus, dove vedere la partita in tv: gli orari",
-     "link": "https://sport.sky.it/calcio/serie-a/2026/12/19/roma-juventus-dove-vedere-tv-streaming",
-     "source": "Sky Sport",
-     "channels": [
-      "Sky Sport",
-      "NOW"
-     ]
-    },
-    {
-     "title": "Roma-Juventus come e dove vederla: Sky o DAZN? Canale tv, diretta streaming e orario",
-     "link": "https://www.virgilio.it/sport/dove-vedere-roma-juventus-sky-o-dazn-2638278",
-     "source": "Virgilio",
-     "channels": [
-      "DAZN",
-      "Sky Sport"
-     ]
-    }
-   ],
-   "articles": 8,
-   "checked": "2026-12-19T19:15:41.238Z"
-  },
   {
    "team": "fortitudo",
    "id": "2584947",
@@ -66,16 +14,16 @@
     },
     {
      "name": "Prime Video",
-     "n": 3
+     "n": 4
     },
     {
      "name": "Rai Sport",
-     "n": 3
+     "n": 2
     }
    ],
    "sources": [
     {
-     "title": "Unieuro Forlì-Fortitudo Bologna: anteprima derby Serie A2",
+     "title": "Serie A2, Unieuro Forlì-Fortitudo Bologna: l’anteprima del derby all’Unieuro Arena",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONjdOZ0NqRC1kV2V0cTRsV0ZsVERqYUtDaDk4aW42cWVQQkRCb2hWWHowSVJ0MnRtN0hXUFc0SlhLdk1DZWJ1UVp4Q3Rlbk4yWUNoZHo0Q0lRVTFhMUpkeWFBZWRXN3gyT2NMaG4yV01MTmFUYjFJa3J1cHY1cWU3UDd3c2N6d1pza1piTXBlc0xNTXhHZ1VQd0FKaEZTSEtTdEp4S0VfWTdWQQ?oc=5",
      "source": "Vu Nere Bologna",
      "channels": [
@@ -85,8 +33,8 @@
      ]
     },
     {
-     "title": "Unieuro Forlì-Fortitudo Bologna, arbitrano Catani, Foti e Picchi",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZXYwdlhmSV9zVW1IbVEyVzFRVXhvU1JUTFNyOC1mVDgzb0pUYWNVUU9HRWNLQ09HTU9MMWxMeUZPM2hDdDFfNzFDMnZINXRtc3ZFQUk3MnlkaE1LMUIwWW9Rc3QzYXFBZzJRUUo5QjdxZ3lveWpuczV1bnpzT2JuVUt1UjdSUUx5WHdzXzlZaWJUMHpPNUxyc2FFSGkwVW10Yk1mM2Y1Mk1raG1lRVNGN251UUxqekNz?oc=5",
+     "title": "Unieuro Forlì-Fortitudo Bologna, all’Unieuro Arena è un fortino: cinque vittorie in sette gare",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYk1tZEZnVnVZY25jLXB5VEhQbjNnRTlYYl8tSVViX0Zzd3kySjZJRS1Db01QTTJnbVBRMDkyTFgwMkpXcHZCVEF3OG50ZmlGR0xCQndDZ2J6U3J3c2FLWV82Q2Rjalp2T0J2T0ZNOVNMSlAzREZsYjR0SWVDSDY3eUUwQzZRZldaV0NTU2dlU3RmT04xQTRrMHM1R2RlMnc?oc=5",
      "source": "Vu Nere Bologna",
      "channels": [
       "Prime Video",
@@ -104,7 +52,7 @@
     }
    ],
    "articles": 8,
-   "checked": "2026-12-19T19:16:02.385Z"
+   "checked": "2026-12-19T22:28:55.599Z"
   },
   {
    "team": "fortitudo",
@@ -121,7 +69,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-19T19:16:03.358Z"
+   "checked": "2026-12-19T22:28:56.549Z"
   },
   {
    "team": "juvecaserta",
@@ -145,7 +93,7 @@
    ],
    "sources": [
     {
-     "title": "Valtur Brindisi-Juvecaserta: dove vedere la partita in tv e streaming | Basket Serie A2",
+     "title": "New Basket Brindisi-Juvecaserta: dove vedere la partita in tv e streaming | LNP Serie A2 2026/27",
      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLTh4SFRiQXR1N2tLOEN0QkJqY0ZMbF9McWZ0blRVOTJyQl9DTWhDLURPOVB1MVRyamRrcWdGZ1o4d19aOXExb1NfZFNzLXlXTzVjRmhueWNxcTB1MEw2QzFEWGJjaGJOWlFEd3czbHdINmJWblFOUUFfakR4Ulh6a2hFS0h1eVlSN3EyTVUtLUFyU0Q3MWtmY2JPMHNQVUE5ckVraEtrM21LNjdTWmtJM0c1NTFVS1IzcGhHNFZuTDl1LWJtZW4xZjdPOFFEMUllcWZSeDkwTFR2aHhiOVJF?oc=5",
      "source": "Vu Nere Bologna",
      "channels": [
@@ -155,8 +103,8 @@
      ]
     }
    ],
-   "articles": 4,
-   "checked": "2026-12-19T19:16:08.491Z"
+   "articles": 3,
+   "checked": "2026-12-19T22:29:00.777Z"
   },
   {
    "team": "juvecaserta",
@@ -173,7 +121,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-19T19:16:09.367Z"
+   "checked": "2026-12-19T22:29:01.568Z"
   }
  ]
 }
