@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:52:31.997Z",
+ "updated": "2026-12-20T13:03:04.238Z",
  "matches": [
   {
    "team": "fortitudo",
@@ -10,35 +10,25 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 6
+     "n": 2
     },
     {
      "name": "Prime Video",
-     "n": 4
+     "n": 1
     }
    ],
    "sources": [
     {
-     "title": "Serie A2, Unieuro Forlì-Fortitudo Bologna: l’anteprima del derby all’Unieuro Arena",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONjdOZ0NqRC1kV2V0cTRsV0ZsVERqYUtDaDk4aW42cWVQQkRCb2hWWHowSVJ0MnRtN0hXUFc0SlhLdk1DZWJ1UVp4Q3Rlbk4yWUNoZHo0Q0lRVTFhMUpkeWFBZWRXN3gyT2NMaG4yV01MTmFUYjFJa3J1cHY1cWU3UDd3c2N6d1pza1piTXBlc0xNTXhHZ1VQd0FKaEZTSEtTdEp4S0VfWTdWQQ?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "Prime Video",
-      "LNP Pass",
-      "Rai Sport"
-     ]
-    },
-    {
-     "title": "Serie A2, quando si gioca Unieuro Forlì-Fortitudo Bologna? Data, orario e dove vederla",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMzJDb1F1eHZJd1NQb3NJZXhCTkR6TDZ0ZzFxcDBjemN1Ql95OXBkaml5V2ExQVlkTnEzTWM1Yk1vWlQzOTI4N2t0eXg4b3d5NG5SemNjbnQwX1BRUDJ3ZXNpbjl0bi1TVzFRRjdMdm55THNtend1d0tRUVhiSFc1Q001bUhrTUtsSzRpdmh2OElvUFhKQ3I1V2Z4bVU3WE5rYlV2Z0FfTUNlQQ?oc=5",
-     "source": "Vu Nere Bologna",
+     "title": "Forlì-Fortitudo Bologna, grande attesa per il derby: le parole della vigilia",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGh2bmR3am15VU12LS1LNjdrSUswTWNucXlpaFU0RzJjMW80U2FTTnNzYm02SFlnT05hcjQzWVFpeHFsWlFCSFc0MEJxQUhRS1RzS2lZUnNjS0JEeF9ZcDk4MHNuX0NCUDd5c19DelFHNjJrdHFHWC1PRExNUkUwZWlDZ1lHTVluU3VOUlBBQkZzQVFPU1RDd3JFMTJhYXNtZEZFTkh1RmNwVFIxdGNWZkZxTQ?oc=5",
+     "source": "Pianeta Basket",
      "channels": [
       "LNP Pass"
      ]
     },
     {
-     "title": "Unieuro Forlì-Fortitudo Bologna, all’Unieuro Arena è un fortino: cinque vittorie in sette gare",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYk1tZEZnVnVZY25jLXB5VEhQbjNnRTlYYl8tSVViX0Zzd3kySjZJRS1Db01QTTJnbVBRMDkyTFgwMkpXcHZCVEF3OG50ZmlGR0xCQndDZ2J6U3J3c2FLWV82Q2Rjalp2T0J2T0ZNOVNMSlAzREZsYjR0SWVDSDY3eUUwQzZRZldaV0NTU2dlU3RmT04xQTRrMHM1R2RlMnc?oc=5",
+     "title": "Unieuro Forlì-Fortitudo Bologna, Cavina in sala stampa",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVVDQkt0ZDEtQzE0cDlqUXBuN2tITkt6UjFrWUxKRFB0SHNtaE5lV0YzOG1xVXpjSDZsaG8tRFZSdlRGN043RlU2RzVMdkZEblFlclppLUFxT0c1R0FYY0Y2NE8zODgyY2Jlb0tjOVp2UVFncEtjcDlYbVBQNk5HWWVCNkVOOS1sOGRfVU5xLVZ1VzhicGZwVHRJMDZGeV93WHA4azNqODZyNXk4cGc?oc=5",
      "source": "Vu Nere Bologna",
      "channels": [
       "Prime Video",
@@ -47,7 +37,7 @@
     }
    ],
    "articles": 8,
-   "checked": "2026-12-20T06:52:59.160Z"
+   "checked": "2026-12-20T13:04:17.868Z"
   },
   {
    "team": "fortitudo",
@@ -64,7 +54,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-20T06:53:00.273Z"
+   "checked": "2026-12-20T13:04:18.863Z"
   },
   {
    "team": "juvecaserta",
@@ -99,7 +89,7 @@
     }
    ],
    "articles": 4,
-   "checked": "2026-12-20T06:53:06.666Z"
+   "checked": "2026-12-20T13:04:25.721Z"
   },
   {
    "team": "juvecaserta",
@@ -116,7 +106,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-20T06:53:07.631Z"
+   "checked": "2026-12-20T13:04:26.585Z"
   }
  ]
 }
