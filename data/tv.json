@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:19:07.512Z",
+ "updated": "2026-12-20T06:52:31.997Z",
  "matches": [
   {
    "team": "fortitudo",
@@ -15,10 +15,6 @@
     {
      "name": "Prime Video",
      "n": 4
-    },
-    {
-     "name": "Rai Sport",
-     "n": 2
     }
    ],
    "sources": [
@@ -33,6 +29,14 @@
      ]
     },
     {
+     "title": "Serie A2, quando si gioca Unieuro Forlì-Fortitudo Bologna? Data, orario e dove vederla",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMzJDb1F1eHZJd1NQb3NJZXhCTkR6TDZ0ZzFxcDBjemN1Ql95OXBkaml5V2ExQVlkTnEzTWM1Yk1vWlQzOTI4N2t0eXg4b3d5NG5SemNjbnQwX1BRUDJ3ZXNpbjl0bi1TVzFRRjdMdm55THNtend1d0tRUVhiSFc1Q001bUhrTUtsSzRpdmh2OElvUFhKQ3I1V2Z4bVU3WE5rYlV2Z0FfTUNlQQ?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "LNP Pass"
+     ]
+    },
+    {
      "title": "Unieuro Forlì-Fortitudo Bologna, all’Unieuro Arena è un fortino: cinque vittorie in sette gare",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYk1tZEZnVnVZY25jLXB5VEhQbjNnRTlYYl8tSVViX0Zzd3kySjZJRS1Db01QTTJnbVBRMDkyTFgwMkpXcHZCVEF3OG50ZmlGR0xCQndDZ2J6U3J3c2FLWV82Q2Rjalp2T0J2T0ZNOVNMSlAzREZsYjR0SWVDSDY3eUUwQzZRZldaV0NTU2dlU3RmT04xQTRrMHM1R2RlMnc?oc=5",
      "source": "Vu Nere Bologna",
@@ -40,18 +44,10 @@
       "Prime Video",
       "LNP Pass"
      ]
-    },
-    {
-     "title": "Serie A2, quando si gioca Unieuro Forlì-Fortitudo Bologna? Data, orario e dove vederla",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMzJDb1F1eHZJd1NQb3NJZXhCTkR6TDZ0ZzFxcDBjemN1Ql95OXBkaml5V2ExQVlkTnEzTWM1Yk1vWlQzOTI4N2t0eXg4b3d5NG5SemNjbnQwX1BRUDJ3ZXNpbjl0bi1TVzFRRjdMdm55THNtend1d0tRUVhiSFc1Q001bUhrTUtsSzRpdmh2OElvUFhKQ3I1V2Z4bVU3WE5rYlV2Z0FfTUNlQQ?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass"
-     ]
     }
    ],
    "articles": 8,
-   "checked": "2026-12-20T01:19:38.755Z"
+   "checked": "2026-12-20T06:52:59.160Z"
   },
   {
    "team": "fortitudo",
@@ -68,7 +64,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-20T01:19:39.650Z"
+   "checked": "2026-12-20T06:53:00.273Z"
   },
   {
    "team": "juvecaserta",
@@ -102,8 +98,8 @@
      ]
     }
    ],
-   "articles": 3,
-   "checked": "2026-12-20T01:19:44.003Z"
+   "articles": 4,
+   "checked": "2026-12-20T06:53:06.666Z"
   },
   {
    "team": "juvecaserta",
@@ -120,7 +116,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-20T01:19:44.745Z"
+   "checked": "2026-12-20T06:53:07.631Z"
   }
  ]
 }
