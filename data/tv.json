@@ -1,60 +1,6 @@
 {
- "updated": "2026-12-20T17:42:58.611Z",
+ "updated": "2026-12-20T21:04:15.166Z",
  "matches": [
-  {
-   "team": "fortitudo",
-   "id": "2584947",
-   "date": "2026-12-20T17:00:00.000Z",
-   "home": "Forli",
-   "away": "Fortitudo Pallacanestro Bologna",
-   "channels": [
-    {
-     "name": "LNP Pass",
-     "n": 6
-    },
-    {
-     "name": "Prime Video",
-     "n": 5
-    },
-    {
-     "name": "Rai Sport",
-     "n": 3
-    }
-   ],
-   "sources": [
-    {
-     "title": "Unieuro Forlì-Fortitudo Bologna: dove vedere la partita in tv e streaming | Basket Serie A2",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSUJQNzR6UjhnUHFoVms2Y3RUaFpWMUFwOWZ1OG9qRUNBOXF5NkpBc2R1SlB2ZmVvMFJZY0dEZ3BNTy13cWVEaU9vNmFNR1Z6WHNTWVl1OGEyQTdkaWhYN3VCeXIzMFVFVy1oU0RKM2xVN1hVSm5nN2R5QUhhZW9zdzhLekpfM0hKZ3RpMWk4TkFwMXhKWEplaW95UnlIZlJybThPdjhFX1d5OTUyQ3Q1bVd1SEZPLUpaREtKWmtjSGZPVTYteTQzQlVkQjAtb1FqalRyV3Rod2JmNlVuN0R0TV9scTRJeE0?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass",
-      "Rai Sport",
-      "RaiPlay",
-      "Prime Video"
-     ]
-    },
-    {
-     "title": "LIVE Unieuro Forlì-Fortitudo Bologna: gli aggiornamenti in diretta",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeGwySnd5bjY4ci0zWnBmMVRzaEh5NGZrLTVWTFFmcWhvTlZFa3laV3Z6dHZscmxTTmxmNVRQcUlvTUQ1azd2a05Jek1IZS1vaWZpUEtIX21nYU1NOEVPS1hLRTRyZWVlcVo2ZnlmM0xRWS1pZUZYYW5CSnRzZXRkaGFOdkxBRXNhSUVFS3g1UFBBeWc5YnpTRENiNVpubC1Pd2RYMUlRM2JqSUtPcmdBVnIwWl9MSWx3?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass",
-      "Prime Video"
-     ]
-    },
-    {
-     "title": "Unieuro Forlì-Fortitudo Bologna probabili quintetti",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMGdhUTJoSzJBa1pqQ1Q1SFp4aDBRRVI1ck41WXpYOURhZEs1NllEX1Ria3pEQTJoNTcxOUV2SzF4anZCb0t5azkxVWI1eWx1azd5bGwxcTVPYkpLMmdTYTBiTlRIVnFWc1phYlBLcGFYV0pSUmZJQUtfY3AyakJTT09zNWEtYkxiQ0NYQW9QSVdWcXdDSFZkWllxR0htSUY1eV9QcGR6UmVWWEdDT1V3?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass",
-      "Prime Video"
-     ]
-    }
-   ],
-   "articles": 8,
-   "checked": "2026-12-20T17:43:18.225Z"
-  },
   {
    "team": "fortitudo",
    "id": "2584960",
@@ -70,47 +16,24 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-20T17:43:19.199Z"
+   "checked": "2026-12-20T21:04:16.298Z"
   },
   {
-   "team": "juvecaserta",
-   "id": "2584949",
-   "date": "2026-12-20T17:00:00.000Z",
-   "home": "New Basket Brindisi",
-   "away": "JuveCaserta Basket",
+   "team": "fortitudo",
+   "id": "2584964",
+   "date": "2026-12-30T19:30:00.000Z",
+   "home": "Dinamo Basket Sassari",
+   "away": "Fortitudo Pallacanestro Bologna",
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 1
-    },
-    {
-     "name": "Rai Sport",
-     "n": 1
-    },
-    {
-     "name": "RaiPlay",
-     "n": 1
-    },
-    {
-     "name": "Prime Video",
-     "n": 1
+     "n": 0,
+     "always": true
     }
    ],
-   "sources": [
-    {
-     "title": "Valtur Brindisi-Juvecaserta: dove vedere la partita in tv e streaming | Basket Serie A2",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMkxmQ1BZWlVEVHdUWTNCRnBNVFFhRzdfTFhxQldIVFZBR2Y2cnU2YVZ1QkVRYU54WmZTQWQxLVJZdnBmQU5mdWVtLWd2WElQb3d0VjRrUTZKQ1c0UTRpUXdLX1FSMzNZU2lXZEtXSGFCRm5ZTjFfT0pqWmxqdFBfaEJOVVFib0p5R1hySHRFYWlpT3htQVFoSEhCa2hPNWRYVmt6Wk1QVi1CN0tzWUNTaGQyeEc4MU04NVVmNXF3Rk5NSTZxZFIzYVFWMjFmRHc5YmpRaVJJQ0pHMjQ1cUU1NURiNWJLVElJ?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass",
-      "Rai Sport",
-      "RaiPlay",
-      "Prime Video"
-     ]
-    }
-   ],
-   "articles": 4,
-   "checked": "2026-12-20T17:43:23.150Z"
+   "sources": [],
+   "articles": 0,
+   "checked": "2026-12-20T21:04:17.229Z"
   },
   {
    "team": "juvecaserta",
@@ -127,7 +50,24 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-20T17:43:23.961Z"
+   "checked": "2026-12-20T21:04:18.009Z"
+  },
+  {
+   "team": "juvecaserta",
+   "id": "2584961",
+   "date": "2026-12-30T20:00:00.000Z",
+   "home": "Pallacanestro Ruvo di Puglia",
+   "away": "JuveCaserta Basket",
+   "channels": [
+    {
+     "name": "LNP Pass",
+     "n": 0,
+     "always": true
+    }
+   ],
+   "sources": [],
+   "articles": 0,
+   "checked": "2026-12-20T21:04:18.895Z"
   }
  ]
 }
