@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:03:04.238Z",
+ "updated": "2026-12-20T17:42:58.611Z",
  "matches": [
   {
    "team": "fortitudo",
@@ -10,34 +10,50 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 2
+     "n": 6
     },
     {
      "name": "Prime Video",
-     "n": 1
+     "n": 5
+    },
+    {
+     "name": "Rai Sport",
+     "n": 3
     }
    ],
    "sources": [
     {
-     "title": "Forlì-Fortitudo Bologna, grande attesa per il derby: le parole della vigilia",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMGh2bmR3am15VU12LS1LNjdrSUswTWNucXlpaFU0RzJjMW80U2FTTnNzYm02SFlnT05hcjQzWVFpeHFsWlFCSFc0MEJxQUhRS1RzS2lZUnNjS0JEeF9ZcDk4MHNuX0NCUDd5c19DelFHNjJrdHFHWC1PRExNUkUwZWlDZ1lHTVluU3VOUlBBQkZzQVFPU1RDd3JFMTJhYXNtZEZFTkh1RmNwVFIxdGNWZkZxTQ?oc=5",
-     "source": "Pianeta Basket",
+     "title": "Unieuro Forlì-Fortitudo Bologna: dove vedere la partita in tv e streaming | Basket Serie A2",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSUJQNzR6UjhnUHFoVms2Y3RUaFpWMUFwOWZ1OG9qRUNBOXF5NkpBc2R1SlB2ZmVvMFJZY0dEZ3BNTy13cWVEaU9vNmFNR1Z6WHNTWVl1OGEyQTdkaWhYN3VCeXIzMFVFVy1oU0RKM2xVN1hVSm5nN2R5QUhhZW9zdzhLekpfM0hKZ3RpMWk4TkFwMXhKWEplaW95UnlIZlJybThPdjhFX1d5OTUyQ3Q1bVd1SEZPLUpaREtKWmtjSGZPVTYteTQzQlVkQjAtb1FqalRyV3Rod2JmNlVuN0R0TV9scTRJeE0?oc=5",
+     "source": "Vu Nere Bologna",
      "channels": [
-      "LNP Pass"
+      "LNP Pass",
+      "Rai Sport",
+      "RaiPlay",
+      "Prime Video"
      ]
     },
     {
-     "title": "Unieuro Forlì-Fortitudo Bologna, Cavina in sala stampa",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVVDQkt0ZDEtQzE0cDlqUXBuN2tITkt6UjFrWUxKRFB0SHNtaE5lV0YzOG1xVXpjSDZsaG8tRFZSdlRGN043RlU2RzVMdkZEblFlclppLUFxT0c1R0FYY0Y2NE8zODgyY2Jlb0tjOVp2UVFncEtjcDlYbVBQNk5HWWVCNkVOOS1sOGRfVU5xLVZ1VzhicGZwVHRJMDZGeV93WHA4azNqODZyNXk4cGc?oc=5",
+     "title": "LIVE Unieuro Forlì-Fortitudo Bologna: gli aggiornamenti in diretta",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeGwySnd5bjY4ci0zWnBmMVRzaEh5NGZrLTVWTFFmcWhvTlZFa3laV3Z6dHZscmxTTmxmNVRQcUlvTUQ1azd2a05Jek1IZS1vaWZpUEtIX21nYU1NOEVPS1hLRTRyZWVlcVo2ZnlmM0xRWS1pZUZYYW5CSnRzZXRkaGFOdkxBRXNhSUVFS3g1UFBBeWc5YnpTRENiNVpubC1Pd2RYMUlRM2JqSUtPcmdBVnIwWl9MSWx3?oc=5",
      "source": "Vu Nere Bologna",
      "channels": [
-      "Prime Video",
-      "LNP Pass"
+      "LNP Pass",
+      "Prime Video"
+     ]
+    },
+    {
+     "title": "Unieuro Forlì-Fortitudo Bologna probabili quintetti",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMGdhUTJoSzJBa1pqQ1Q1SFp4aDBRRVI1ck41WXpYOURhZEs1NllEX1Ria3pEQTJoNTcxOUV2SzF4anZCb0t5azkxVWI1eWx1azd5bGwxcTVPYkpLMmdTYTBiTlRIVnFWc1phYlBLcGFYV0pSUmZJQUtfY3AyakJTT09zNWEtYkxiQ0NYQW9QSVdWcXdDSFZkWllxR0htSUY1eV9QcGR6UmVWWEdDT1V3?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "LNP Pass",
+      "Prime Video"
      ]
     }
    ],
    "articles": 8,
-   "checked": "2026-12-20T13:04:17.868Z"
+   "checked": "2026-12-20T17:43:18.225Z"
   },
   {
    "team": "fortitudo",
@@ -54,7 +70,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-20T13:04:18.863Z"
+   "checked": "2026-12-20T17:43:19.199Z"
   },
   {
    "team": "juvecaserta",
@@ -74,22 +90,27 @@
     {
      "name": "RaiPlay",
      "n": 1
+    },
+    {
+     "name": "Prime Video",
+     "n": 1
     }
    ],
    "sources": [
     {
-     "title": "New Basket Brindisi-Juvecaserta: dove vedere la partita in tv e streaming | LNP Serie A2 2026/27",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLTh4SFRiQXR1N2tLOEN0QkJqY0ZMbF9McWZ0blRVOTJyQl9DTWhDLURPOVB1MVRyamRrcWdGZ1o4d19aOXExb1NfZFNzLXlXTzVjRmhueWNxcTB1MEw2QzFEWGJjaGJOWlFEd3czbHdINmJWblFOUUFfakR4Ulh6a2hFS0h1eVlSN3EyTVUtLUFyU0Q3MWtmY2JPMHNQVUE5ckVraEtrM21LNjdTWmtJM0c1NTFVS1IzcGhHNFZuTDl1LWJtZW4xZjdPOFFEMUllcWZSeDkwTFR2aHhiOVJF?oc=5",
+     "title": "Valtur Brindisi-Juvecaserta: dove vedere la partita in tv e streaming | Basket Serie A2",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMkxmQ1BZWlVEVHdUWTNCRnBNVFFhRzdfTFhxQldIVFZBR2Y2cnU2YVZ1QkVRYU54WmZTQWQxLVJZdnBmQU5mdWVtLWd2WElQb3d0VjRrUTZKQ1c0UTRpUXdLX1FSMzNZU2lXZEtXSGFCRm5ZTjFfT0pqWmxqdFBfaEJOVVFib0p5R1hySHRFYWlpT3htQVFoSEhCa2hPNWRYVmt6Wk1QVi1CN0tzWUNTaGQyeEc4MU04NVVmNXF3Rk5NSTZxZFIzYVFWMjFmRHc5YmpRaVJJQ0pHMjQ1cUU1NURiNWJLVElJ?oc=5",
      "source": "Vu Nere Bologna",
      "channels": [
       "LNP Pass",
       "Rai Sport",
-      "RaiPlay"
+      "RaiPlay",
+      "Prime Video"
      ]
     }
    ],
    "articles": 4,
-   "checked": "2026-12-20T13:04:25.721Z"
+   "checked": "2026-12-20T17:43:23.150Z"
   },
   {
    "team": "juvecaserta",
@@ -106,7 +127,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-20T13:04:26.585Z"
+   "checked": "2026-12-20T17:43:23.961Z"
   }
  ]
 }
