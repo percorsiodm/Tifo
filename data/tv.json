@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:36:00.667Z",
+ "updated": "2026-12-21T23:27:57.111Z",
  "matches": [
   {
    "team": "fortitudo",
@@ -10,10 +10,26 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 1
+     "n": 3
     }
    ],
    "sources": [
+    {
+     "title": "Quando si gioca Fortitudo Bologna Cividale? Orario e streaming",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjBXV19MdDdtMXhqRTJaZUlZUFNaWWFpeTI3MnViVWcteFJSeTNrcVh3YlpxSEhLR3czbV9kTUpabUtidFJpaEstdExXQ2xnQzlLVDlNN0VOWUw4WmRkYl9xa2RLTTlLSmxxWWpyWTNnRDZIczByeEljSDVlSVo5cVp1UEZ5aGp2U1lmcHUxdnp2bGNyS3lJNFJ2b2pnZ2lMS0FV?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "LNP Pass"
+     ]
+    },
+    {
+     "title": "Fortitudo Bologna Cividale info utili",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2ZzVmlXRHBnZmN0dWI2MloyUjRGTFpfbnR6c25STlYwOEtLTWRMMTB0ZTNsVDFBQmtmWnF4Zlhpc2RWWEVRR2p6eWRCcy1LQk1uYVRXa3JSSllPcXF0NjVETF9KRlFjbnVDa0FmS210VXE3NW5XSkpsZDg2NFEzNWhLYUtJcmtpbG1WNnB0anFRRURSbUR2V1RrdWVwQUFjci1jdVlKdzU?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "LNP Pass"
+     ]
+    },
     {
      "title": "Fortitudo Bologna Cividale: mercoledì festa per Mancinelli",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNWtDRnJlRjVpLVd3T2t4VlFFRVBmV2JFdlBvcG8ta3U0NjNRcm1Tb1lRd3NQekhJczZWOUJnSWlsOHM3ODh4Y1p5V2I1a2p3REsydW1OSmRveHJqS2U0OHBoNG9JTW5XY2RFYjNvbWt4SE5HQ1gtcElSNmxuX2YyTDJXWnJqTWs3MFZITjdFN0VwNlZFYzc2LTVyZ3JtQ3RRUkctdl9pVzJncE9FODlQWC1n?oc=5",
@@ -23,8 +39,8 @@
      ]
     }
    ],
-   "articles": 2,
-   "checked": "2026-12-21T16:36:11.766Z"
+   "articles": 3,
+   "checked": "2026-12-21T23:28:08.521Z"
   },
   {
    "team": "fortitudo",
@@ -41,7 +57,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-21T16:36:12.895Z"
+   "checked": "2026-12-21T23:28:09.524Z"
   },
   {
    "team": "juvecaserta",
@@ -58,7 +74,7 @@
    ],
    "sources": [],
    "articles": 1,
-   "checked": "2026-12-21T16:36:14.468Z"
+   "checked": "2026-12-21T23:28:11.008Z"
   },
   {
    "team": "juvecaserta",
@@ -75,7 +91,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-21T16:36:15.963Z"
+   "checked": "2026-12-21T23:28:12.330Z"
   }
  ]
 }
