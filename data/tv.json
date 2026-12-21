@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:04:15.166Z",
+ "updated": "2026-12-21T16:36:00.667Z",
  "matches": [
   {
    "team": "fortitudo",
@@ -10,13 +10,21 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 0,
-     "always": true
+     "n": 1
     }
    ],
-   "sources": [],
-   "articles": 0,
-   "checked": "2026-12-20T21:04:16.298Z"
+   "sources": [
+    {
+     "title": "Fortitudo Bologna Cividale: mercoledì festa per Mancinelli",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNWtDRnJlRjVpLVd3T2t4VlFFRVBmV2JFdlBvcG8ta3U0NjNRcm1Tb1lRd3NQekhJczZWOUJnSWlsOHM3ODh4Y1p5V2I1a2p3REsydW1OSmRveHJqS2U0OHBoNG9JTW5XY2RFYjNvbWt4SE5HQ1gtcElSNmxuX2YyTDJXWnJqTWs3MFZITjdFN0VwNlZFYzc2LTVyZ3JtQ3RRUkctdl9pVzJncE9FODlQWC1n?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "LNP Pass"
+     ]
+    }
+   ],
+   "articles": 2,
+   "checked": "2026-12-21T16:36:11.766Z"
   },
   {
    "team": "fortitudo",
@@ -33,7 +41,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-20T21:04:17.229Z"
+   "checked": "2026-12-21T16:36:12.895Z"
   },
   {
    "team": "juvecaserta",
@@ -49,8 +57,8 @@
     }
    ],
    "sources": [],
-   "articles": 0,
-   "checked": "2026-12-20T21:04:18.009Z"
+   "articles": 1,
+   "checked": "2026-12-21T16:36:14.468Z"
   },
   {
    "team": "juvecaserta",
@@ -67,7 +75,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-20T21:04:18.895Z"
+   "checked": "2026-12-21T16:36:15.963Z"
   }
  ]
 }
