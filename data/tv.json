@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:45:12.845Z",
+ "updated": "2026-12-22T23:41:29.837Z",
  "matches": [
   {
    "team": "fortitudo",
@@ -15,32 +15,32 @@
    ],
    "sources": [
     {
-     "title": "Anteprima Fortitudo Bologna Cividale: il match del PalaDozza",
+     "title": "Fortitudo Bologna – UEB Gesteco Cividale, dove vedere la partita in TV e in Streaming",
+     "link": "https://www.tuttoudinese.it/basket/fortitudo-bologna-ueb-gesteco-cividale-dove-vedere-tv-streaming-news-187323",
+     "source": "Tutto Udinese",
+     "channels": [
+      "LNP Pass"
+     ]
+    },
+    {
+     "title": "Fortitudo Bologna-Cividale, PalaDozza sold out nella serata dedicata a Mancinelli",
+     "link": "https://www.pianetabasket.com/serie-a2/fortitudo-bologna-cividale-paladozza-sold-out-nella-serata-dedicata-a-mancinelli",
+     "source": "Pianeta Basket",
+     "channels": [
+      "LNP Pass"
+     ]
+    },
+    {
+     "title": "Serie A2, Fortitudo Bologna-Cividale: l’anteprima del match del PalaDozza",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOenlOUTNjUXEzSDdOX3Nvb1Z3MDE3VmhDX0Y4LVVkaW50TFJVZWdTUC1IYm5SbU5nSDZsQV93VVV0T05oVVUzUXlXSW4tT0FsRHl2RldxZTNfUHltVF81dEV2NDh2UEdaSi1Ocm10a2J5a0czbHVHcTVfcDhsWGlTWU5zNVBOcE5uRlJreUhQRGpObUgxMUtIREFwcm1VaDJBamN4blJEcw?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass"
-     ]
-    },
-    {
-     "title": "Fortitudo Bologna-Cividale è sold out: PalaDozza esaurito per la serata di Mancinelli",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV1phODg3anRnM0JaVFdpMkJuS1VINFlld2FwbGFrTmVNcnlhVW5sbG9OblREYld3alpodC10M3ppdkowbXJEeGNkZ003b1JiNG43UWprV0x1SHNJUnduVHhjUHV0dUpzWExhb0dVYzh2SERGWFFLNnFMcVp5MVJwdTVoUUdOYWJtaFFmbjFkRnpsaU1ORnpIVjB6SGF2NC03ZUVteG9CY3pkV05MRGpCdHpCeGJUUQ?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass"
-     ]
-    },
-    {
-     "title": "Quando si gioca Fortitudo Bologna Cividale? Orario e streaming",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjBXV19MdDdtMXhqRTJaZUlZUFNaWWFpeTI3MnViVWcteFJSeTNrcVh3YlpxSEhLR3czbV9kTUpabUtidFJpaEstdExXQ2xnQzlLVDlNN0VOWUw4WmRkYl9xa2RLTTlLSmxxWWpyWTNnRDZIczByeEljSDVlSVo5cVp1UEZ5aGp2U1lmcHUxdnp2bGNyS3lJNFJ2b2pnZ2lMS0FV?oc=5",
      "source": "Vu Nere Bologna",
      "channels": [
       "LNP Pass"
      ]
     }
    ],
-   "articles": 7,
-   "checked": "2026-12-22T18:45:36.678Z"
+   "articles": 8,
+   "checked": "2026-12-22T23:41:44.641Z"
   },
   {
    "team": "fortitudo",
@@ -57,7 +57,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-22T18:45:37.674Z"
+   "checked": "2026-12-22T23:41:45.805Z"
   },
   {
    "team": "juvecaserta",
@@ -73,8 +73,8 @@
     }
    ],
    "sources": [],
-   "articles": 2,
-   "checked": "2026-12-22T18:45:40.322Z"
+   "articles": 3,
+   "checked": "2026-12-22T23:41:48.651Z"
   },
   {
    "team": "juvecaserta",
@@ -91,7 +91,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-22T18:45:41.356Z"
+   "checked": "2026-12-22T23:41:49.830Z"
   }
  ]
 }
