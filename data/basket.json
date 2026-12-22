@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:01:31.033Z",
+ "updated": "2026-12-22T04:03:12.808Z",
  "season": "2026-2027",
  "teams": {
   "fortitudo": {
@@ -155,8 +155,7 @@
      "homeScore": "89",
      "awayScore": "78",
      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/o3b8lm1677775500.png",
-     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/h5ks571696585856.png",
-     "stats": []
+     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/h5ks571696585856.png"
     },
     {
      "id": "2584904",
@@ -171,8 +170,7 @@
      "homeScore": "91",
      "awayScore": "95",
      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/dgtrfo1713952754.png",
-     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/o3b8lm1677775500.png",
-     "stats": []
+     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/o3b8lm1677775500.png"
     },
     {
      "id": "2584912",
@@ -187,21 +185,20 @@
      "homeScore": "84",
      "awayScore": "80",
      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/o3b8lm1677775500.png",
-     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/chvcl11677612541.png",
-     "stats": []
+     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/chvcl11677612541.png"
     },
     {
      "id": "2584924",
      "date": "2026-12-05T19:00:00.000Z",
      "round": "13",
      "league": "Italian Serie A2",
-     "status": "NS",
+     "status": "FT",
      "homeId": "153094",
      "awayId": "137319",
      "home": "Avellino Basket",
      "away": "Fortitudo Pallacanestro Bologna",
-     "homeScore": "",
-     "awayScore": "",
+     "homeScore": "64",
+     "awayScore": "67",
      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/dz22ao1757059978.png",
      "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/o3b8lm1677775500.png"
     },
@@ -210,15 +207,16 @@
      "date": "2026-12-12T19:30:00.000Z",
      "round": "14",
      "league": "Italian Serie A2",
-     "status": "NS",
+     "status": "FT",
      "homeId": "135384",
      "awayId": "137319",
      "home": "New Basket Brindisi",
      "away": "Fortitudo Pallacanestro Bologna",
-     "homeScore": "",
-     "awayScore": "",
+     "homeScore": "93",
+     "awayScore": "91",
      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/sks94l1545864765.png",
-     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/o3b8lm1677775500.png"
+     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/o3b8lm1677775500.png",
+     "stats": []
     },
     {
      "id": "2584940",
@@ -241,7 +239,7 @@
      "date": "2026-12-20T17:00:00.000Z",
      "round": "16",
      "league": "Italian Serie A2",
-     "status": "FT",
+     "status": "AOT",
      "homeId": "148283",
      "awayId": "137319",
      "home": "Forli",
@@ -557,7 +555,7 @@
      "date": "2027-04-18T16:00:00.000Z",
      "round": "37",
      "league": "Italian Serie A2",
-     "status": "NS",
+     "status": "CANC",
      "homeId": "137319",
      "awayId": "135384",
      "home": "Fortitudo Pallacanestro Bologna",
@@ -572,7 +570,7 @@
      "date": "2027-04-25T16:00:00.000Z",
      "round": "38",
      "league": "Italian Serie A2",
-     "status": "NS",
+     "status": "CANC",
      "homeId": "147251",
      "awayId": "137319",
      "home": "Ju-Vi Cremona",
@@ -738,8 +736,7 @@
      "homeScore": "78",
      "awayScore": "72",
      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/fvsb7v1713952616.png",
-     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/owdu5w1792763651.png",
-     "stats": []
+     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/owdu5w1792763651.png"
     },
     {
      "id": "2584851",
@@ -754,8 +751,7 @@
      "homeScore": "72",
      "awayScore": "66",
      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/i1fu6t1696586345.png",
-     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/owdu5w1792763651.png",
-     "stats": []
+     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/owdu5w1792763651.png"
     },
     {
      "id": "2589679",
@@ -770,8 +766,7 @@
      "homeScore": "84",
      "awayScore": "86",
      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/owdu5w1792763651.png",
-     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/nv1h9i1792763623.png",
-     "stats": []
+     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/nv1h9i1792763623.png"
     },
     {
      "id": "2584923",
@@ -786,8 +781,7 @@
      "homeScore": "70",
      "awayScore": "82",
      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/dgtrfo1713952754.png",
-     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/owdu5w1792763651.png",
-     "stats": []
+     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/owdu5w1792763651.png"
     },
     {
      "id": "2584930",
@@ -810,15 +804,16 @@
      "date": "2026-12-16T20:00:00.000Z",
      "round": "15",
      "league": "Italian Serie A2",
-     "status": "NS",
+     "status": "AOT",
      "homeId": "147793",
      "awayId": "137311",
      "home": "Vigevano",
      "away": "JuveCaserta Basket",
-     "homeScore": "",
-     "awayScore": "",
+     "homeScore": "106",
+     "awayScore": "94",
      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/t2y2wk1696608892.png",
-     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/owdu5w1792763651.png"
+     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/owdu5w1792763651.png",
+     "stats": []
     },
     {
      "id": "2584949",
@@ -1141,7 +1136,7 @@
      "date": "2027-04-17T18:30:00.000Z",
      "round": "37",
      "league": "Italian Serie A2",
-     "status": "NS",
+     "status": "CANC",
      "homeId": "147248",
      "awayId": "137311",
      "home": "Urania Milano",
@@ -1156,7 +1151,7 @@
      "date": "2027-04-25T16:00:00.000Z",
      "round": "38",
      "league": "Italian Serie A2",
-     "status": "NS",
+     "status": "CANC",
      "homeId": "137311",
      "awayId": "135385",
      "home": "JuveCaserta Basket",
