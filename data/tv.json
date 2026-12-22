@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:58:17.915Z",
+ "updated": "2026-12-22T18:45:12.845Z",
  "matches": [
   {
    "team": "fortitudo",
@@ -10,10 +10,26 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 3
+     "n": 6
     }
    ],
    "sources": [
+    {
+     "title": "Anteprima Fortitudo Bologna Cividale: il match del PalaDozza",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOenlOUTNjUXEzSDdOX3Nvb1Z3MDE3VmhDX0Y4LVVkaW50TFJVZWdTUC1IYm5SbU5nSDZsQV93VVV0T05oVVUzUXlXSW4tT0FsRHl2RldxZTNfUHltVF81dEV2NDh2UEdaSi1Ocm10a2J5a0czbHVHcTVfcDhsWGlTWU5zNVBOcE5uRlJreUhQRGpObUgxMUtIREFwcm1VaDJBamN4blJEcw?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "LNP Pass"
+     ]
+    },
+    {
+     "title": "Fortitudo Bologna-Cividale è sold out: PalaDozza esaurito per la serata di Mancinelli",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV1phODg3anRnM0JaVFdpMkJuS1VINFlld2FwbGFrTmVNcnlhVW5sbG9OblREYld3alpodC10M3ppdkowbXJEeGNkZ003b1JiNG43UWprV0x1SHNJUnduVHhjUHV0dUpzWExhb0dVYzh2SERGWFFLNnFMcVp5MVJwdTVoUUdOYWJtaFFmbjFkRnpsaU1ORnpIVjB6SGF2NC03ZUVteG9CY3pkV05MRGpCdHpCeGJUUQ?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "LNP Pass"
+     ]
+    },
     {
      "title": "Quando si gioca Fortitudo Bologna Cividale? Orario e streaming",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjBXV19MdDdtMXhqRTJaZUlZUFNaWWFpeTI3MnViVWcteFJSeTNrcVh3YlpxSEhLR3czbV9kTUpabUtidFJpaEstdExXQ2xnQzlLVDlNN0VOWUw4WmRkYl9xa2RLTTlLSmxxWWpyWTNnRDZIczByeEljSDVlSVo5cVp1UEZ5aGp2U1lmcHUxdnp2bGNyS3lJNFJ2b2pnZ2lMS0FV?oc=5",
@@ -21,26 +37,10 @@
      "channels": [
       "LNP Pass"
      ]
-    },
-    {
-     "title": "Fortitudo Bologna Cividale info utili",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2ZzVmlXRHBnZmN0dWI2MloyUjRGTFpfbnR6c25STlYwOEtLTWRMMTB0ZTNsVDFBQmtmWnF4Zlhpc2RWWEVRR2p6eWRCcy1LQk1uYVRXa3JSSllPcXF0NjVETF9KRlFjbnVDa0FmS210VXE3NW5XSkpsZDg2NFEzNWhLYUtJcmtpbG1WNnB0anFRRURSbUR2V1RrdWVwQUFjci1jdVlKdzU?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass"
-     ]
-    },
-    {
-     "title": "Fortitudo Bologna Cividale: mercoledì festa per Mancinelli",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNWtDRnJlRjVpLVd3T2t4VlFFRVBmV2JFdlBvcG8ta3U0NjNRcm1Tb1lRd3NQekhJczZWOUJnSWlsOHM3ODh4Y1p5V2I1a2p3REsydW1OSmRveHJqS2U0OHBoNG9JTW5XY2RFYjNvbWt4SE5HQ1gtcElSNmxuX2YyTDJXWnJqTWs3MFZITjdFN0VwNlZFYzc2LTVyZ3JtQ3RRUkctdl9pVzJncE9FODlQWC1n?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass"
-     ]
     }
    ],
-   "articles": 3,
-   "checked": "2026-12-22T11:58:29.333Z"
+   "articles": 7,
+   "checked": "2026-12-22T18:45:36.678Z"
   },
   {
    "team": "fortitudo",
@@ -57,7 +57,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-22T11:58:30.460Z"
+   "checked": "2026-12-22T18:45:37.674Z"
   },
   {
    "team": "juvecaserta",
@@ -74,7 +74,7 @@
    ],
    "sources": [],
    "articles": 2,
-   "checked": "2026-12-22T11:58:33.065Z"
+   "checked": "2026-12-22T18:45:40.322Z"
   },
   {
    "team": "juvecaserta",
@@ -91,7 +91,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-22T11:58:33.961Z"
+   "checked": "2026-12-22T18:45:41.356Z"
   }
  ]
 }
