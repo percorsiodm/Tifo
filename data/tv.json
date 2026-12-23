@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T12:00:51.343Z",
+ "updated": "2026-12-23T18:51:32.365Z",
  "matches": [
+  {
+   "team": "roma",
+   "id": "401875076",
+   "date": "2027-01-02T17:00Z",
+   "home": "AS Roma",
+   "away": "Frosinone",
+   "channels": [],
+   "sources": [],
+   "articles": 0,
+   "checked": "2026-12-23T18:51:34.007Z"
+  },
   {
    "team": "fortitudo",
    "id": "2584960",
@@ -10,7 +21,7 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 6
+     "n": 7
     }
    ],
    "sources": [
@@ -31,8 +42,8 @@
      ]
     },
     {
-     "title": "Serie A2, 17ª giornata: programma e calendario, Fortitudo-Cividale",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMWIwcjU2a20xY2k3SlY4OUJZM2FQLS1zZC0xQ2VPMk52QmFWTG1xODMtM2xJMnlEQ2VBa0Q2RkFUVUlCT29hQXFFX2RhZHg2c01LenQ3T2h5Rk5Xb2hjTzBibWpCaDBhMEE5Z0pSb1plREZHbHUzZEtXYmNNNlVVMURGY2lwOThBMWt3cjZHUlRMamdDZTB0OGxsVXNUOGpkcWdCX2VONlFucWNfRzNqVnRmOGtqR25iTE40Q3c1SVdZZTAya3p3?oc=5",
+     "title": "Fortitudo Bologna-UEB Cividale: dove vedere la partita in tv e streaming | Basket Serie A2",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSXc4N2toMER2SGVKZ0FQUEpkMm52V3ZHRE9WR29QTGJqcl8yUFcyeXZjMWZmWFZwYkgxd2pWdFZvdHgycmN5OGRoOXFMR2FNYjVSeHFzRDdXdXZWR1VBZE5VbTh5d0lPTFkzSHJOMm1mMlNOLVFZUlRZb1NtQ2J6UTB6NHNHNEZHeUk2LXVicVlzM24yVkNQSG95QzJYWTBNcU5fbmJ0YVg0SHoxNjM3MWxjMjNxVnhXMWYzQmY2ZUxDYVNqY1M3YTZtU0tHVjFaQjFHeDk3Vlh0WHBqMkE?oc=5",
      "source": "Vu Nere Bologna",
      "channels": [
       "LNP Pass"
@@ -40,7 +51,7 @@
     }
    ],
    "articles": 8,
-   "checked": "2026-12-23T12:01:12.354Z"
+   "checked": "2026-12-23T18:51:55.460Z"
   },
   {
    "team": "fortitudo",
@@ -57,7 +68,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-23T12:01:13.157Z"
+   "checked": "2026-12-23T18:51:56.539Z"
   },
   {
    "team": "juvecaserta",
@@ -68,13 +79,21 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 0,
-     "always": true
+     "n": 1
     }
    ],
-   "sources": [],
-   "articles": 3,
-   "checked": "2026-12-23T12:01:15.383Z"
+   "sources": [
+    {
+     "title": "Juvecaserta-Rinascita Basket Rimini: dove vedere la partita in tv e streaming | LNP Serie A2 2026/27",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa25MREpQN2hmaV9iLXZNc2ViXzgzM0tDck16eWwwTFA0eTFBdG4xVk9ZWHVETy1zSjk5OFViU0JuYTNSR04xelc0VnU5a2JMOUNUM3M3dGNRWnk3eXpNdFBUcXlTVk9vTGhCRmo4aGRyX0dubExtTDNYMFJzeVNHWkg5d3hHWWdvV1hscEhYanNYMzFKdzdJN1RNSDNsenN2eTFkc2JPc1E4UFFualdCY1BudG5GY1VjWFhlc1g2bENTTVlpU3hEaFp4d1lJYjRiajRqaFR5eFVzWHNfOTJ4WkpTYm0?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "LNP Pass"
+     ]
+    }
+   ],
+   "articles": 4,
+   "checked": "2026-12-23T18:52:03.457Z"
   },
   {
    "team": "juvecaserta",
@@ -91,7 +110,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-23T12:01:16.526Z"
+   "checked": "2026-12-23T18:52:04.539Z"
   }
  ]
 }
