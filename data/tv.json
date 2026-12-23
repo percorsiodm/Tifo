@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:51:32.365Z",
+ "updated": "2026-12-23T23:40:39.586Z",
  "matches": [
   {
    "team": "roma",
@@ -10,48 +10,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-23T18:51:34.007Z"
-  },
-  {
-   "team": "fortitudo",
-   "id": "2584960",
-   "date": "2026-12-23T19:30:00.000Z",
-   "home": "Fortitudo Pallacanestro Bologna",
-   "away": "Cividale",
-   "channels": [
-    {
-     "name": "LNP Pass",
-     "n": 7
-    }
-   ],
-   "sources": [
-    {
-     "title": "Fortitudo Bologna – UEB Gesteco Cividale, dove vedere la partita in TV e in Streaming",
-     "link": "https://www.tuttoudinese.it/basket/fortitudo-bologna-ueb-gesteco-cividale-dove-vedere-tv-streaming-news-187323",
-     "source": "Tutto Udinese",
-     "channels": [
-      "LNP Pass"
-     ]
-    },
-    {
-     "title": "Fortitudo Bologna-Cividale, PalaDozza sold out nella serata dedicata a Mancinelli",
-     "link": "https://www.pianetabasket.com/serie-a2/fortitudo-bologna-cividale-paladozza-sold-out-nella-serata-dedicata-a-mancinelli",
-     "source": "Pianeta Basket",
-     "channels": [
-      "LNP Pass"
-     ]
-    },
-    {
-     "title": "Fortitudo Bologna-UEB Cividale: dove vedere la partita in tv e streaming | Basket Serie A2",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSXc4N2toMER2SGVKZ0FQUEpkMm52V3ZHRE9WR29QTGJqcl8yUFcyeXZjMWZmWFZwYkgxd2pWdFZvdHgycmN5OGRoOXFMR2FNYjVSeHFzRDdXdXZWR1VBZE5VbTh5d0lPTFkzSHJOMm1mMlNOLVFZUlRZb1NtQ2J6UTB6NHNHNEZHeUk2LXVicVlzM24yVkNQSG95QzJYWTBNcU5fbmJ0YVg0SHoxNjM3MWxjMjNxVnhXMWYzQmY2ZUxDYVNqY1M3YTZtU0tHVjFaQjFHeDk3Vlh0WHBqMkE?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass"
-     ]
-    }
-   ],
-   "articles": 8,
-   "checked": "2026-12-23T18:51:55.460Z"
+   "checked": "2026-12-23T23:40:41.275Z"
   },
   {
    "team": "fortitudo",
@@ -68,32 +27,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-23T18:51:56.539Z"
-  },
-  {
-   "team": "juvecaserta",
-   "id": "2584958",
-   "date": "2026-12-23T19:30:00.000Z",
-   "home": "JuveCaserta Basket",
-   "away": "Rimini",
-   "channels": [
-    {
-     "name": "LNP Pass",
-     "n": 1
-    }
-   ],
-   "sources": [
-    {
-     "title": "Juvecaserta-Rinascita Basket Rimini: dove vedere la partita in tv e streaming | LNP Serie A2 2026/27",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa25MREpQN2hmaV9iLXZNc2ViXzgzM0tDck16eWwwTFA0eTFBdG4xVk9ZWHVETy1zSjk5OFViU0JuYTNSR04xelc0VnU5a2JMOUNUM3M3dGNRWnk3eXpNdFBUcXlTVk9vTGhCRmo4aGRyX0dubExtTDNYMFJzeVNHWkg5d3hHWWdvV1hscEhYanNYMzFKdzdJN1RNSDNsenN2eTFkc2JPc1E4UFFualdCY1BudG5GY1VjWFhlc1g2bENTTVlpU3hEaFp4d1lJYjRiajRqaFR5eFVzWHNfOTJ4WkpTYm0?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass"
-     ]
-    }
-   ],
-   "articles": 4,
-   "checked": "2026-12-23T18:52:03.457Z"
+   "checked": "2026-12-23T23:40:42.437Z"
   },
   {
    "team": "juvecaserta",
@@ -110,7 +44,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-23T18:52:04.539Z"
+   "checked": "2026-12-23T23:40:43.589Z"
   }
  ]
 }
