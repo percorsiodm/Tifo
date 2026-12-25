@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:45:14.369Z",
+ "updated": "2026-12-25T18:17:51.820Z",
  "matches": [
   {
    "team": "roma",
@@ -10,7 +10,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-25T11:45:15.740Z"
+   "checked": "2026-12-25T18:17:53.407Z"
   },
   {
    "team": "fortitudo",
@@ -21,13 +21,21 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 0,
-     "always": true
+     "n": 1
     }
    ],
-   "sources": [],
-   "articles": 1,
-   "checked": "2026-12-25T11:45:21.210Z"
+   "sources": [
+    {
+     "title": "Quando si gioca Sassari Fortitudo Bologna? Data, orario e dove vederla",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa0xMSldTUlJSUG9iRFhVNlNITVJPeTY4OFVvWGdOU1RkSVR4RmVEX3ZydTZwS2k3c0NFeVVod2R5X1FsLUFLWlVoc0ZhMzlrUjZNeVRjc2dVVHNaQ3BkekFQTzlZQUhxS2s5X2toczdTWFpSZDVmZU5DVkE0MVYxUlJCVk13ajZNeXRJWjkxUmxLdDZUMEtMM2JRRFdwX1ZrdEE?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "LNP Pass"
+     ]
+    }
+   ],
+   "articles": 3,
+   "checked": "2026-12-25T18:18:03.330Z"
   },
   {
    "team": "fortitudo",
@@ -44,7 +52,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-25T11:45:22.188Z"
+   "checked": "2026-12-25T18:18:04.320Z"
   },
   {
    "team": "juvecaserta",
@@ -61,7 +69,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-25T11:45:23.050Z"
+   "checked": "2026-12-25T18:18:05.187Z"
   },
   {
    "team": "juvecaserta",
@@ -78,7 +86,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-25T11:45:23.856Z"
+   "checked": "2026-12-25T18:18:06.123Z"
   }
  ]
 }
