@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:41:37.609Z",
+ "updated": "2026-12-25T04:24:03.354Z",
  "season": "2026-2027",
  "teams": {
   "fortitudo": {
@@ -555,7 +555,7 @@
      "date": "2027-04-18T16:00:00.000Z",
      "round": "37",
      "league": "Italian Serie A2",
-     "status": "CANC",
+     "status": "NS",
      "homeId": "137319",
      "awayId": "135384",
      "home": "Fortitudo Pallacanestro Bologna",
@@ -1136,7 +1136,7 @@
      "date": "2027-04-17T18:30:00.000Z",
      "round": "37",
      "league": "Italian Serie A2",
-     "status": "CANC",
+     "status": "NS",
      "homeId": "147248",
      "awayId": "137311",
      "home": "Urania Milano",
