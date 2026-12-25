@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:06:53.161Z",
+ "updated": "2026-12-25T11:45:14.369Z",
  "matches": [
   {
    "team": "roma",
@@ -10,7 +10,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-24T19:06:54.586Z"
+   "checked": "2026-12-25T11:45:15.740Z"
   },
   {
    "team": "fortitudo",
@@ -26,8 +26,8 @@
     }
    ],
    "sources": [],
-   "articles": 0,
-   "checked": "2026-12-24T19:06:55.731Z"
+   "articles": 1,
+   "checked": "2026-12-25T11:45:21.210Z"
   },
   {
    "team": "fortitudo",
@@ -44,7 +44,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-24T19:06:56.811Z"
+   "checked": "2026-12-25T11:45:22.188Z"
   },
   {
    "team": "juvecaserta",
@@ -61,7 +61,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-24T19:06:57.841Z"
+   "checked": "2026-12-25T11:45:23.050Z"
   },
   {
    "team": "juvecaserta",
@@ -78,7 +78,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-24T19:06:58.847Z"
+   "checked": "2026-12-25T11:45:23.856Z"
   }
  ]
 }
