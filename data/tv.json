@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:38:27.332Z",
+ "updated": "2026-12-26T20:40:08.980Z",
  "matches": [
   {
    "team": "roma",
@@ -41,7 +41,18 @@
     }
    ],
    "articles": 3,
-   "checked": "2026-12-26T16:38:31.525Z"
+   "checked": "2026-12-26T20:40:12.857Z"
+  },
+  {
+   "team": "roma",
+   "id": "401875099",
+   "date": "2027-01-05T17:30Z",
+   "home": "Venezia",
+   "away": "AS Roma",
+   "channels": [],
+   "sources": [],
+   "articles": 0,
+   "checked": "2026-12-26T20:40:14.290Z"
   },
   {
    "team": "fortitudo",
@@ -66,7 +77,7 @@
     }
    ],
    "articles": 4,
-   "checked": "2026-12-26T16:38:43.855Z"
+   "checked": "2026-12-26T20:40:27.230Z"
   },
   {
    "team": "fortitudo",
@@ -83,7 +94,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-26T16:38:44.857Z"
+   "checked": "2026-12-26T20:40:28.221Z"
   },
   {
    "team": "juvecaserta",
@@ -100,7 +111,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-26T16:38:45.768Z"
+   "checked": "2026-12-26T20:40:29.155Z"
   },
   {
    "team": "juvecaserta",
@@ -117,7 +128,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-26T16:38:46.724Z"
+   "checked": "2026-12-26T20:40:30.091Z"
   }
  ]
 }
