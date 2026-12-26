@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:10:01.282Z",
+ "updated": "2026-12-26T10:30:16.743Z",
  "matches": [
   {
    "team": "roma",
@@ -7,10 +7,37 @@
    "date": "2027-01-02T17:00Z",
    "home": "AS Roma",
    "away": "Frosinone",
-   "channels": [],
-   "sources": [],
-   "articles": 0,
-   "checked": "2026-12-25T23:10:02.718Z"
+   "channels": [
+    {
+     "name": "DAZN",
+     "n": 2
+    },
+    {
+     "name": "Sky Sport",
+     "n": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Roma-Frosinone: probabili formazioni, biglietti, dove vederla in tv e streaming",
+     "link": "https://www.ilromanista.eu/news/as-roma/175151/roma-frosinone-probabili-formazioni-biglietti-dove-vederla-in-tv-e-streaming",
+     "source": "Il Romanista",
+     "channels": [
+      "DAZN"
+     ]
+    },
+    {
+     "title": "Dove vedere Roma-Frosinone in diretta TV e in streaming",
+     "link": "https://www.vocegiallorossa.it/dove-vedere/vedere-roma-frosinone-diretta-tv-streaming-288375",
+     "source": "Voce Giallorossa",
+     "channels": [
+      "DAZN",
+      "Sky Sport"
+     ]
+    }
+   ],
+   "articles": 2,
+   "checked": "2026-12-26T10:30:19.794Z"
   },
   {
    "team": "fortitudo",
@@ -35,7 +62,7 @@
     }
    ],
    "articles": 4,
-   "checked": "2026-12-25T23:10:37.393Z"
+   "checked": "2026-12-26T10:30:41.557Z"
   },
   {
    "team": "fortitudo",
@@ -52,7 +79,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-25T23:10:38.469Z"
+   "checked": "2026-12-26T10:30:42.479Z"
   },
   {
    "team": "juvecaserta",
@@ -69,7 +96,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-25T23:10:39.356Z"
+   "checked": "2026-12-26T10:30:43.453Z"
   },
   {
    "team": "juvecaserta",
@@ -86,7 +113,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-25T23:10:40.252Z"
+   "checked": "2026-12-26T10:30:44.322Z"
   }
  ]
 }
