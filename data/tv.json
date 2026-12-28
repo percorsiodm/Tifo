@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:49:24.957Z",
+ "updated": "2026-12-28T21:23:13.391Z",
  "matches": [
   {
    "team": "roma",
@@ -15,20 +15,20 @@
    ],
    "sources": [
     {
-     "title": "Roma-Frosinone: probabili formazioni, biglietti, dove vederla in tv e streaming",
-     "link": "https://www.ilromanista.eu/news/as-roma/175151/roma-frosinone-probabili-formazioni-biglietti-dove-vederla-in-tv-e-streaming",
-     "source": "Il Romanista",
-     "channels": [
-      "DAZN"
-     ]
-    },
-    {
      "title": "Dove vedere Roma-Frosinone in diretta TV e in streaming",
      "link": "https://www.vocegiallorossa.it/dove-vedere/vedere-roma-frosinone-diretta-tv-streaming-288375",
      "source": "Voce Giallorossa",
      "channels": [
       "DAZN",
       "Sky Sport"
+     ]
+    },
+    {
+     "title": "Roma-Frosinone: probabili formazioni, biglietti, dove vederla in tv e streaming",
+     "link": "https://www.ilromanista.eu/news/as-roma/175151/roma-frosinone-probabili-formazioni-biglietti-dove-vederla-in-tv-e-streaming",
+     "source": "Il Romanista",
+     "channels": [
+      "DAZN"
      ]
     },
     {
@@ -40,8 +40,8 @@
      ]
     }
    ],
-   "articles": 5,
-   "checked": "2026-12-28T10:49:29.368Z"
+   "articles": 3,
+   "checked": "2026-12-28T21:23:34.097Z"
   },
   {
    "team": "roma",
@@ -52,7 +52,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-28T10:49:30.591Z"
+   "checked": "2026-12-28T21:23:47.023Z"
   },
   {
    "team": "fortitudo",
@@ -63,21 +63,13 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 1
+     "n": 0,
+     "always": true
     }
    ],
-   "sources": [
-    {
-     "title": "Quando si gioca Sassari Fortitudo Bologna? Data, orario e dove vederla",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa0xMSldTUlJSUG9iRFhVNlNITVJPeTY4OFVvWGdOU1RkSVR4RmVEX3ZydTZwS2k3c0NFeVVod2R5X1FsLUFLWlVoc0ZhMzlrUjZNeVRjc2dVVHNaQ3BkekFQTzlZQUhxS2s5X2toczdTWFpSZDVmZU5DVkE0MVYxUlJCVk13ajZNeXRJWjkxUmxLdDZUMEtMM2JRRFdwX1ZrdEE?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass"
-     ]
-    }
-   ],
-   "articles": 7,
-   "checked": "2026-12-28T10:49:38.128Z"
+   "sources": [],
+   "articles": 1,
+   "checked": "2026-12-28T21:24:03.166Z"
   },
   {
    "team": "fortitudo",
@@ -94,7 +86,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-28T10:49:38.970Z"
+   "checked": "2026-12-28T21:24:21.022Z"
   },
   {
    "team": "juvecaserta",
@@ -111,7 +103,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-28T10:49:39.784Z"
+   "checked": "2026-12-28T21:24:35.043Z"
   },
   {
    "team": "juvecaserta",
@@ -128,7 +120,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-28T10:49:40.630Z"
+   "checked": "2026-12-28T21:24:48.721Z"
   }
  ]
 }
