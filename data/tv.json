@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:55:16.888Z",
+ "updated": "2026-12-29T12:00:28.244Z",
  "matches": [
   {
    "team": "roma",
@@ -15,20 +15,20 @@
    ],
    "sources": [
     {
+     "title": "Roma-Frosinone: probabili formazioni, biglietti, dove vederla in tv e streaming",
+     "link": "https://www.ilromanista.eu/news/as-roma/175151/roma-frosinone-probabili-formazioni-biglietti-dove-vederla-in-tv-e-streaming",
+     "source": "Il Romanista",
+     "channels": [
+      "DAZN"
+     ]
+    },
+    {
      "title": "Dove vedere Roma-Frosinone in diretta TV e in streaming",
      "link": "https://www.vocegiallorossa.it/dove-vedere/vedere-roma-frosinone-diretta-tv-streaming-288375",
      "source": "Voce Giallorossa",
      "channels": [
       "DAZN",
       "Sky Sport"
-     ]
-    },
-    {
-     "title": "Roma-Frosinone: probabili formazioni, biglietti, dove vederla in tv e streaming",
-     "link": "https://www.ilromanista.eu/news/as-roma/175151/roma-frosinone-probabili-formazioni-biglietti-dove-vederla-in-tv-e-streaming",
-     "source": "Il Romanista",
-     "channels": [
-      "DAZN"
      ]
     },
     {
@@ -40,8 +40,8 @@
      ]
     }
    ],
-   "articles": 5,
-   "checked": "2026-12-29T03:55:22.281Z"
+   "articles": 8,
+   "checked": "2026-12-29T12:00:35.982Z"
   },
   {
    "team": "roma",
@@ -52,7 +52,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-29T03:55:23.550Z"
+   "checked": "2026-12-29T12:00:37.160Z"
   },
   {
    "team": "fortitudo",
@@ -63,29 +63,13 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 2
+     "n": 0,
+     "always": true
     }
    ],
-   "sources": [
-    {
-     "title": "Sassari-Fortitudo Bologna: le info utili del match di Serie A2",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOEwwSVlyd1FCRmJtZDQtYTQzWlAtRGZCZlpQbGl6UWx6alBWWER2VFo1cFpnVU82MXRGdG5rTDF2OExZS3FKckFVVzVRTjJJa1RMV0twckhfRFRjLTdKNmhJY1VkaTBUYlRPQlpKQjNwcjR5ZTVhT210Nk9lQ214VjZURXFZbUk1OU1naXhhcl9YVF90SEJjMUNMYw?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass"
-     ]
-    },
-    {
-     "title": "Quando si gioca Sassari Fortitudo Bologna? Data, orario e dove vederla",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa0xMSldTUlJSUG9iRFhVNlNITVJPeTY4OFVvWGdOU1RkSVR4RmVEX3ZydTZwS2k3c0NFeVVod2R5X1FsLUFLWlVoc0ZhMzlrUjZNeVRjc2dVVHNaQ3BkekFQTzlZQUhxS2s5X2toczdTWFpSZDVmZU5DVkE0MVYxUlJCVk13ajZNeXRJWjkxUmxLdDZUMEtMM2JRRFdwX1ZrdEE?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass"
-     ]
-    }
-   ],
+   "sources": [],
    "articles": 8,
-   "checked": "2026-12-29T03:55:35.033Z"
+   "checked": "2026-12-29T12:00:41.763Z"
   },
   {
    "team": "fortitudo",
@@ -102,7 +86,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-29T03:55:37.605Z"
+   "checked": "2026-12-29T12:00:42.646Z"
   },
   {
    "team": "juvecaserta",
@@ -119,7 +103,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-29T03:55:38.471Z"
+   "checked": "2026-12-29T12:00:43.491Z"
   },
   {
    "team": "juvecaserta",
@@ -136,7 +120,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-29T03:55:39.361Z"
+   "checked": "2026-12-29T12:00:44.313Z"
   }
  ]
 }
