@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:00:28.244Z",
+ "updated": "2026-12-29T19:45:47.489Z",
  "matches": [
   {
    "team": "roma",
@@ -10,7 +10,11 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 3
+     "n": 4
+    },
+    {
+     "name": "Sky Sport",
+     "n": 2
     }
    ],
    "sources": [
@@ -32,16 +36,17 @@
      ]
     },
     {
-     "title": "Roma-Frosinone: probabili formazioni, biglietti e tv",
-     "link": "https://pagineromaniste.com/roma-frosinone-probabili-formazioni-biglietti-e-tv/",
-     "source": "Pagine Romaniste",
+     "title": "Roma - Frosinone, pronostico Serie A: Gasperini contro Alvini, festival del goal all'Olimpico?",
+     "link": "https://www.assopoker.com/scommesse/pronostico-roma-frosinone-serie-a-2-gennaio-2026_473082/",
+     "source": "Assopoker",
      "channels": [
-      "DAZN"
+      "DAZN",
+      "Sky Sport"
      ]
     }
    ],
    "articles": 8,
-   "checked": "2026-12-29T12:00:35.982Z"
+   "checked": "2026-12-29T19:45:56.714Z"
   },
   {
    "team": "roma",
@@ -52,7 +57,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-29T12:00:37.160Z"
+   "checked": "2026-12-29T19:45:57.928Z"
   },
   {
    "team": "fortitudo",
@@ -63,13 +68,29 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 0,
-     "always": true
+     "n": 2
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "title": "Sassari-Fortitudo Bologna, anteprima Serie A2: dove vederla",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjVQZExKNWdvdHFPdUJnTVpQUlNOdTZ0VjRSRWN3MjNHVUFQZTRLb0F3SFVoRjQwdzRmSlFpOWVqS1BURHBRWmc3blFXMEQ4NnpvdmJoT0NCT0ZXS09kYVEwUWMxQndLNWpfZUpvRUR1R0NHek5lQW9GNVM1ZVh3YVlEOUxmMzRVU0ota0ttcVQzN2x3cktKZWR2bWVELU54YlgzbU1UUEE4WDAzeEE?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "LNP Pass"
+     ]
+    },
+    {
+     "title": "Serie A2, Sassari-Fortitudo Bologna: arbitra Rudellat, la terna del PalaSerradimigni",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUt4dDhDcnhsV1NoblhzWGdiQW8tREVSQ291ZTBSTmFxbUU2X2xPajNUQkNVNkU1M0c0ZUhhZ0NNdWN3cWNzb0JraFF1ZDFtOU9NN19DNVRRXzVHendvZnNfVVZ0OFZnbGVUZ285Y1BlU3FHTzItN3ZUYnN4QUpyZkVSaWNwQ003VUNmNFJhSi1LeWUtQjUwdkFVaEE3eVFPZElUdTNpQXJjbEk?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "LNP Pass"
+     ]
+    }
+   ],
    "articles": 8,
-   "checked": "2026-12-29T12:00:41.763Z"
+   "checked": "2026-12-29T19:46:07.821Z"
   },
   {
    "team": "fortitudo",
@@ -86,7 +107,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-29T12:00:42.646Z"
+   "checked": "2026-12-29T19:46:09.047Z"
   },
   {
    "team": "juvecaserta",
@@ -97,13 +118,21 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 0,
-     "always": true
+     "n": 1
     }
    ],
-   "sources": [],
-   "articles": 0,
-   "checked": "2026-12-29T12:00:43.491Z"
+   "sources": [
+    {
+     "title": "Juvecaserta in trasferta a Ruvo di Puglia, sfida-spareggio e divieto di trasferta per i tifosi casertani",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXNHOE1ydFQ4aFBVM2c3eG5vdXRWVUstZHloT2tUVXFyZVhWN3pDakR5T0RtbFpneFZDakhGN0JZV0tjMXhpelBaUngzcHlZRk9jLXExdXdIM09CUU9odW5RYUpleWgxWF90MzdTUFV6aVlKWlVCOWFrVVh5MENrT2JEN0tiSDI3UGRtTThTYktjOHRZVzNHZ1JFR0dncTloVWFoZEMxSDE1Vjhia3FnUjI3dk5lWU0?oc=5",
+     "source": "Caserta Web",
+     "channels": [
+      "LNP Pass"
+     ]
+    }
+   ],
+   "articles": 2,
+   "checked": "2026-12-29T19:46:12.165Z"
   },
   {
    "team": "juvecaserta",
@@ -120,7 +149,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-29T12:00:44.313Z"
+   "checked": "2026-12-29T19:46:13.168Z"
   }
  ]
 }
