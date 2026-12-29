@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:23:13.391Z",
+ "updated": "2026-12-29T03:55:16.888Z",
  "matches": [
   {
    "team": "roma",
@@ -40,8 +40,8 @@
      ]
     }
    ],
-   "articles": 3,
-   "checked": "2026-12-28T21:23:34.097Z"
+   "articles": 5,
+   "checked": "2026-12-29T03:55:22.281Z"
   },
   {
    "team": "roma",
@@ -52,7 +52,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-28T21:23:47.023Z"
+   "checked": "2026-12-29T03:55:23.550Z"
   },
   {
    "team": "fortitudo",
@@ -63,13 +63,29 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 0,
-     "always": true
+     "n": 2
     }
    ],
-   "sources": [],
-   "articles": 1,
-   "checked": "2026-12-28T21:24:03.166Z"
+   "sources": [
+    {
+     "title": "Sassari-Fortitudo Bologna: le info utili del match di Serie A2",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOEwwSVlyd1FCRmJtZDQtYTQzWlAtRGZCZlpQbGl6UWx6alBWWER2VFo1cFpnVU82MXRGdG5rTDF2OExZS3FKckFVVzVRTjJJa1RMV0twckhfRFRjLTdKNmhJY1VkaTBUYlRPQlpKQjNwcjR5ZTVhT210Nk9lQ214VjZURXFZbUk1OU1naXhhcl9YVF90SEJjMUNMYw?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "LNP Pass"
+     ]
+    },
+    {
+     "title": "Quando si gioca Sassari Fortitudo Bologna? Data, orario e dove vederla",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa0xMSldTUlJSUG9iRFhVNlNITVJPeTY4OFVvWGdOU1RkSVR4RmVEX3ZydTZwS2k3c0NFeVVod2R5X1FsLUFLWlVoc0ZhMzlrUjZNeVRjc2dVVHNaQ3BkekFQTzlZQUhxS2s5X2toczdTWFpSZDVmZU5DVkE0MVYxUlJCVk13ajZNeXRJWjkxUmxLdDZUMEtMM2JRRFdwX1ZrdEE?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "LNP Pass"
+     ]
+    }
+   ],
+   "articles": 8,
+   "checked": "2026-12-29T03:55:35.033Z"
   },
   {
    "team": "fortitudo",
@@ -86,7 +102,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-28T21:24:21.022Z"
+   "checked": "2026-12-29T03:55:37.605Z"
   },
   {
    "team": "juvecaserta",
@@ -103,7 +119,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-28T21:24:35.043Z"
+   "checked": "2026-12-29T03:55:38.471Z"
   },
   {
    "team": "juvecaserta",
@@ -120,7 +136,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-28T21:24:48.721Z"
+   "checked": "2026-12-29T03:55:39.361Z"
   }
  ]
 }
