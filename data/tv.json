@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:11:41.308Z",
+ "updated": "2026-12-30T08:17:05.567Z",
  "matches": [
   {
    "team": "roma",
@@ -46,7 +46,7 @@
     }
    ],
    "articles": 8,
-   "checked": "2026-12-30T01:11:48.791Z"
+   "checked": "2026-12-30T08:17:12.187Z"
   },
   {
    "team": "roma",
@@ -57,7 +57,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-30T01:11:50.006Z"
+   "checked": "2026-12-30T08:17:13.295Z"
   },
   {
    "team": "fortitudo",
@@ -68,7 +68,7 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 3
+     "n": 6
     }
    ],
    "sources": [
@@ -89,16 +89,16 @@
      ]
     },
     {
-     "title": "Serie A2, Sassari-Fortitudo Bologna: arbitra Rudellat, la terna del PalaSerradimigni",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUt4dDhDcnhsV1NoblhzWGdiQW8tREVSQ291ZTBSTmFxbUU2X2xPajNUQkNVNkU1M0c0ZUhhZ0NNdWN3cWNzb0JraFF1ZDFtOU9NN19DNVRRXzVHendvZnNfVVZ0OFZnbGVUZ285Y1BlU3FHTzItN3ZUYnN4QUpyZkVSaWNwQ003VUNmNFJhSi1LeWUtQjUwdkFVaEE3eVFPZElUdTNpQXJjbEk?oc=5",
-     "source": "Vu Nere Bologna",
+     "title": "Sassari-Fortitudo Bologna, Vitali: «Sarà una battaglia alla Davide contro Golia»",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZnJWSEJkaVFMZFlfNUJFeXRvMktPWUxraE1BU3lXUjU2dTBPd0pNblhCSVgya1hUZGVXUUpRNGRRaW0tS2FKbFZMNDdXUzdYY05DYV9nbk9yZHJiYVdfZDVENFdQdVc3MHlBMHVJQU1PZTlVT3FFMXdBZGVwUlhLTGE4b2Q3RzNNYXBFWnNPWVJWc3BBXzZZNlo2V09paEV1ZjZPYjdyRmVMMmdoanBBcnl6d2ZfQQ?oc=5",
+     "source": "Pianeta Basket",
      "channels": [
       "LNP Pass"
      ]
     }
    ],
    "articles": 8,
-   "checked": "2026-12-30T01:12:00.525Z"
+   "checked": "2026-12-30T08:17:22.410Z"
   },
   {
    "team": "fortitudo",
@@ -115,7 +115,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-30T01:12:01.436Z"
+   "checked": "2026-12-30T08:17:23.286Z"
   },
   {
    "team": "juvecaserta",
@@ -139,8 +139,8 @@
      ]
     }
    ],
-   "articles": 3,
-   "checked": "2026-12-30T01:12:06.379Z"
+   "articles": 4,
+   "checked": "2026-12-30T08:17:29.041Z"
   },
   {
    "team": "juvecaserta",
@@ -157,7 +157,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-30T01:12:07.289Z"
+   "checked": "2026-12-30T08:17:29.906Z"
   }
  ]
 }
