@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:25:01.523Z",
+ "updated": "2026-12-30T22:19:56.241Z",
  "matches": [
   {
    "team": "roma",
@@ -46,7 +46,7 @@
     }
    ],
    "articles": 8,
-   "checked": "2026-12-30T16:25:07.899Z"
+   "checked": "2026-12-30T22:20:04.585Z"
   },
   {
    "team": "roma",
@@ -57,48 +57,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-30T16:25:09.168Z"
-  },
-  {
-   "team": "fortitudo",
-   "id": "2584964",
-   "date": "2026-12-30T19:30:00.000Z",
-   "home": "Dinamo Basket Sassari",
-   "away": "Fortitudo Pallacanestro Bologna",
-   "channels": [
-    {
-     "name": "LNP Pass",
-     "n": 5
-    }
-   ],
-   "sources": [
-    {
-     "title": "Sassari-Fortitudo Bologna, Vitali: &#171;Sar&#224; una battaglia alla Davide contro Golia&#187;",
-     "link": "https://www.pianetabasket.com/serie-a2/sassari-fortitudo-bologna-vitali-sara-una-battaglia-alla-davide-contro-golia",
-     "source": "Pianeta Basket",
-     "channels": [
-      "LNP Pass"
-     ]
-    },
-    {
-     "title": "Serie A2, Sassari-Fortitudo Bologna: i probabili quintetti",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV0RSdVh5TVBXRmpLXzNvMDhwNGtxMUdseGlRS2VXZ1E1VFJLY0U4VmVaUEt1cWhkMTY3MFZkS3ZEQ0YzVm5ZSkswMTRhRWZKZHhyTW56NkJOUlJJQ0hWVEpwVkNRUk1zc1pTc25rMnFhZEdkRnhfd0g0d1NVbnQxbjhLM2k0VDRiaEVHZDBwWFd0X01BWTBaaXJVZ2ZHY1FTNDFVWnZoQQ?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass"
-     ]
-    },
-    {
-     "title": "Sassari-Fortitudo Bologna, Vitali: «Sarà una battaglia alla Davide contro Golia»",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZnJWSEJkaVFMZFlfNUJFeXRvMktPWUxraE1BU3lXUjU2dTBPd0pNblhCSVgya1hUZGVXUUpRNGRRaW0tS2FKbFZMNDdXUzdYY05DYV9nbk9yZHJiYVdfZDVENFdQdVc3MHlBMHVJQU1PZTlVT3FFMXdBZGVwUlhLTGE4b2Q3RzNNYXBFWnNPWVJWc3BBXzZZNlo2V09paEV1ZjZPYjdyRmVMMmdoanBBcnl6d2ZfQQ?oc=5",
-     "source": "Pianeta Basket",
-     "channels": [
-      "LNP Pass"
-     ]
-    }
-   ],
-   "articles": 8,
-   "checked": "2026-12-30T16:25:20.798Z"
+   "checked": "2026-12-30T22:20:06.001Z"
   },
   {
    "team": "fortitudo",
@@ -115,24 +74,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-30T16:25:21.721Z"
-  },
-  {
-   "team": "juvecaserta",
-   "id": "2584961",
-   "date": "2026-12-30T20:00:00.000Z",
-   "home": "Pallacanestro Ruvo di Puglia",
-   "away": "JuveCaserta Basket",
-   "channels": [
-    {
-     "name": "LNP Pass",
-     "n": 0,
-     "always": true
-    }
-   ],
-   "sources": [],
-   "articles": 4,
-   "checked": "2026-12-30T16:25:38.068Z"
+   "checked": "2026-12-30T22:20:07.424Z"
   },
   {
    "team": "juvecaserta",
@@ -149,7 +91,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-30T16:25:39.021Z"
+   "checked": "2026-12-30T22:20:08.227Z"
   }
  ]
 }

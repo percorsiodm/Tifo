@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:24:03.354Z",
+ "updated": "2026-12-30T22:17:12.109Z",
  "season": "2026-2027",
  "teams": {
   "fortitudo": {
@@ -270,15 +270,16 @@
      "date": "2026-12-30T19:30:00.000Z",
      "round": "18",
      "league": "Italian Serie A2",
-     "status": "NS",
+     "status": "FT",
      "homeId": "135380",
      "awayId": "137319",
      "home": "Dinamo Basket Sassari",
      "away": "Fortitudo Pallacanestro Bologna",
-     "homeScore": "",
-     "awayScore": "",
+     "homeScore": "71",
+     "awayScore": "69",
      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/cdk0231792763546.png",
-     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/o3b8lm1677775500.png"
+     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/o3b8lm1677775500.png",
+     "stats": []
     },
     {
      "id": "2584975",
@@ -851,15 +852,16 @@
      "date": "2026-12-30T20:00:00.000Z",
      "round": "18",
      "league": "Italian Serie A2",
-     "status": "NS",
+     "status": "FT",
      "homeId": "154312",
      "awayId": "137311",
      "home": "Pallacanestro Ruvo di Puglia",
      "away": "JuveCaserta Basket",
-     "homeScore": "",
-     "awayScore": "",
+     "homeScore": "92",
+     "awayScore": "86",
      "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/pa0vb61767888111.png",
-     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/owdu5w1792763651.png"
+     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/owdu5w1792763651.png",
+     "stats": []
     },
     {
      "id": "2584976",
