@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:45:47.489Z",
+ "updated": "2026-12-30T01:11:41.308Z",
  "matches": [
   {
    "team": "roma",
@@ -46,7 +46,7 @@
     }
    ],
    "articles": 8,
-   "checked": "2026-12-29T19:45:56.714Z"
+   "checked": "2026-12-30T01:11:48.791Z"
   },
   {
    "team": "roma",
@@ -57,7 +57,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-29T19:45:57.928Z"
+   "checked": "2026-12-30T01:11:50.006Z"
   },
   {
    "team": "fortitudo",
@@ -68,10 +68,18 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 2
+     "n": 3
     }
    ],
    "sources": [
+    {
+     "title": "Sassari-Fortitudo Bologna, Vitali: &#171;Sar&#224; una battaglia alla Davide contro Golia&#187;",
+     "link": "https://www.pianetabasket.com/serie-a2/sassari-fortitudo-bologna-vitali-sara-una-battaglia-alla-davide-contro-golia",
+     "source": "Pianeta Basket",
+     "channels": [
+      "LNP Pass"
+     ]
+    },
     {
      "title": "Sassari-Fortitudo Bologna, anteprima Serie A2: dove vederla",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjVQZExKNWdvdHFPdUJnTVpQUlNOdTZ0VjRSRWN3MjNHVUFQZTRLb0F3SFVoRjQwdzRmSlFpOWVqS1BURHBRWmc3blFXMEQ4NnpvdmJoT0NCT0ZXS09kYVEwUWMxQndLNWpfZUpvRUR1R0NHek5lQW9GNVM1ZVh3YVlEOUxmMzRVU0ota0ttcVQzN2x3cktKZWR2bWVELU54YlgzbU1UUEE4WDAzeEE?oc=5",
@@ -90,7 +98,7 @@
     }
    ],
    "articles": 8,
-   "checked": "2026-12-29T19:46:07.821Z"
+   "checked": "2026-12-30T01:12:00.525Z"
   },
   {
    "team": "fortitudo",
@@ -107,7 +115,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-29T19:46:09.047Z"
+   "checked": "2026-12-30T01:12:01.436Z"
   },
   {
    "team": "juvecaserta",
@@ -131,8 +139,8 @@
      ]
     }
    ],
-   "articles": 2,
-   "checked": "2026-12-29T19:46:12.165Z"
+   "articles": 3,
+   "checked": "2026-12-30T01:12:06.379Z"
   },
   {
    "team": "juvecaserta",
@@ -149,7 +157,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-29T19:46:13.168Z"
+   "checked": "2026-12-30T01:12:07.289Z"
   }
  ]
 }
