@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:17:05.567Z",
+ "updated": "2026-12-30T16:25:01.523Z",
  "matches": [
   {
    "team": "roma",
@@ -46,7 +46,7 @@
     }
    ],
    "articles": 8,
-   "checked": "2026-12-30T08:17:12.187Z"
+   "checked": "2026-12-30T16:25:07.899Z"
   },
   {
    "team": "roma",
@@ -57,7 +57,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-30T08:17:13.295Z"
+   "checked": "2026-12-30T16:25:09.168Z"
   },
   {
    "team": "fortitudo",
@@ -68,7 +68,7 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 6
+     "n": 5
     }
    ],
    "sources": [
@@ -81,8 +81,8 @@
      ]
     },
     {
-     "title": "Sassari-Fortitudo Bologna, anteprima Serie A2: dove vederla",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjVQZExKNWdvdHFPdUJnTVpQUlNOdTZ0VjRSRWN3MjNHVUFQZTRLb0F3SFVoRjQwdzRmSlFpOWVqS1BURHBRWmc3blFXMEQ4NnpvdmJoT0NCT0ZXS09kYVEwUWMxQndLNWpfZUpvRUR1R0NHek5lQW9GNVM1ZVh3YVlEOUxmMzRVU0ota0ttcVQzN2x3cktKZWR2bWVELU54YlgzbU1UUEE4WDAzeEE?oc=5",
+     "title": "Serie A2, Sassari-Fortitudo Bologna: i probabili quintetti",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV0RSdVh5TVBXRmpLXzNvMDhwNGtxMUdseGlRS2VXZ1E1VFJLY0U4VmVaUEt1cWhkMTY3MFZkS3ZEQ0YzVm5ZSkswMTRhRWZKZHhyTW56NkJOUlJJQ0hWVEpwVkNRUk1zc1pTc25rMnFhZEdkRnhfd0g0d1NVbnQxbjhLM2k0VDRiaEVHZDBwWFd0X01BWTBaaXJVZ2ZHY1FTNDFVWnZoQQ?oc=5",
      "source": "Vu Nere Bologna",
      "channels": [
       "LNP Pass"
@@ -98,7 +98,7 @@
     }
    ],
    "articles": 8,
-   "checked": "2026-12-30T08:17:22.410Z"
+   "checked": "2026-12-30T16:25:20.798Z"
   },
   {
    "team": "fortitudo",
@@ -115,7 +115,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-30T08:17:23.286Z"
+   "checked": "2026-12-30T16:25:21.721Z"
   },
   {
    "team": "juvecaserta",
@@ -126,21 +126,13 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 1
+     "n": 0,
+     "always": true
     }
    ],
-   "sources": [
-    {
-     "title": "Juvecaserta in trasferta a Ruvo di Puglia, sfida-spareggio e divieto di trasferta per i tifosi casertani",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXNHOE1ydFQ4aFBVM2c3eG5vdXRWVUstZHloT2tUVXFyZVhWN3pDakR5T0RtbFpneFZDakhGN0JZV0tjMXhpelBaUngzcHlZRk9jLXExdXdIM09CUU9odW5RYUpleWgxWF90MzdTUFV6aVlKWlVCOWFrVVh5MENrT2JEN0tiSDI3UGRtTThTYktjOHRZVzNHZ1JFR0dncTloVWFoZEMxSDE1Vjhia3FnUjI3dk5lWU0?oc=5",
-     "source": "Caserta Web",
-     "channels": [
-      "LNP Pass"
-     ]
-    }
-   ],
+   "sources": [],
    "articles": 4,
-   "checked": "2026-12-30T08:17:29.041Z"
+   "checked": "2026-12-30T16:25:38.068Z"
   },
   {
    "team": "juvecaserta",
@@ -157,7 +149,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-30T08:17:29.906Z"
+   "checked": "2026-12-30T16:25:39.021Z"
   }
  ]
 }
