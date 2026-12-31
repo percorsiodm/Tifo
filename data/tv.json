@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:09:22.855Z",
+ "updated": "2026-12-31T18:02:22.718Z",
  "matches": [
   {
    "team": "roma",
@@ -10,7 +10,7 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 4
+     "n": 6
     },
     {
      "name": "Sky Sport",
@@ -27,25 +27,24 @@
      ]
     },
     {
-     "title": "Roma-Frosinone: probabili formazioni, biglietti, dove vederla in tv e streaming",
-     "link": "https://www.ilromanista.eu/news/as-roma/175151/roma-frosinone-probabili-formazioni-biglietti-dove-vederla-in-tv-e-streaming",
-     "source": "Il Romanista",
+     "title": "Roma-Frosinone all'Olimpico: le probabili formazioni e dove vederla",
+     "link": "https://www.radioroma.it/articolo/roma-frosinone-all-olimpico-le-probabili-formazioni-e-dove-vederla",
+     "source": "RadioRoma.it",
      "channels": [
       "DAZN"
      ]
     },
     {
-     "title": "Dove vedere Roma-Frosinone in diretta TV e in streaming",
-     "link": "https://www.vocegiallorossa.it/dove-vedere/vedere-roma-frosinone-diretta-tv-streaming-288375",
-     "source": "Voce Giallorossa",
+     "title": "Formazioni Roma-Frosinone: le ultime sulla partita e dove vederla in tv e streaming",
+     "link": "https://www.goal.com/it/notizie/formazioni-roma-frosinone-le-ultime-sulla-partita-e-dove-vederla-in-tv-e-streaming/blte92123e06bcb3ee8",
+     "source": "GOAL",
      "channels": [
-      "DAZN",
-      "Sky Sport"
+      "DAZN"
      ]
     }
    ],
    "articles": 8,
-   "checked": "2026-12-31T10:09:29.898Z"
+   "checked": "2026-12-31T18:02:29.848Z"
   },
   {
    "team": "roma",
@@ -55,8 +54,8 @@
    "away": "AS Roma",
    "channels": [],
    "sources": [],
-   "articles": 0,
-   "checked": "2026-12-31T10:09:31.035Z"
+   "articles": 1,
+   "checked": "2026-12-31T18:02:31.786Z"
   },
   {
    "team": "fortitudo",
@@ -81,7 +80,24 @@
     }
    ],
    "articles": 1,
-   "checked": "2026-12-31T10:09:34.560Z"
+   "checked": "2026-12-31T18:02:34.933Z"
+  },
+  {
+   "team": "fortitudo",
+   "id": "2584982",
+   "date": "2027-01-10T17:00:00.000Z",
+   "home": "Rimini",
+   "away": "Fortitudo Pallacanestro Bologna",
+   "channels": [
+    {
+     "name": "LNP Pass",
+     "n": 0,
+     "always": true
+    }
+   ],
+   "sources": [],
+   "articles": 0,
+   "checked": "2026-12-31T18:02:36.004Z"
   },
   {
    "team": "juvecaserta",
@@ -98,7 +114,24 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-31T10:09:35.413Z"
+   "checked": "2026-12-31T18:02:36.847Z"
+  },
+  {
+   "team": "juvecaserta",
+   "id": "2584984",
+   "date": "2027-01-10T17:00:00.000Z",
+   "home": "Forli",
+   "away": "JuveCaserta Basket",
+   "channels": [
+    {
+     "name": "LNP Pass",
+     "n": 0,
+     "always": true
+    }
+   ],
+   "sources": [],
+   "articles": 0,
+   "checked": "2026-12-31T18:02:37.833Z"
   }
  ]
 }
