@@ -1,9 +1,615 @@
 {
- "updated": "2026-12-31T02:53:32.561Z",
+ "updated": "2026-12-31T10:06:35.992Z",
  "teams": {
-  "roma": [],
-  "boca": [],
-  "fortitudo": [],
-  "juvecaserta": []
+  "roma": [
+   {
+    "title": "VIDEO - Anniversary Kit, la Roma annuncia: “Niente Eurobet, spazio ai nostri colori”",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTThtQ0UxUVpGeFNKSTFab0kyZjNKbWVUOXpOcDhlbVRmaU91aXQtN1I1UXFwRjR1X3pkRF84dUlXSzh6UnZTR1NzMHRTNTYtOFlKQ0VXS1hRN0ZBMFdRYmluTTN6Y1dBc3hYZ19NMHduV01HMElwN3d5VDBiM2hJXzFDU3YzZEcwa3ZBdHdjWm1JUU9JanRxakJMRGZBbEthbG05OVRabE1TVVlDNUZEYU1FbjNWNzN4RnMzQjRpSTVFZw?oc=5",
+    "source": "IlRomanista.eu",
+    "date": "2026-12-31T09:55:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Centenario Roma, l'Anniversary Kit in campo contro il Frosinone. E gli sponsor non ci saranno",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaFl0VXJ3cjE0bUJnUFFZbGcyR1ZVRzNybHdjSVJtODNCTjFSYzJOMlF3REdxWWZMN245dFhZNFVXcDh6Y3lWSTdDQ1JaQUJzMndzdDFPbTdzTWVFM1BkUU80Z2FWUlNua2lIdU1pdXUzd2Y4TkVGdjVZVGxxVlJSRVhDS0hjOHN1bVpzX0dLamk1RkxEYXMycTN3b2sxR29WRWFjaTdNTVZpQ0dVYTV4T281eWJsWGZVRHNYV0poSS1yVkZYWFpVWHEwZ9IB0AFBVV95cUxOZXdSaHdNTHBBbjZpcjNmLTNrR0gwbGxNZmVHVU0ydmNkOENjUDNQNktPT3ZpZ3MwSERaaEdvTUJlaVllX0dTMjNyTl9ha0U2ckdhcnFXek14N01OVE9xQkt0aS04VEMxNFgwazRPWEk2aGhpTllpZ2VLTVlrQlJVWkJjRC1wcGI1ZzBHc0k0eUd3eF9IVnJEeV9yUDV4TjQyQmVNMTk5RVV3VDZUbHdXNjNZNGtjdzJfYVp0ZFN1cWp3YTZpdzBMTE8zSjEtN1dB?oc=5",
+    "source": "Forzaroma.info",
+    "date": "2026-12-31T09:54:46.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Centenario della Roma, la maglia celebrativa sarà senza sponsor: l’annuncio del club",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb2QxN1JnTmE2cWZGTVVoVjBVQk9XV3dlWVM4Ym9aa2hqWTJVekhzODhqSEN0cnl0cm9fV0NRYlJ3ejZPMWxQYWNWUWg2Nk9wSXlrU2VRby1XS2ZWQndlVDdSV2lPZ0JLQUZnS294TkV1cFJOUG1CUE9wNkRrVjQ4U0pGenhEcHZiYzQzT2ZXMlNna1JyZS1PNWJrTzFmY3V1anlwajRIR0g0MC1zY2tUb0t6Z0F3U05XaVNMTw?oc=5",
+    "source": "Siamo la Roma",
+    "date": "2026-12-31T09:40:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Wesley festeggia Capodanno come Toninho Cerezo: il poster a Trigoria con protagonista il calciatore della Roma",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTXhHS3pCcU5qV2lCR0lnRzNtN2J1Y2dnRVdpaV9xVEt2QjFXRG5nVEhLZkJEUTZiakgzY3J4QVk1MlMtcVd3cGJBYXZXTkhRVGVGV3YtTlB4S1pkOV9RVGRJMHozVEJqc1FzZGJUSnl2M05GWmFJdjFCQllUQ3pFcjc1MGM?oc=5",
+    "source": "RomaToday",
+    "date": "2026-12-31T09:18:28.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Roma-Frosinone: le probabili formazioni e dove vedere la partita",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMnFBUm1haE40bzVZWlFCcWh3YUg0bGh5M2xrYlkyRWc1c3ZqcWo0bWxnTVpreWlMUDF0RUN0T19kdkhUOUh1TFZOY1Fnc20xSVlvZTczbEptLWdSSlFDYW9USzJSWTNWXzhvUXc2MUpIbEJpOEJ5bmc5OWZsOGhHMTY0R2lPVHQ0TXlsSg?oc=5",
+    "source": "RomaToday",
+    "date": "2026-12-31T08:59:57.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Calciomercato Roma 2026/2027: acquisti, cessioni e trattative della sessione invernale",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHpsSWhBcVhadmhLUWpfdExZVXpLWDctME0zWHZvMzRFenhnLUFRTG5Eb3VJOGw2cnpuNjhncmVqdEZkeldxbjJRZmNhaV92ZGp6RkRfb3p0SERfRHhzRVA2VE1IUmJoUW03VTJPMTZqbmZIdXRjRjVnVUxXRUlHYkJ6TC1JZ21vWGhvN1dfaXdQZlpwNDlMY2NKd1c?oc=5",
+    "source": "RomaToday",
+    "date": "2026-12-31T08:39:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Calciomercato Roma, D’Amico pensa al doppio ritorno di fiamma - InfoRoma24",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAyY21lbFg2LXM4eF90U1V4Y3UxWVBWeE55bjlORy1adHIzTWY0cU5QM2dZNTY5U2k2bkpz?oc=5",
+    "source": "Howl.Link",
+    "date": "2026-12-31T08:30:47.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Roma, le news in diretta: contatti diretti con Garnacho. Dovbyk, la distanza tra Roma e Valencia",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLVNTVEE0dXRVVUo3Uk5NZ21RcUQwbTVNdkZwa2JrVHpVRmJrZWlZaGZ2bUc0bjU4clQwTU5QemRNeGwyclVJRHk5NFhMWFYyOEhLWXVaNDc5Z0hKbncxcHhRaDJzUjhMajlEb21sRzliSVAyWjA4ZXJfZkI5T0JiajY1UzczSWp6bExrRTVBbDY2a0NCLUMtekN5bWdvdUU4MC1obUNsMWktT2phVl9CRm5YV1JGTHZKUGFSWGowRdIBxAFBVV95cUxNVlNWd3h1Y0pRb1lxQWpUUkNRZ01tMHRCbGtHT0d2RFNpbnBHY1lFaXhMeTMtUzA0NHBKU05RdEFQVFdwb0U2Qm9kRjZWekxYa184QkdjdHl2YUM3b1JjM0R1WEdnREk5YTVqRU9FNFVDTVFqZ1N4S1FBUWEwTTIxNVdPOGkxLWltbmNqTjZGZEdGYWc1NXkxWmZGUDNjdHlhcWJ6SGptWGw1Zm05Z3J6WkF5cXdHcWRHTXpESkZXYXZfcGNx?oc=5",
+    "source": "Forzaroma.info",
+    "date": "2026-12-31T07:00:14.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Roma, ufficiale il rinnovo di Hermoso: respinto l’assalto dell’Inter",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQblloeG9mNzVZVklRUlVWTG1XQVJWU09vQWVDT2FXdlRiaUpEZDVMUXNyOXZndU9RYTdnYzlHSFJ2QVBleExMcnhaVlJKa0ttS21zcXlKcmI0RjJ4TGFSR0RmZllHbnlXYzhyb2FCaEUtUnd3TlBaM1pIZnNIWWM3Q0dfeVJBZWNXOHU1LVl1Uy13cnY1TzIzeTh1eXlUSWx3WWdpNzJ1ZmJhbTFybVhYM25fUXFrV3d1VDYtQnBnWEYwUQ?oc=5",
+    "source": "Planetwin365 news",
+    "date": "2026-12-30T22:57:59.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Le notizie del 30 dicembre sulla Roma",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONnY3eHJEZ3lPUk5ZTVp4SWd3eUpvRkJEV3lMQ2dzdy1uWi1LeE5pWEttd0JHRlVxTEJQUVRQNzBnVXlxM3R4ZDhhbm9lRlNxc2ttRVJLbm4yOXdsWHl1XzhHaE1HZDlMN3V4MDlicE9ITnhyVnFxOXJyUG5nNkhjaWZ0RmJWM2pGS0VTLVVHRlpFZTBwcmFzc1BzODE1M0JLOGVzYWpWTUw2VUItWlRhenkzcDVKd2N6WG9zSENTN3UzanlHSVVVTmdUUktlU3V6QWlJ0gHYAUFVX3lxTE90X09YbVVFQzZKelc5Qy1xay1HckZYODZqUmhHVlQ1S2NzNk00WHhlVFJfRmVuTUR2c1BxRlc2VTBWbzdmcHZzQ19oSVVYaEpjX1FublJrc1JHZVJ3ZUQ2alRERDFCWU5JeVlRU0M3Qi1QOGFPT2lmM1JxRXdMN3dQRHhOdmxaLWxlWC1aQzY2QWRVZlBUUU1NTFRBZmNFOGJBQ0h0ZGlOa1ZCRFRBeVJGejRudmJUdFdqMkJfTlR2QkhXVXZ5N1ByRHJ1U0JLUUlqaUphMVFZdA?oc=5",
+    "source": "Forzaroma.info",
+    "date": "2026-12-30T21:27:12.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Hermoso rinnova fino al 2028: il comunicato della Roma",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWjE0dEpRVnV3Z1pQbUltUlFCRzdaLTFhRjY2VWVTVXNjWGZQb1d1LUYzTGloRnM5T2RrdmF1bU43TFdPNm9BLTZBcjhzeGl2VmIydWFVRFhOWkRXU3BMcHM0ZExENFpqdVg4NGMyZXB5WDhhZVZUeXFTVUplaUJWbkJ6LVR5RlAxSzBPZkZKZTVpUHBndGlpMTBZZDBFOVlqQXc?oc=5",
+    "source": "IlRomanista.eu",
+    "date": "2026-12-30T19:03:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "La Roma si tiene stretto Hermoso: ufficiale il suo rinnovo. Malen e Ndicka i prossimi",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUF9LMGtnSk9SODJpa2NtVDJfdUw1THpTTC1mb0tfMkNQQVJ1VWFRcTlWcEtBQUozNDd6SWFUQlcwZ0dNM3JGWC1TaFJyd1oyWkFpa2xCcmg2d1haZVV2WXhmTWg0NEVFX2JuU1lSLUdPLUR6NnJBTm42V29lUDJsUDBrS1A5U09zNUhBNXNUUEtLVEFDT0t0dEFiTHp1bUttWVIyRVNtaG5MakhqbnNHOS13OUNETHUwaTBOdEdMT3BxSTU1YkNTbEFTQzc5QdIBwAFBVV95cUxNaUo4N3NNRU92Y2cxWmdYOE9tSDBMSkhBc1lWdkFrWDMwLWJiOGk4Y2JhRnFQZ1hRRFQzX21yZmtpc2tWX243bmNzTTJBVkhzWUhOWENUWUFtdUJzNDVqTXhXQ1dLX21EZi1hS3o1X3dzSTdyYWF4QkNjdXE4MVdKeDlLQzExd2pKWF9ZcGVyekdNRHByOHE0SXJXY3ZPQzJRa0dmakUtd2ZPWVF5czREM3NtMGpMOEFkNjB3WWd6eUc?oc=5",
+    "source": "Il Messaggero",
+    "date": "2026-12-30T18:12:13.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "As Roma: Mario Hermoso rinnova fino al 2028",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ3UzeXZqYnpXbHhXVkplM29PVkV1N19iZTY4czJDZmZQQTNCNUIwMmRxX2tmRGxQaGFPRjFjMGttYlJEbXVDUzJWd3FUYVlxcE8yYnFmT3RNVjNJX3lwanFwX05DUXNfYVRrUjFZWEZsSGFmT0RpZEV0Wm93OHNLMEpGQQ?oc=5",
+    "source": "RomaToday",
+    "date": "2026-12-30T18:03:24.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Ufficiale il rinnovo del contratto di Hermoso che potrebbe durare fino al 2029: tutto sulla scelta della Roma",
+    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPNkNFbEZyREoxdlQwWmFlR1c1N3JRakxLVkFtZ3VVRUl0Y1J2SkVmcUhZTWpQS2tUNFIxTWY2V3ZHMU12eWNtSHFINk5ScWx4WGJfUks2TktNU1ZxR19EbnRCc0NzTHg5clNUQUdYS2tFbEloRlpmMFVZWWdfbXVCQnVxRzNrcHRPQ1pnamRHNjJ3cEYzRmhwTGhNdGdkRmRFNmxyMlFlR2NxZE1vN2xXczFTeF9ZWXJGZFpMT0RwVHFRZVdtSldQQmpLeEdmS3JwN0dPY1ZiN1dhYWVsZVp6UnIwVzRSU1BoaVlranUxSWdXYkhBVGpIcm1kNHVnUmNuU1NUTVFxd3ZiaEc5WDJ3NjBXTnkzNTTSAZoCQVVfeXFMUG4yOURpOWRla0x4N3RnUzN4VlJwc2tjNGlrVU9sa3NUUUphWGo5RHozU2pzWEJhb1ItZmVtdXNiRVJZVGx0WTNkVV81WWROUi1halRucW9USU1JMU9sUEFPajZoeEJKcmU4UXBzd1JWTkF5WUstQmkzak9pR0FvVmNCazBuaXNzSTFQcjNPUVNzR3pJcE9WalBJZ3d0R0xpdUxURGs5QXNVTVpEeGxLUVNKYnNVTDdUQXM1OVFkdVRoUmh2S2VxVEE1TWRFMVNrbjJ2RDFZT2NtNlJoZ2NrTjJfNHl3STRtRFhhUTRiaHdQby0wTkpfZHl3cXVlWWhFeWFpY3VLak40SjF6eF9VWVFMdDNsemRfN1Vn?oc=5",
+    "source": "Corriere dello Sport",
+    "date": "2026-12-30T17:18:46.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Roma, annunciato il rinnovo di Hermoso",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcDdBM0h6SlFtLTNLTXNvdDRGMndCYk5fNnhQQldadlBlX1NwMWtBVTVjekY0bXB4YVlaZ0ZUMnltQjJTeDRDSkp5a0hPX0JGQzBudTdZdlhHUkktbmYyMXliMHV3c2l5U2ZkWFZYU204d1lMTDhjNUFLZy1DUkpmMldDRjg5QzRNNWxRZUs1cW5qUlo3cVBaYllIeHc5QS12T0xkc080Z2hrVGfSAXhBVV95cUxOejVkUkVmTHg2eWlJNEFvTnpqWDlXOGRqVmtVd2xINFVNeWtneEZoV2VJN2Q4SUk3Qm56eEVfTmkwWEJOZzM3X3ExcUxORzlWT2xnMXF1QjVVMVBWajJXeVMwUmZBNTRpdFVmbXYzd0NTTVVCam1LajM?oc=5",
+    "source": "Sportmediaset",
+    "date": "2026-12-30T17:10:13.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Roma, è pronto il grande ritorno. Ecco l'incarico che assumerà. E Manfrè...",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQT1l5X3N0VmVpZk5HX05wYXV3WkFMWk1EakFpRzBuTGd3ZWY1aTY1UnBHRExWVy13MW9fdG9NbmJ1eVF4Zl8tR1Rmb2RzZTQ4bVg5VDFXaVByZ3dOdVlRS3h1VW0zZW1OeFBDOWYzM3pnMVBFbnFqMmNkRFk1LXNDdWtqRlZYOS1CcWNia1g0LW9HZU9DT0x4VFVpVkg4dnRQdkNueVY1WHBZMHN0VlJfdWg2NExNcGFjV3JqWnFnX0UyaHR4ZldmSF93TzBuUHdBYlE?oc=5",
+    "source": "Gazzetta Regionale",
+    "date": "2026-12-30T16:09:33.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Roma, ecco l'anno del Centenario: lo stadio, il Circo Massimo, maglie speciali e leggende in campo",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPODhUMERWZnpWYVJ2czJWazd1dUxNZElxbHVNRTBHd2gxbFROOHkwZ3dJSUo2WEVab1RqWnNVbWxqaXpZOEszX3BraWVLV3lEMTd1MjlOUmVQVmpfRFowa0Nxd2ZjNjlvLUFUcDIyYkhpNnY1c25Na2pfcGNKaWJLb3JodWpYcTh1QzlEYk15RnJHSmxBZmc0cTd3YUJES084cktEWWdpZ29uazQxYm5DX0t3b9IBuAFBVV95cUxOX3hSNUlRMTR3My1QMTNJUGVXeDZ3S2JORUo1OGMtbnVzMEVxY0ZzVmJVNGF3YjJ5Y3NBSklvTlpXQjFMWWNtaUtUSUpWeTVZX1lNTFZJM1hCQURXb21lQ0NCVnFFRm9lTU13eVFEV0laamtndU1aSUNRMG5PRF9QMGlnWXBPTkpaUGJldWY3WFIyVkFZTGNqUTA3V2tVMVN2TjhaY0t5U0JuQTBuSGFLc1ZncXFWcElf?oc=5",
+    "source": "La Gazzetta dello Sport",
+    "date": "2026-12-30T15:12:55.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Wesley, Hermoso, Mancini, Molina, Pellegrini: chi recupera per Roma-Frosinone e le ultime sugli infortunati giallorossi",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQR1h6OThGVkd2Vmd3U2IwRjJZM3pZeVEwbkRqenRXa0lRNW5vQ0tJdTVyUjh1VDNaMGRXQXdvUVJIYmhhQnlpMm9HVElMalJGem9Oa25wWGhpcnRUMXdZX1o1SnFjYlQ0dGs5QlZUNl8tYmJzRl9TcFEtYzhMM1FoQ0V5NEtxX0kwSFpJZWFSUjUxWktzWXZBOTNadm5JcWlCVlBFNUZZX0FPRWxxaXBvR2dQanNPbjhJakhQSzF3U3k5N20tMnhHV1VsdUhZY0FrbWRxS2NWbXh6Z291cnBZTWVDV1R2WUdkWENTeTRqbEtHM08zTlRCOFl3?oc=5",
+    "source": "Goal.com",
+    "date": "2026-12-30T15:03:26.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Verso Roma-Frosinone: Wesley e Pellegrini in gruppo. Sensazioni negative per Hermoso",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOelRrZlZqWUpWYmVWOU5YZTdQbXJhSnYzTzh3T2JMVmVyeC0zWmRsNkpJYjFwcjBxdDlkRU02TTkwb0h0WUZFdVUwVmpLYThpSWVneUl3OUowOWlDQU91Yk1BaWQ3VEhsWnpwekp3TlhBeDJOTUlfUW5HaFNibHVYNUprdGFPZU85TzV3aldKR3pYUU16TTlLX25sbWh0ZHVKTERhNlcxY3MyS0ZUaTcxWUpTRlU2cWNwS09zU0htc0h5R3FjVUFVRg?oc=5",
+    "source": "IlRomanista.eu",
+    "date": "2026-12-30T14:31:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Roma-Frosinone: probabili formazioni e statistiche",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOWllVkF1enU5RHhmQlRrMHNnQlNrWlZwdldnUWVUTldkVTJsT0diMGlFNzI5RlItTTZwNkxGMThWQWxGdEM1bmlzRlJucDBWMDdYb1VxMjQxeE9mOTU0dzF0X2xaWmctNFJDUVIxTk1JbW1uM09DMzVSbWZzRURWLTZYVV8zSkFhc0F0dFV3dVkteVp1azFVVm1OUlYwbmVXNzdaR05wcGhyMW9wemh5YjFZeWI0NWpOaVZSRkJCSnFobFdLVFhvOGRaVUJnWHdmODludERucXFzTzA?oc=5",
+    "source": "Eurosport.it",
+    "date": "2026-12-30T13:02:27.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "La Roma accelera per Garnacho: nuovi contatti nella serata di ieri. Le ultime",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcklIZFV3TTJpUG9KalBaMWpTak1kc19fRmtuVzQ1VlhmMTVLMmYzcUMxVEY1cWVHemY0dElORHB4YjFWUGZkOGZHY1VqbHdLQllINnp5bkd3cDFmV3lFN1N0ZTM4LXY1aG9GelRwbUREaV9rZzFadGJjU2d6M1c3eXliM1lyY3NNNXFZQkZreE5Bd2VmRlVDM3JYMUJKYXQ4VWEyX3Nyd3BuTkdSdmU1Tkt6cjNjY0gwWXVyczFSNzJtZm5CYUhV?oc=5",
+    "source": "IlRomanista.eu",
+    "date": "2026-12-30T12:37:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Chiesa alla Roma: dai no a De Rossi a Gasperini all'apertura. Le ultime sulla trattativa con il Liverpool",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1JQV214UHdHR296VEtTeXVpaWlPR0RpVlVJYmdjcG9meERQemZHNl9FdDQ4amx5UTZnMnJWXzN5TTVzdElhZXppN0pwYXk5c1NHUTM3YmVlRFN5STREVkZ6YWZKb0R4Vm5wcmRoX19ZTEo2OXNBX3l5X21aVDFfOEtJME9CVFJqdnBTdmF1ZnBWZG1EdkZKQ20tOFBjOUE?oc=5",
+    "source": "RomaToday",
+    "date": "2026-12-30T12:35:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Federico Coletta esclusivo, dalla Roma a Lisbona: \"Al Benfica per crescere e con Bellingham come modello\"",
+    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPSlJVcVVrYlRBUG5ZR1BxMkc5QjlXMzU0eVZ4ajJ0bTFmUENrcDZuZGIxV242UVI4Vjl0U1cyM0xWOGdpTEJoY0VOeEJFd3Y1SzF5Wm94X0RrYjdYb3I4a3NFS3l4UXFzRHVqd1NDUzVyNzVuVE9vOEJxWEtoQXBCelhqaWJJc2pWaHpCMmVCMmxYbjRuM3IxY3JHbnZWZEkybVh4THl3OGhtNGxKeUtNTlNzcTFyYXREd19TcFFMdi1LNXhBbUgwNk5yMjQzbUs2TGVsZXd0QzhPNDVZZEs1dDM1YWIwTzJhYV9uelZaZFM5Qktqd28wemNNZndUdzdYbnlrMzM0QTRjcGUtWlEw0gGSAkFVX3lxTFBqU0h5UE9kWnRuV2czQW1nY196N3Y4UkQ4MmRxQXBKNVJ3YmV0NUhXTmtMbmpzaUtWNW1lUVZ4bFRRZkNXRVBJSHdtWE5QQzh0THl1MDE1TlIwd0U2MV90bm1jVUlhT3FGdHlNQUwySF92XzNRQ1M5c25VTjc1OHN5Ymw0RHBzTWV5OXVqcTNfRG5zVDkzYndiRGo5Z1ZkSnVOV3llamdBeWJmT1I0MTBXU1FpV0xZN2dWVGlHQWJic1c1SGdHbm0wLUFMajlKWVdoS0E3ZFRTYWYwbnVManBOdU9VLVRJT0poU21lR0FDeURBRkpxZ0Y0V1hUVVA1aUhvYWZWMlotNThlT0RTU2xWRkE?oc=5",
+    "source": "Corriere dello Sport",
+    "date": "2026-12-30T08:48:35.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "AS Roma, D'Amico in pressing su Oosterwolde: Gasp vicino al nuovo vice Wesley",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPckxsQ1hMQ2ZQcFdvUENQbnYyWHd2djdrOUdpcVk1UkV2aWhVQi14by1vRmlUeHU3cGxNbnVjTEVJRUYyM09jaWdfS3FyMjR0OG5RQ0Y4aTF6TklGWW1DVzlWOUd0eVowOXNMdlNJZFJWb29GU2tGLWt0OWpRUGRLRVNJMi1BaHNLVWU2TU5ORy0wQkR3a1laQzJ6RQ?oc=5",
+    "source": "RomaToday",
+    "date": "2026-12-30T08:07:35.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Roma-Fiorentina: dal 29/12 i biglietti per la prima sfida al Tre Fontane del 2027",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZDhRT0NaMnFWaEloUzlOLTZCWWZOVzhZQlpoZ1Fodk9Tcjh2WDEyeUVqbGFaQmtKbUtmdllqNFRSWFJvUlUyeGpmZ0FlX3YwYVdWYjh4TzctenllTG40cUFBSFBtUktZUzdhLUp2NEtiS3ZoLVd4dE80Vno2SUNPdlJqMU4yNERVNXRuRHpfNGxmcU9taXhKNUNCbDVfaTU3dXRWSzFuNVJnQ2s1RFk2cUxZZEg0MndUdEJF?oc=5",
+    "source": "AS Roma",
+    "date": "2026-12-29T15:38:30.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Venezia-Roma: le info per i biglietti del settore ospiti del \"Penzo\"",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNW5oWEhUblJHazVGdUFxM3lRUnRzZHVtTTJtck9Pc2ZrZUJuZjUzaVhZWV80R2FKZXZKel8yVS1lTGdSSWVQaDZOU2NoRHk1WVE1c3Blak5xbGxKMG5hMjd0NXBDcTFKVVVxMklSc0VKbWsyaUUtNzhWemRTdmQzRm85QVp3TldyLWd2WVkzd0FzY3JMMFNUaWJLMmwyUVI5SGR3SFgwT2o?oc=5",
+    "source": "AS Roma",
+    "date": "2026-12-29T12:48:44.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "DSQUARED2 e AS Roma lanciano la loro prima capsule collection",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVTFYeXlsVHlIX2JjbWRQeTE4RzR6M08waEw0enh2TDJuUjZtVW9pZG1PeHZVeS1CQnhLN0RSV0FTUExhOGhsc2UwOUtlWldjVUwyeGhyYWxaRU5UX3U1OWhWUlc4d0pTYTBWb1RHWV9oRFpLMDh0bkhySnEtejFfMHJqc2pYbG9PbjBPcG1wRWQ4RUFaOUhtaURtN21lTGFoX0k0?oc=5",
+    "source": "Hypebeast",
+    "date": "2026-12-29T10:17:28.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Calciomercato Roma, l'esterno arriva dalla Premier: ecco l'ultima occasione dal Chelsea",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjZvcklJeDJFOUVROFRxVTJFODA0ZlBzeGt1TndXTnNmc04wMkx1UUE2YWxEUVRQOTNZLVRILTROZ2NEd0FMQmlYUFpjQlc3YTM4dG1sRVpBM2VpV096b1lVcVUybm1RWVF3aXlFQ0hmWGk4ZlN3SHZwSjBIZWY3bE9SNnBxdHBoVG9qMlFXUVFlcjlOZEJvcUxB?oc=5",
+    "source": "RomaToday",
+    "date": "2026-12-29T09:32:42.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Dsquared2, la capsule collection con A.S. Roma per il centenario del club",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkI2cTRvMkhHd0hTcVVRZzRXbG81ZjJsTks3VDl5NU8zNFgyY2tKRFRlc243UmFEcGl0U0FZcHhMVHNnSG5FNUd2eEpQZFZ2WkVrWFd3bzdwbG1nQlV6SUxjVUtCOHlDWFoya0Vmd1hBZ3NZUGFRZzdrMVk4R0UweE5yQ25KMHBpRFJYbmFGOA?oc=5",
+    "source": "Wondernet Magazine",
+    "date": "2026-12-29T07:00:38.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Il 2026 della Roma #2: Gasp vince fuori e dentro il campo",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVG5xTFM2anJBcmdtNlhib1hpZ2RjRGtndWVDcWdDM0lMR2RLa1pwVS1OZmlMaDBBOUNZdG1Db0FnbXFYdlpzRW1SQ19OOGl3eHdPNXNNYnIwRWtkWHg1OUtmVEVnNjlHUkNFMzhUalJENVo4ektuOGg0a0tqNTdYci13VFNGcGNzVzN3bUxHRVNRU082T0k5MFZxX1FqbVlZN2pXRw?oc=5",
+    "source": "IlRomanista.eu",
+    "date": "2026-12-29T06:30:00.000Z",
+    "lang": "it"
+   }
+  ],
+  "boca": [
+   {
+    "title": "Revés para Boca por el caso Pavón: La Justicia suspende el fallo contra Talleres",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV25mSE02Mi1hU3pjSUFocHJRS2dKOHFFUmRENmJ4dnRTSHhSdXdNdDVReW92WHcxbHhPMnhqOWJBN1JrRkxPVUVDVXg5VV8wcHE2MVQ2RmpLMlZSd1BBeFVyU2hTS3k1WU04YldQdjF3Y1lOSUdyV1RISUdjQUVnZmZpQTN5bDNvamJXZTMxako2N3RHa0cwcVNIUWQ5cFotSmVF?oc=5",
+    "source": "El Intransigente",
+    "date": "2026-12-31T10:00:10.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Riquelme quiere reforzar a Boca con un volante creativo que lo enamoró y aceptó volver al país",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUzhoc2JOeS1QU3c4aEItV0M1eHRtVXVOQWRSZjIwTUotUXp0YnpINzF5V1htaHZ5amNQelV5b2RZdzdRbWZJT1NmcWVFeEJFTmdfamkyNFZxcU9BTHd0U1F3bjM3STE4V2NYdUlkNWtSQTVXTUprVC0zN0ZRQ3pIbkFTMEJYaWhtU0pESDJtX1FaSDVaMTNmTjhhQ0daZnA5RUNrX3gzd2V5UVRJdktrbkhGOA?oc=5",
+    "source": "El Intransigente",
+    "date": "2026-12-31T09:14:02.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Riquelme avanzó para cerrar al primer refuerzo de Boca y le compite un gigante de Brasil",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkM5ZkJmNWlzeTRXekJFcjluWjdfckxKdWNFTzhwMVNTTjB1ZlhFVkI1OU5pT0l5THd0OFdyUGJ1M3l4M1g5cllCSVE3eDlnQ2hUSS1pTkRjalp1bG1XUktNTS15YTF2V3NJUjlvcU1sYUx1S0R3SGtNc3dNMGhGNTVQaXNBSW81WmZjaURHZDQxRXJzVTdSUnR0ZkhiWDBOb08wdmNtQnQtLVA4X0E?oc=5",
+    "source": "El Intransigente",
+    "date": "2026-12-31T09:05:02.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Riquelme perdió una fortuna por un ex Boca que la justicia le negó cobrar",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd2RsbHdYNXFWdU54aG9GMGVYeXdKN1FwejlseTNTWi0zZmpzNThzdVJ3OFExQTFwN1BmZHJEa3FEd0Y4TWNWZWR5SGFyMjdsTFJ4aGhjMDQ3alhMT2ltcGV6U3lTUU45SXUyUGRRTVRFdzQyZkFQclhaZW1QNTBZUkZuZGt6azZHQkJUZjRtM3VKeHhEMWk5U01RdHZBVEtXSjlUaU5CMzY3NkFoMlBz?oc=5",
+    "source": "El Intransigente",
+    "date": "2026-12-31T09:01:01.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "¡Leandro Paredes es el Rey! El volante de Boca Juniors fue elegido el mejor en América le responde a El País",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVW5odGhIWHh2V2VhdmFyMEh1cWpKczJncFotQmNWay1WTkxnbDVvRUxKcEtoMjR1Tjg1OEYwa2pkRHEwaUNNZXhpYlpmOW8tTWZaRTVrYnpObllQMHVKTm5UUnBLTzBBU2g1ZUJpV3ZPa1Z3MS1iX240TElGbTFZTk5TbW1oNlVubEM3M0h0REFlOHEyc3o5OEpKenR0TzJmMUladFd1ZERPd0NGX2lOUkN5WGRkYTMtRTUxOXIzSXdocHAxZndmR1JEQ01sUXE5TG1Vd282MGNCbnFWVXotQw?oc=5",
+    "source": "EL PAÍS Uruguay",
+    "date": "2026-12-31T07:05:20.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Las nueve competencias que disputará Boca Juniors en 2027",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnhwZXlleGhPTjBwQ1J2SUJtU1lwd0NtQzhXY2NYYnZRaGhBQWJmeGtxWmZTRGpFVE5MX2p6WVZWOGdONUlEeUNEWHpFTEZFRWNGamhqaWFqaUJfTEdsRHRlSHR5b0dySlRDSWNmYlN6QW1ieHdHYWJqZmswNVFDcnFoUjlCSzRlTkMyX2ZTSk1RZV9halllMzVfR2MzaE5tNGkxNtIBvwFBVV95cUxNOG91UW9mMkRERThVVkhvdG9GVkNrYWduQWo0cDRBck02R2UwTTZqSlREb09zZXBIZ0dSY0N3M0d4RFBaQUo0MndyQWZSdzA0OHFmYjg1Q19UdGY2SWp5YjNheW5vNk5sOVA3Vk5qNzFFVzFMVHFRdlpxVXEtY2E4WXhtSWFIUEdyVlN3Q2dVMTBGejZIM1hveTVnN29VaFRNNEZLYmQ5LVp6X1hDWlpzZ0lZSTJyVVNuSE1ZNWVJbw?oc=5",
+    "source": "Infobae",
+    "date": "2026-12-31T05:15:00.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Boca negocia la salida de Norberto Briasco, Valentino Simoni y Julián Ceballos hacia Barracas Central",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNc0ZZQlgzZnhyaHVWWDQxMzh3LXJxWkp2bmluQnhST1FFN3ZORDNfVGNFUXM4WllkNnNRQ2xnYkcteU00dDJkOG5ZcGJtYlpLdDJISjVXaVdvX2tHM2NkandPdEJnQldTcENCSXFpbzBVVURrU0JPX0pEOHlsamo1LWhWTmxHTDF0dGY4eUZ5NXVRbWdpY0poa3dJS1VZYUdwcTc2WGhXa1VFME9BaTZxUldySGZHT3ZEZnV6V2hqSll5MUQyVWNyWHRuR3BaRlVTYl96WdIBzgFBVV95cUxNSlJXM3c3dWFfa0N3RzNxVElERFc5ZVpDaG95SFpIYmxPNnhOY21Kbl9qR200ZXNyLVl0VW9mZHFOS1NENDJPVlplZ05hYlVPdVd5S1NtNkFGcDdSZXNDVlNocFFFLVFqdEctS1E1ZHMtTkE4bHVFQTBWclVqM21ReUc0SHVtTjhrWnJUWDFOMGMtclNyazliRzFGcklkeWNOaHBZSDc4RWFueGV1cDJ3dnljYmJLLTlkRkQtak1aZ3JtTUhSQl9JME1pcXJYZw?oc=5",
+    "source": "Mendoza Today",
+    "date": "2026-12-31T03:26:15.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "La charla con Arruabarrena que puede cambiar el futuro de Lucas Blondel en Boca",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNndnMTN5bjFFRW0wR242Uk1EcXJENk5SajJqVXhHbmo2MXVUNjFKaGs4SXc1MkozZHl3N2h1NTFja0JPV1J2c2NuZzNGMzJZOXZabV9XNUw5OXhtMTc1X2RyZUg4akl5Y0FmUWZGa1lDQWhkd2VWcXU0VU1vVnRLQ0FYNnhua2hmS3N4WU5qMTJIdUpZdzRZTjFGVmRTcFpsYVk0Qno3UEZOTUV6dEp5MlRiSG43LVZXbnVmU3hoX3dNSjNsZ1B5QnI3cmxWRzl4ak1JTTduaUREZTRwbFNMaW9ndk5ESnZaMGxWNDln?oc=5",
+    "source": "VAVEL.com",
+    "date": "2026-12-31T01:53:56.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Boca define el futuro de 26 jugadores que vuelven de préstamo y negocia con Barracas Central",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNFBpVFl4SmlqZTVLV1AzWF9IU2NaWHJnSzAzS19lSVU1TTg0OTdJYmtRdGJmNDN3WWJkMXB2OXZrTEpYZ3Q3UVhMVnR1RmRrdklfdkxSWWJVbGpIOWJZUmpadjNsUm9obHVveE54anJpNXhLQmtKMTZWb2p1LUkxbkd1aXhvbTJ6NUgtVEhkY2lWRVVjMThZTFhhT0FPMF9OSUhiaTFHd2xJdzRuWkI4aHdjSFcyX3pxczg0S1l5NUJUVGZJ?oc=5",
+    "source": "LA17",
+    "date": "2026-12-31T01:10:00.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "¡Cambio de planes! Agustín Marchesín llegará a Independiente tras su salida de Boca",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ25pMDducHQ4T1kxWUJWaFVEdG5tcTNsalFDRVdYY0MzVC13YThCNmZvLTVKYWpiQWJGZ1hDd0RVXzljcVpjVmkzS085QW9wYkVtd1FQaFB2Zm44b0RjQXN6aWlrWUpnVnhsUkpUYWZHelR5X2gzcjY1a0xkajB2ZTJlMjBLSTl3QURuM3pMYm93T2ctcjlIWFNfSkRGblpvb191a0R3T2hyYXZLNTlrRE9qTXFUVk9OLXBWY2tEUndDWmPSAcMBQVVfeXFMT0pOVXgxM0F1NmRabVgyYjhQY2I3RUpVbVFUeDl5ZUNUMkFhcWJmRDhsSktwSmNtR2dNRnlsdFh1NUJ5SHk2aEhnS0lXT1NWZlR5QS1BbDJBaFNKU2o2X0tYMkJmU0ZmemZxMlJsYmY5VzB0eUZtYjh0Rk1XU0ZYUUYtSGVpU2dpaE9yRDRCOFZ4ZlBpMENWdm9CN2o1YTFLY1pkX2U2eGpaakFoYUhVY0F6RGhaNEIyYUkzRlhSekxmWmZR?oc=5",
+    "source": "Mediotiempo",
+    "date": "2026-12-31T01:08:00.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Se formó en Boca Juniors, brilló en un Superclásico ante River Plate y fue presentado por dos clubes de Europa al mismo tiempo",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZWhfU1dJRV92OXlaV3RQajVrTHRES1R6TURmbWNybUthZFdCVktGTFZ4TnNjR3doTnFMREI4Wk5lb0pCN2V5emgybVA1Yk0yQUhqUUhDd1NGajljcE5LTGRWMW93d01ERHhuak40bTZLT1Y5OHVtaHpZeHpyNU8tRndWalQ0RlQ2Xzcxa2JMRkxSd29yemNQd2ctb3JuVFM5cHVPTm5RanVFQUpmOFozQnVFMUdrRXFSNFRYSnhXY1hKSmdFMVNXNEl2eUoxSm14ZnEyOXlFa1lkRU5qQjJZUmVEUnNoZzRzdHIzLXJGdmZPVTVFMHNBeXBid2pGQW_SAZoCQVVfeXFMTU1rem8wRDdocHE4ZWM1UGJIUkk5bzRSVkJTTTlrRXA1NWduZ1NWdFBSZjdrelNIWTRaVTY5b1NkYnpOVlFSVkh2OExHcXpUNDI0Y0g3VmlYMWVWYXl2eV9KY2xDUk1Kd2tCNXhaUkZTTFpxWXBrU1NaRnN4cEJaeWwwZUhJR1llZnl2SGZSSVFFODlzeXRBTkthZW5IRGV0MlpaQzNHVjlLNkFIeGtDVGNnSHZob3pUVklSNEZXeFF0cWo2dmxmbkt1OWltS0RMMGc5TnNFUTNPRzM2bUQwUDFWcHNBdC1NcnhCZ1ZFajlJRUV1RzZwZFE1eDE1Mkw2Rzl1YXZxVW1KSEhuUm9ZdDJyVWowaWRQOFVR?oc=5",
+    "source": "Infobae",
+    "date": "2026-12-31T00:58:00.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Sorpresa: un exjugador de Boca fue anunciado por dos clubes de Europa al mismo tiempo",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHNMS1pmSnplWGZGU1J1blFtbnZnaGttRDlpX1J6M0lITVR2WVoxU2l5ZFRhRlpZeDZvTURKMUg3RzhDckxBRzRFMjlYVmg4V21yQ0JTdjlacE1fS2dvSWw3dmVVRlowN2R0MVJxaVBWaDU2ZWh0RzlONTFzNVNlQmx2NVRJOFFqaUlfRVhYblRadHg1OTVGX1laNE9GU0I0Y1RIUkdXZ1F3VnpZUS1aWktyZGRYTTU0UEtFeE9wM25GZkdGRXo5ZjdLcmlUQVpvQ0Zz?oc=5",
+    "source": "TyC Sports",
+    "date": "2026-12-31T00:02:45.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Esclusiva: giacca \"Anthem\" del Boca Juniors 27-28 - Logo a trifoglio",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEFhTmlMNWhnejNqRXV3UzZUZldZaVNZM01td1diZ3JuNVYwdlAxQ0lQVDYzcGxKSVhEUVN1RGN3LXkwQXVWeHdJZzF6anJmYnJPUUxQbk9jMktoc1ZoWllHT2otemZkN2I3VWZKckhoaUI4R3VOdE5iWW9lZFJJX1pqNzNGRXY0TUc2R1dYVnU0TlhaeVdPQW5QYVlpcFpLVUYweGJyak5lbEU?oc=5",
+    "source": "Footy Headlines",
+    "date": "2026-12-30T23:38:03.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Boca busca cerrar la llegada de un central y tiene a Alan Franco en carpeta",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaWFvMno5clh4N3VLSlZkZlEyRkZDeXhQcTdZM1FSREFEa2xWZFJhS0FpejZhZHlyWGk0aEo3VU10cENUMl9Mb3o2SlVyTndRTlNEaDAtYmJ4LXN5dVh6T1lYa3JJRHNMV0tmWExnRzJCSmtSTEItTTR1LVJLMDEyaU5sSHJwbG9xWkowSEExNUtTUzhvMnBHSVFoYmx5TXlY?oc=5",
+    "source": "El Intransigente",
+    "date": "2026-12-30T23:29:32.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Soñora y el año top de Boca Predio: la receta para no quemar etapas y “Román y el Vasco armaron un equipazo”",
+    "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNaHR4Uk15T196TmJNQXhLbkVxQnJZWmQxbEpNQU01MDMyVFU0TTZnaGpkNExWOGxtYkhPM2VXUkdEWkZYempQNjhiX00yWGtKczNuWmdfY09aQUo2bDh3U2xObFNjZ1JzWUFub1JRT1BXbUNNYUlBMUN0Y25xTk5HdnVhY0ZVckFrc21WTlhlWDh2TjJOQXRLcWZBRTJDUWlDTlRsVTV5RVVrLUUybTlkM2hsNVhfYWdGNk4wMndDUjRJMHV6TDdwWUpGaHhrNk1qMHdVeDRHU2FLREVNdlk4WXM3dGE5ZFJKTnh1djdta29xTzJUODdFU2g4OXR1REloYWptSDlnX2xRT3NnbXE5MVBTVVh5VVJRS2FrMnRJN1JJbEpDR0lhekdhWDJQeUQwRUNhN1VoZFpoZHNOd3ktYmNDeHlrY2tzbDlRV0lPWTRnSWMtNENVN2d5MFVSWlZudGUtZE5lZVJvZ0VYWHI2Y09iTm4zTnN3eXMwNDBlTdIBhANBVV95cUxPRmtVQ3dNRlo5bXlqN01OVU1oeDFmWDJvdUZ5eXVNTW5TQ2dBQ290d2tvMDRka054ME00eWZyczJjVmM5Q2FBRnZ3T0tpdGRucFRPQWR5YVpiQU13RGhxbTRPNWZmY2h2eW8zcUxHQUJTVmRXaWczOWN1clFmdnVnTG1aNk5qWGxRVHE4a1dwbkIyY1piY29SQjNUM1VSWnZuSEx2THNXYmpvbTVSbkxMRDRUYi01NEZIc2xPbGExSVltN1prZk5Cb2VTeXhBejhtQWpJV1R0alpncFR3a3dacld1WlJveGVQMnB1WEw0RzZlZDhnVENKdkxOc1NwWFVyODcyMVRlcXJQWFRLS3VyVHJxVjc0RXJ5WVZ2VGZjRnVVWWxFWEIyZGs4ZjdsUndvQTZCSko3TzJUY0EtY09WemE0N0Q0NV9MZmd4cU81WjVOSzAtLXJ0Q3hnRXFJN3lTN1BiM3c0a1MzZ0JpY21lQ2s0X0lXbzgtTWFtNE9qb1ZZYVJP?oc=5",
+    "source": "Olé",
+    "date": "2026-12-30T23:18:19.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "El portero Marchesín planta a Estudiantes y firma con Independiente tras dejar Boca",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcXFsT3NjeHAtMnZ5ZjVFZFhIZHNneEpvNUh3ek1fRjl1ZXZrV1JDQXpOU1JFVzNadnZ6eHIxemg1aGt0V1R2UVVCUzFsWXU2TW9iangtZVN3MXY2cVZuaW1sRXcxMWhPMlhmb1o1a21FMTNWYWhGdlllVUlWNV94WXRCUkYzR3NfMzZZM3JFYkNkeUJVMG1Ec2MyenMxNWtwZFpELWZUU0tQRHJsVFJURDQ4LWtlcTcyaDVBVUJxZnJSX2t5VERWTnFjZExjYTJZ0gHrAUFVX3lxTE9wMURQa0ZtUGlDNlVOYkk2aU1DcFFTUEgyM2RhZ1F2VGRuV3RSUTMwSzVBSVVLYW53c1FYOG5zOFRYWERUY3o5WEJEVnpvNWdtdnJGZjJDZVVqZmxHTGdMenNOZTI0YWdYU2tSXzFVUkxhc1JjSGZydEdqSVBGSGstUkFBOThjRml2UnBEbDRkWWFocTVVTkdmQVVIXzhFYnhKNGUwcmJUeTIwUmFMNzkya1lPUTltM1VzRDlDUmIzRFExUFdpUmR6NlhsRUs4R1ZuLU9tVzZ1MGJnVWw0QXB2T3FaY0dxcWJKTm8?oc=5",
+    "source": "Infobae",
+    "date": "2026-12-30T23:15:00.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Volvió de Gimnasia (M), Boca no lo quiere y se va a Barracas",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWTZ0U2VjMnl4aE5CcVlXTElwQUFSVFNHaXZOWFByeWo3dHRTWWZGdTlWYTJqVE5fZUFXYzdDX19pSXdtTzU2SFpmVGZmMjBTNHZvNy1RQkxPSEUwa2x2Tl94d2Y0WWFzVU5hT3VuOHdhTFAxQ1MzZ1hidkVkU0MxMUZwZkx4NDE1M0VDc1pOV2pLbDI4aXfSAZsBQVVfeXFMTnF3c0ptZ2VtbFdJTmRud3FxLXFhTi1fRUtuUUJUWXJmOFpVNzliY2g5RURKQThRc3R0UUdBOU5HbjhCNXBnVU1hV1ZiSzAwU1FLNkR3STRnR051Mm5fZ1dPYkNTVndwWEN5T0VkLTJUbDBNRVQ2X2VsbHl6UWRHcDVNTUZYUElSRlhIX3pZOFFOa1M5bmRPTzh0ZjA?oc=5",
+    "source": "Urgente24",
+    "date": "2026-12-30T23:05:00.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Lucas Blondel vuelve a Boca: ¿podría quedarse a pelear el puesto en 2027?",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZzBIb0h5Sjg4cFB2Z0Y2QVJDZi0zVnMyS3UtX1pLV2VDUFdaT0czSWZNNlVyeHVkVzVJOWtOem4yaV8tNnBMYjZ0TlVSYnIzVl9zRTNpOUNGSzA5Q3I0MFFMalpWT2c5TjlTejhVOGY1emZrVmFRdXROQldTdC1DQklmcXdpTVE0NEZyLXZkMVFVN1JxOUhBRVVULU1DT2VrRnZMcVB4MktsSHoybmpuZ1NLc1dwUdIBuwFBVV95cUxOZUJkSlNqSThHVlhwZ2tLMXUyeVFXbXdXbVBGcGlnbm5UNXhBY2Vpa2l1N0tqUWtYRS1QcTZOa0tvOFg2ZFdxdkFubXhHN29RZk1PRTY2MlRTMk1TVDAzSE02S1llazZRdXp2QjJTTWpBTjVQMkdZMGdPWmhKNW5wcm52YnJMbjVVNG9UbHRjNGY0bFdlZzJPR1UwSVBHdGtiT2FUckNtbVFRYlRBaTFPdGFrX3pGWGVzRy1F?oc=5",
+    "source": "La Gaceta",
+    "date": "2026-12-30T22:51:03.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Boca Juniors podría llevarse a dos delanteros de Selección Mexicana, a petición de sus aficionados",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdDhsc1JQVHE3TFRBV1dkaC01MlJKRUxHSnNSRGNnS1pyYUNvajJic1Z6alNKWDlXcDFkOEw1UEFKdkFia3I3cEdCQVRnQ1NuTzloQS1icEtaVlB1bC1MbmRZNE9mcjJVOHljaktxV3NoRmppdEJkY3JpRVNvVnJCSHE4NEE0U1UzdHZaeHVxSldMNmhwZ0lrNEpocEpfOXByc2RvRm1GYzRISmoxcFRiRkJ2dXlzVGptMS1VMzZfMXIxZlJ6QmQ4U05tR2pjVzA5V3cyWF9RNXN1ajh1TkhydNIB4AFBVV95cUxPTlZqMUI0SWRMWmNiSlZJaGtvRnFGVXFlUkhiWEtpQmJ3bUhSOVhNel90RmJYVmlja0U2Wi1Mak5xMlY1WTc0c0wzMlQ1MDgxemJpWTdxNDZFOXhxMnFVYm1JeXlaR2o0SzgybHJDWHpqdi1tME5uVVFKYTY4YWJkcUl3OThkTElaMUhzbjRyX1lzeno4aFVqcGVKb2dxcTM0NU9udXZDbkgwSnFoQTVVajJZZTdlNm9aS2g4OENSd25GZlhodXVaamJCN0xhMTMxSDI2VFF3M0dYOHphMlV3Sg?oc=5",
+    "source": "MARCA",
+    "date": "2026-12-30T22:37:48.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "El misionero Ezequiel González se fue de Boca y jugará en España",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWk1tdy1mLURYZVE1Y0VNNHBBdE1GSlJ4WGFDXzBxNDg5Y21HWURxZ3FibHo5bzItcDdEQjVnOE1weUJTWlFzV3FkbFlaS0g0aXE3NkZ6OVF4MHlEYmJJeEVkeFRNSm5pdUp5emd3cURCVkJ3dG5oU1ZwRmxIWVJtU1BCWEdXcXlxbXplb2NYUzF6MXJMLUQ4UUxYWkdpX2ZuTDlaQklvNUJ3Y0xQWHhqWjA1bEg?oc=5",
+    "source": "Primera Edición",
+    "date": "2026-12-30T22:28:22.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Sospesa la condanna del Talleres al Boca per Cristian Pavón",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcmNVYmpnbUFLS1g2UmphNk90WUpvWGE0bWdQalB4Tk1QNThBRElRdDc1blg0SGFwcUlHeDYzMUxfYnRiSHZycWdWb3dhb1lCc0Eydld4dDF5SFZTajk4d3BQMERVQnRnTTAtQTVLdEhYZGtCMlFwZFNDT19XcnV5a3l1QzAwTkloVUlWRkFWckc1ZFEwVDFFbEZwa2dsUnFGSmdxMlluYmY?oc=5",
+    "source": "Tu Futbolero",
+    "date": "2026-12-30T22:12:58.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Riquelme llamó a una joya de 19 años de Rosario Central para reforzar Boca",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUHpiT3FKOEZ0OW1wUVV4WG1uMjc5ZFQ4aEdYM3NUWVVUX3djcnJYUjhaYmFiU2lfV2xNd29aZ3lZS1NubnFRMkRGLWd2bUVZeUU0RW9rTmRkVjNkTi1GTGthazBTNl9QamI5N3J4ZDBSa1BPVldWYUtNTllIRWdneHVROHp0cnJCODhvRmhiU2xBWVBFc3ROOTVvOW5uZw?oc=5",
+    "source": "El Intransigente",
+    "date": "2026-12-30T22:11:21.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "¡River va por otro ex Boca! Además de Medina y Ávila, ahora ofertó por un delantero top",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNajFSSmhuTlVJR3BVcFBZY3o4Y0d6R3gyU3lBSWlUWWtyZnU5Wm9GOGQ2U19USlpMNlJ2Q3FhYUlHUUREWGs5dlMxNF9DUlhJSVlBbHBtQlNkcDBvTTRwcUZWOVIyV3otSkJxcUxjbWZFejY3UUJULVB1QU9JMmtFZTB2LTYwRDlQMVVsb2lHYnpJUkl3QkFQYmRfNW9BeEltNUt6UnFzQnB0Szh0ODRxbkM2bTF3WUZ0VnJWd0RsYUFlTUlncWtXYWJ3cHZJeDBwb0k1dVd3?oc=5",
+    "source": "MDZ Online",
+    "date": "2026-12-30T22:09:32.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "El balance del año de Boca con los números, figuras y sus tres títulos con Arruabarrena",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaVZwVVNBcWdYaHpkbVFVUzlESFVKTlVnR3ZvcXlSSWNvSHdzaTQxdFJBMWE1cUx5ejdsSFJ5M2FNNmw0eGQ0WndQMG9vRmVRa09MU21uSG0wZ3lhOGdyVkh4UzNBWUI2dXR5S0hyUXltdHRoXzFKQ0ZkVVllSEE2RjZjanUxTWNESGY2V3ZpR2ZjT01CcGV2cTZBYkd0cnRuTGpoRWZ5cWktck5LYW9Jd29rUEFTODhXUXUxc1lmc1BCeHJWeE1Rc0hBNWQ3U2d0YWM2Q2VBTFFpZw?oc=5",
+    "source": "VAVEL.com",
+    "date": "2026-12-30T21:50:05.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Boca rechazó, por segunda vez, una oferta por Merentiel",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcGRnOU1qRkN2Y1g5MHJLRmMxSkdOUEFxTlF6enBTN2M2TFcwRzR4eENNT3hpNWVlY05kcGlJeHpvMXVsQUdhRkF4cDFHUGlOdjNGdThKNDBXSW5ZWlpYVnFrcGZQZVYxcEJWWURtLXQ5eVhReVdiTzVObDZ3SVg3am5LcEdOWkQ5eHdMSFhGODZuY3gzT1pPN1plVkZ4dFVX0gGmAUFVX3lxTE9mdkozaTc5aVNzemdvRE1PNGRMRC1HdUcteEpfeTJSX1V5MFVUWUVHRWVzWGxKcnVIQTMxWlAzNV81aWdqaXhQSmNQelhDTFhUYzhvRV93QzI1T0d3bkQ4Y3M0N1VTc3Z1UnlKcVBSZm9MbW55WXZyTVc4WHNtRTNJY1pvWFB2Z1Y5cm16Vnl0VElsSUVIRFduaXVwYjVkZ0FJYkFxd3c?oc=5",
+    "source": "Cadena 3 Argentina",
+    "date": "2026-12-30T21:46:08.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Aficionados de Boca Juniors piden a Raúl Jiménez y a Santi Giménez como refuerzos",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaHhpR1h3bmZsUVNVYlY2ai1Va1NScURvalA3TW9YbnhPWEE2RDZzZW1FVmFMOUNwQzZZclkyZk9VdVpvRmVBbWZaOXdhd2YxcEFoYjRidVNYa1k2WU1PVE1NU0VqTGZWMzZIR0EzTDBfMXlYdHlURUUzNTFOeUVWZm84Um1NeTVmcFpDazJ1b0d3VHVfZ2VKdmJRX3ZqQklOVlltN3pWZFY1S2tva3c0Z1RXNjk2N3NraHdlSVBxNNIBxAFBVV95cUxPc0NtajY3R1l4UHNGekpqdkRQZHNoSjd5X21pSWFJRGIwdm9KVm1qT1dQMVVCQzlYRnA4MTJqZ2RGUGZTZllyd1JjUmlIbTQ2d3pkSXpMQlZ3c0FjRWdtMVFYRElFX2pGVGY5LXpxc00yVGI0SjFFV0Rqc1NicTdLdTZGQWpMNXkzbkdrMGFYNjFFa0RHazZhYWJfNXJTdGMwbTZ2VXdrSHhNbHZhbEJVVHR0d2RWWXN3YnppYTYxOGpHMEM4?oc=5",
+    "source": "Bolavip México",
+    "date": "2026-12-30T21:44:14.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Giro inesperado en el futuro de Agustín Marchesín: plantó a Estudiantes y jugará en otro “grande” tras su salida de Boca",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTUVnQktMaURGTDNaQ2o5eHlqZ1gtaW84ZGRQdDloY2hxSjRTZFJpWnMxQmxvZUtZbngwc1l6SHVrdlNreWtkVDl2MDQ5cDZlVDJPbHlqRnB1MDdmd1lhZWpvTi1Pc3FMQmlLdW1Hd1dfRjJqV2VweDZlNnU2MkJTb1lRU1RDbkhJRGdzVnpuM3Q2clYtaGdpakpoZ05pYm1haWpVRl9YZTRQN0FiUktyWnFEd1p3NTVmVGJQUklWMm51OTR1aEhnZ0plNTJiNENwYl9PNmdnc1hPZGdER2N6NVFqMlV1WUNfcjhvZl82UGo2VHlp0gGPAkFVX3lxTE83TXg3OExab0JZNmE4NjJHRmJaRUhlMG9RejJaNFB6bVlWR0RlcF9kRkhaZUk1Sm1ESWFxZ1FJYU14LXlRWi1FZEN5N2c3Q2lUeXBJTUlqUUp1WDI2eW9ER24xWG1Zcm5YcGxzcVJQbktBSG15d3dNbVUzSnltX3lobEJ5MWI0M0xkN0lZa3RSQlpod2tpYnBScjNLWUYtT3VTLWRWX0Vob2NMTmc1S1BpcG9mOGdEekF6bDhuWmhCdkRVZGxvY3FxaWJKU292N3BxOUl0Mkp4YWFYbkYxdTVSUThoX01qTURtUUhia3NERWtTbktyX2x1STJUX20tVUpLQ3VLcUJzcWJkZTV0aGs?oc=5",
+    "source": "Infobae",
+    "date": "2026-12-30T21:37:00.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "El ex Boca que fue presentado en dos clubes españoles a la vez",
+    "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOM19VNGFSa1R0VW4zMlNtbm5UaDZOTlREbUlRRVowblBCSXJsVzRSVE1yWDh0N0tfX2xtOVNwdURPRjBrLUV5enlQMndDUklpNV9xMmM2cTlSWGJaLWVqT3E3ODJic2NJN0xKME1CMFdxZWhINW9KX2YzUklSdkY5dkJHaEM0cm5EV2J5cW1CMkR2YkVvei10YVBCVEF2NDQwREluMDdEeVhLUkhvQkYwUlZlMll4VVd0eFJDa0ZoR084QjludHlkcjEwUzlkbUd3aE5OYm1lOEMxbktKY0kxZzBWWTduS3RQai1lcWp3OC1kcXZpVDhDSDV6N3JBdXhYWEdpYWY1Zi0xM3pJS2k4SGpVZmtEQVBIM3lMNWNkQl9sekNaZE02Vl9xa1V6SEhfUlZjaFF2M2k2TnVMbTNMUDFOQXV2NXM50gHOAkFVX3lxTE10N3RndTZpcmNBS09nSnZpckJzaTQ5V1cxYXJvTjJVYzVVMmFxd3NnSFJQRXpSUWZYblZDNUxub3ZwVHVfX245MDBRb0Q3U09WRlpNYVBhY2NRck16QWxRaUczR2RMS3RLQnU1a3JNUFhxbi0wSkFZTHhQaFNYaFJFRFBoQU5zVTdWY3JzczkyeTE4a1lqSjhDRkw4MFNldHc1Z2F4MmNjNTdPMnY1SnBGcUFmb2tYZnQzSm0yZEwxYlJEdExHcmlRZXFPNGw4RjlhRGpsLUhUbW1La2c2ZEFMTkZITlJkMndDV1BuNnhneDFfa0x3VDhMRnhlcEZfSkpyZW9VRm8zRmpfb1c3bG4xX2dqZ2p4M2VyNzhuc0xzWVJySmNyUEFQODZKM3ludjZDWkdybllxbm1feFR3M1V6WDcxSXlMOXphWUtHYmc?oc=5",
+    "source": "Olé",
+    "date": "2026-12-30T21:36:40.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Última oferta de Tigres a Boca Juniors por Miguel Merentiel podría concretar su fichaje",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQXV4XzBpR0FDYlc1cmljWTlDV0hWS2pxSU81a2xsaks2TVZqaGRGd0ttd1hOUFZwYlRNajhkcl9MSFVXM1hwNWQ1enNZQW5wa0xUaWZhbU9kQmdQMGVBWm5fb0VFS3MyNWJ2Yi1SRDRCZmNBQTV3Skg5cjVNSk5RdUQzT1R4ZHZjUFA3Y3o1dk11NVFKNFRHekNmQkYwLXFzQXV2cDcwTC12M3RUamp1VFFxVWV6enU4RUg1TzNQRdIBxAFBVV95cUxPRW10WHlDcmNLMnVzZ3MxU2NKa3hxRnFKS2ZpNlk3VGxoa19XZU5XVXJabGpPTzlxWmNpNmtrZ3JHSkQyTGxNeW5kM0tGOUk3RGY0VVdLT2RyWWMzX1ducW91Mm9OdlZmSmNGdWo5QXQxVkppXzZybzByam1pUVFMNEZlWmVTRl9hRXZDZGkxVTNxeEJKc0JwUVdBdmtyMHZMQUJHR2d1elBoRjdVeGxpLWlPNHpKVENtdk5CZjFTUGw1SmRJ?oc=5",
+    "source": "Bolavip México",
+    "date": "2026-12-30T21:14:35.000Z",
+    "lang": "es"
+   },
+   {
+    "title": "Edinson Cavani y un 2026 para el olvido: las lesiones lo alejaron de las canchas y su abrupta salida de Boca",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNElTTEl6WWYwaDNJY0VUdXpMcVVzQWFhTjNQclRycDJKQ2VXOFRzb2FCVlJCdGh3Uno2dEdhVmJrVkhfR2ZQMkRwUy1jeDBJX1FBcm9XRC1LU2RQWFJTR0x0a2VxZUxncUp4eUE2LWhPb1BFQVVCUC1wZXJfUXBBNG9QTU9uNFJZSjAxRkVpMGdNdkN6RFVmTnE4dnhQWVZHTktYSmpZMkJHMGp1aTZHMWNORGhrc2Roa1JvYg?oc=5",
+    "source": "ESPN Argentina",
+    "date": "2026-12-30T20:34:00.000Z",
+    "lang": "es"
+   }
+  ],
+  "fortitudo": [
+   {
+    "title": "Feste col botto per Rimini e Forlì, la Fortitudo cade in volata a Sassari",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdkphOFEySElfLWtxTFpkemlib2hJeFpIQ2J3TG9iSnA4UGxrT0E2QUlDb1pDRG04V2ZxSzhvVG1zWVUxZVJ4RURGVUYyY29EdnpzM2lhajJtckNmcjUzc1NvM0ZEcUx2X05KTVBxbG9NajF0ZVlCWXI4NkpQU0hzMUVQQzBieW02VFVKRkZnUlVxWkkya19fOXJQTGw3d1lSbHg1V0JuQV96b2R4bzNiR0pBazBJcXlYM2psVTFWZXFlWmxL?oc=5",
+    "source": "Teleromagna",
+    "date": "2026-12-31T08:19:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Banco di Sardegna Sassari - Flats Service Fortitudo Bologna, pagelle e interviste",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZFZUa3haTjd6TnRrMmMzNGMtWnY1N29iMDBMaE9vX3NKa0FvRVFOaFZxWUlMMEVVb1RRejl1d1NsT3dTOW5uZDJJVVptenpnWFptaGMzUy0yb3lNbndSaEEyU2FkcDJ6VDQyR2VjcFVpLXY0TWpkTFRGaEt0NUI3Ykh2S3MyVXJtejdJa2hWUVJWRi1sRXFNdUxnUzJXd2hBbndZX3A0a2ctS0NlV0ZqaVFjODFSazRDYjdFM0hzcFNvVnJj?oc=5",
+    "source": "Bologna Basket",
+    "date": "2026-12-30T21:15:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Dinamo Sassari-Fortitudo Bologna 71-69 | Il finale è dei giganti. Si chiude con il sorriso l'annus horribilis del Banco",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcTVxTzU1S3pVY2lOY2xJbTFOTUZoR19vOHllUEE5NnFmWXQyNjRaZlJxbW52T19mRlJQS055RTdHdUY0Zy1mUG5YTlllQWc0aS1Uck9JcE9FX25PRS1DYTJOdlh3clMxUEZlMTdpNUdnTXVmc0N3TEtCT3ZfSXhPTW5vcTc0dW9sdTVsVmxEdjZaQ3FrY1FYY3FR?oc=5",
+    "source": "SassariToday",
+    "date": "2026-12-30T18:48:02.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "RISULTATO LIVE: Dinamo Sassari-Fortitudo Bologna | Serie A2 Basket",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZW40c1FTbHJJU2hrZkpVMzhoTDhfLU1fTC11dzc3M0lmcWF1MU9HVFFtenVfOVVEbE9jakJReU0tT09WMmRNNmh4YTMtX3JzTXZ1b19PNzd0VnItbVdaYW9JNjNJZkVUY2ZqWDhaSFdQSm81SFp2X0VnbkJ3R2pFRXhnZ3l4V0pmQ2JvUVFrZE41WkFuQXVIUTRsNFpKOFNrdWt5bmwxSV9IY3BBYnl1aEUxbWFNcFMxT1JXbkdR?oc=5",
+    "source": "sassaresemedio.it",
+    "date": "2026-12-30T18:30:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Sassari - Fortitudo Bologna Serie A2",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3M1WTdvRHU1QW1rZExDU3ZmdWRnR20tSDNhT1FmZlk4LVpvMjNTRmdjOFN3THd5ZTJnWll6aTFTQ3k5OEJGSTJRaXBFTHFBWXRIb3QzZDFRRGtzNTlTcjFNVVdpN25zUEMzRkdPcFEzcnZWN2Q0a1I1WV9oVWZyLWc1VWhVMzd1aWFScmFkQW45MjRoSm9BYUFuSEl5SmxJNHRyNUhJd3NzcXU4ekRFOVZnNUtIVXA3QjBkamdB?oc=5",
+    "source": "la Repubblica",
+    "date": "2026-12-30T18:30:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "I componenti del Consorzio Innova in uscita dal Consorzio Club Fortitudo",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcFpZZUFKSHBySXFXNEpWbW1lYlRHWVFEaFBlcl81R0NtRml3VlVscDVVX2M4UmRDYS1LWHc0Sjc3WkpZRWN6M190elQtc1FVbFBoQXZkNHcxN2tFSlp2VVJwNlgtUTdqZklGN3NlMmJfaUg5ajRrVnd4NTU0SXl2S244LXJEN2ducjdPWkRYNVV6SkVkb3NBZlJwLUN4RUxHRjJRQTJHNmxEWlk3ZVhXTHdoWXE0QnlU?oc=5",
+    "source": "Bologna Basket",
+    "date": "2026-12-30T10:59:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Gameday: questa sera Banco di Sardegna Sassari - Flats Service Fortitudo Bologna alle 20.30",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV0RsYWdOeVJTVFFWT25Bb1FqSzNMS2hpVVdkN282ajRQeHZUUGlkd2ZubFZUdTlhaDY1eW1DUWFJWld1Zy1zekE5RXV6LWZRcnF3WW4wTC1lRkF3MkFZMVU3R0xNSklhbm1BY2g4ZXV3bXIxUGZnUFA1NjYwbGhVTUFGRVc0QUdiaHRaNFo2Z1djdXY1VEdWdVJjcGtNdlBTeUxOVS14Z0tIY3JFN1NrUklJdzM5ME5PWmVxZ2hkd1hLRklSNmI2WEViTDk3UTFU?oc=5",
+    "source": "Bologna Basket",
+    "date": "2026-12-30T06:40:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Pallacanestro Fortitudo Bologna - Nota del Club",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd280S1BQaHRiaktBM3dmUDhya3lmRmNVUWRkaWJPNjVrd2o4bnp3RjA4ZVNDNWloc2NFOTNELW1NdjV1S2RKUW9KOTQxdklRTllrUC1NQ3pwZV91UDFJalVKcWROeGhDQmtFc2JQeHZfMHpiZFM0VEgySDZKRkNabXBZQkhxQTh6RE8w?oc=5",
+    "source": "Romagna Sport",
+    "date": "2026-12-29T20:25:24.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "A2 Basketball: Dinamo hosts Fortitudo Bologna of the former",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaTdfUHVxSHFLVmlJamlhX3ZGbVZxVU1KMmhuX3RrbFVwVUp6N1lFN1FKdjVSUDhzbFNFckRnejlFWFpfYldnU24tZ3Bjb1pRZTNDSXkyRzQxRzBaSzlrUEJ4UUxWZFVKOGdfblE0b0xFb3RsQ2h0QkFxd3lVN0xhclNEbmxOVUk4TDl5d0ZiN1cwTTRPWVVRakFsaXMwZ9IBpgFBVV95cUxNdlRQM1lzcHZOT1F1WmNVS1B3cXY0M2pMVWhaX0RtZ05Yb1dmYjF4UjVFc1NVaGRaMS0yODFGWXpqNzh1R2hlYm90dWpMdGJPX2hOb3RGZFZEdEY1V1phTUREejVOVG9rN3R1VXVzT2hrQUE2VFZscm1TVEtEZF9IdURnZ25RUTBtSXZTaGRUbTlGWWdsMk9xcHpwbXdLWGlmQkJmWUZR?oc=5",
+    "source": "L'Unione Sarda",
+    "date": "2026-12-29T10:33:43.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Basket A2: la Dinamo ospita la Fortitudo Bologna degli ex",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQXzNFUk1ydy0tbENsaGtkUHgwZTNWSDV6R1FOUXFsMzlsemVCVl94OVE5V20zNXh4LVk2RmZHWDdnSkphQ3Z1UzlXdDVqVnFwdE9NTDlHRWlmMkVDMmVCQWVXa3AyTm1DbGlEWS0wTlY1UWhvXzlMSTg4eS10blUyeXpCUDlpcnZUcGxBS1NBN2xqckpUWU11M2JqNXNaVHVzTUdDbHNoTkPSAbABQVVfeXFMTlczS0hXUXFNS2JsR3gtV0xMT3pDQkdOY0NZcDdpaDR4MUpWSUFWZWF5TVdiR2pJQTRaSVc2Qi1uQVlFaFVQeTM0akFSczB6VGFIOEs1VkJ3ZGd2bFF1NU05ajVBQ05IX01kbTZ4ek16UV9mTkhkUHBLOEdGeWJ3RFJEVEc3VFpSVG82eEZmWDBfOVIxTFJlaXViNHZjU2IyNWFlREU0NWpISlBUUDF3N2E?oc=5",
+    "source": "L'Unione Sarda",
+    "date": "2026-12-29T10:31:32.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Dinamo - Fortitudo Bologna, la preview",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43TUlsajZHUlM0ZFlZZzYxUEJlWmtKa3dZX3NfUFJ4V1p3MWRCemk3M1R2TWZYdTA1RWNVWTIyZUd2QlN6bS05V09XUmgycTJNaUlFenRaTDliTnBsQWNLeWtXa0FqRmN6N3lmRjlyakRIRlBrUTFScA?oc=5",
+    "source": "Dinamo Sassari",
+    "date": "2026-12-29T09:47:54.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Dinamo Sassari-Fortitudo Bologna: anteprima e dove vederla",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcVZ6YWZDYkR4UkdqRFFJdFJlRzJfZHBYazlla3FpWXh3ZDZXb3ZGNEUxUEM4QnRKYjNiYWVPU3BEV3dKNC1iOGFkdVAxWEpVTkVwODhiOFRCdElPT3NSbWVEMzhrRmdYQTRfTE02VExXTGYzTG9meW1RT0hKX0FCOFUxakU1VEZoRllwZzFsdmlSUFVBNU5aTmNmcDl3bjQ5RmlRQnhRS3hMak5MQjA2Xw?oc=5",
+    "source": "https://web.sassaresemedio.it/",
+    "date": "2026-12-29T09:01:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Banco di Sardegna Sassari - Flats Service Fortitudo Bologna, il prepartita",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUElJeGdfODhWU19EdUtwcVc5QnlJcnA1M3RWZjgzRmpvbzNiWGtXWW8zQUpqaGxkT3UzSlUzNlY0VTkwNThMcFZ5WkJMM1Z3aXVmVGxpcE1CU0JPbVZYWXpteUtZQ0gzclZiTVBEMHBpeUtxQjBPYXBRbkQteVUtZlBHUUhJWjJ0ekdCTmJ3N19jN1diRUpQZjBJcEVQRHNRYnkyWm9UMmpIMDRHQm1YVDg5cDJRRVB3dnc?oc=5",
+    "source": "Bologna Basket",
+    "date": "2026-12-29T06:31:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Mercoledì la Fortitudo a Sassari per la penultima del girone di andata",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMF8tdGowRTdEU0xxc3Fjb0I4WnZSTFZWME9qVk9BNkE0cmZHRUd0VEl3RmpaN2dWRU9BUlhOQnBYbUc4TS1DVlR4djVqa0c5MGt3MWhhdGVlMHloYTBMalp0dWc2bVMyY0VPbFdNelZrQkVicXpFeWllQ1I2N3V2Vy1JUkFoTDUxZTlXWkIxMXRVemVXbk4wNDlPQUpZN2dSYnZ5QW5wcGVRMm95LVJXeWZ3c2RDdVBLYXc?oc=5",
+    "source": "Bologna Basket",
+    "date": "2026-12-27T09:21:48.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Fortitudo-Cividale, risultato e pagelle: nella notte di Mancinelli la Effe vince nonostante lo 0/10 di Morris",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVDF0dGltalcwdS1Pcm13M0RmTm1IRWpOc0gzMGtrYjdIeUthNWZVdFQtZ3hiMVA1RnN4bU9NVHN2cWxQMVZMdmkwV284dlJCWEpBRUF1OXBoMmFFakxxNjZCN3ZrOXlTb29ITnhQdmNVY0NJa3RrTGJURjVVNTlCTWpzQ0lZbVF5emx2LVVkZFc4eHlXMGNCcFI2VmxPNURSc3BzbFhXTFlScWlfUVdJQkFFY21palUzdlNwbXNmMWI1Y2lMYk9wcUNHWlB2aWRRRThydmswWWhyWlFHdkRsLWE5eUJEeENac2ZscUlJZHhFenZ5eUFPUnVFSQ?oc=5",
+    "source": "BolognaToday",
+    "date": "2026-12-23T21:49:55.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "La Fortitudo Bologna batte Cividale 68-60 nella notte di Stefano Mancinelli",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWF9PNDdkQkhtYk5CY1JWWktNZWRoSmk5WUEyTGs2OE5nbmpxWkdzempfdnBxdUsxeUJVQm1fUC1PU3JJdklqRHVuLVRHUmxrT3pVVkNKd3JfaHc2ald0Y2k3YXppS0Vqa3Q0dEFQQ0JpR2k2N2FCVjR4Rm9teWQtNUdIRWxQaFpDU2licEwwTnJNWkZLVGdJ?oc=5",
+    "source": "Il Resto del Carlino",
+    "date": "2026-12-23T21:21:14.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Flats Service Fortitudo Bologna - Gesteco Cividale, cronaca",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMU5kdlZUWUdPdFBoeVNUSWJZYXRVZ0VGS3VRdDZpbEFKZzJubVk0VjFRRl92ZDhQVGN4OGg4ZkN1dmEtakpZeVZtRDhqVDBKV0lEQndua1pGQVZYVnl0VHJ3V3o2aF9hNFN5TW5IcFY5MGdYeHhPV0JibG94SS16bWxpNWtDRWRIRE95dlpQM2lkdFVrcmVxVUQyUklFNHJSVDgwaDBn?oc=5",
+    "source": "Bologna Basket",
+    "date": "2026-12-23T21:04:00.000Z",
+    "lang": "it"
+   }
+  ],
+  "juvecaserta": [
+   {
+    "title": "All'Iperion apre la 'Club House' della Juvecaserta",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeE54WjlMd2V1LW9ZNXAtNjlfVW42NmhWUktETTVfcHAyNVNaTzNsT2s5TXhXN0FrOWJJTEQ2S2NzYlRISkZaR25jcHZhYTEyNG1wdkxMTzZfSzBjcVc1SkJuUHM5cE9hNXliY0lISl8tR2pWWmlYMkZneFpBRmxOQw?oc=5",
+    "source": "CasertaNews",
+    "date": "2026-12-29T16:02:49.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Basket, Juvecaserta a Ruvo di Puglia: match vietato ai tifosi bianconeri",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM3NUclZaZWRUWWUtU0F0WDdrZmtyR1VZVVpSZXVYdWZjdTllVjF6N24xQ0t3UDVndjF0bDE4VTY2ZnJtZ3RBejNNdzF2SDNqN3phVWdtbkRnSXMyNHhHMWZYSFZDQzRnTWlRbWZtOVVjMGlOblJGam5IM3RIcGRRQmtQVDVRcDNIbGYtR1ZRVzdPTXhkd3ZWU3psUWpveGNRdVhlNDJ0R08?oc=5",
+    "source": "StileTV",
+    "date": "2026-12-29T10:38:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Notte fonda di Natale: Rimini inguaia la Juvecaserta",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTERnMWI0VkZlbnhqWkxCbVdhM2sxRF9vckRyTjNIaElOc1JUcXVpY2JIamtwSlJ3WWhQQWc5aE8wQnotOHc3MmJJbTFwbzF3SnBIV1JPZHNDYUJQWE16WGZSUHhXa3hqeWFZa09LQWpBejhtQnZPMFVsNllSZ05sLVZtWUhTTlVoQWVldHFjVFdCUQ?oc=5",
+    "source": "Baskettiamo.com",
+    "date": "2026-12-26T18:25:02.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "BASKET JUVECASERTA, CENTO PARTITE IN BIANCONERO PER MIMMO D’ARGENZIO",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRmIzNEJpNmRuX0Y1eU1FbWVPcXJ6MHdyMWVSdWljZzAyOGJGblRHT2ZLS2JOX21Ib1ZjVmtTRmRRTEpMVm9IcHlXTWN3dWNSUGJrSl81SEJvWExmV1BxUkRBRUhrbk9KVkpkeWxkN1p4OGk1MERaOXljRXRrNHJraWNwdFpwOEpNZzA3d3J3QmlocXUwNS1zb1dDUEhCeXVqQUh6R3FVblpGUQ?oc=5",
+    "source": "Casertasera",
+    "date": "2026-12-26T13:18:15.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "LNP Serie A2 – (VIDEO) Pro Value Juvecaserta: “amaro Natale…!”",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR2x6S1J2M1Rra2xfS0FKeUN3Vk84WmpTYU5rTGVDTFJIWWpwbDdxb2RfTDlnZGRLT0VjYTJEdk9fWUhLLUlYUC05bmVfQlRfNUM4RGZ0VXNrNXFNSHBPSWZfSExfbXE2U3FIdEdGT3VZWGhGZU80bDIxV2hXakN3bzZVVUdwMEhDSjEyUkFreGlKQXJBLXVwTEtKRWJiRjI2SWNTWg?oc=5",
+    "source": "StreamBasket",
+    "date": "2026-12-24T07:50:06.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "La Dole Rimini espugna il PalaPiccolo: Juvecaserta sconfitta 84-93",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMWlPMGI0elBtbUoyX29iSVJsMFgtSnNOLWY5XzEwaUhPWjg5WEM0TXFJcXFxeTF5blpSMmVLZExrckN3Z0NNRHZscVdkUktRdEFCVlVfQ0NIeDN2eW9YQVcwZ2JPd3B4ZS1RNWozMzA4eUh1d1d6RzlxR201TTZLY0tkWTN4RkI1N21mSDBzZ2pWdmctb2ZHMGYxOVpTMDZYaVpLVkdTMFp0TVF0a2p2bk90OWU?oc=5",
+    "source": "CasertaNews",
+    "date": "2026-12-24T07:37:23.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "ProValue JuveCaserta-Dole Rimini 84-93. Quattro su quattro per Caja",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHVlQkd1WHlaYk5IbnFELWFteWMtOGJfRzF4SUU1ZURBTW5Udi01OFphYkFnd3N5OFhUbXc5UHk5ckFkYnhqYmVVMnltVVo3a3ZGM3R0aHNUc2lYZXFvalVOaTZoUzF1bmtEVW4yVkpFWS1rbzF5NzJYY1FMQldrV09LU1phTVBoeTlpQm82WDc?oc=5",
+    "source": "Newsrimini",
+    "date": "2026-12-23T19:20:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Un bel regalo sotto l'albero di Natale, la Dole si impone anche a Caserta (ph JuveCaserta)",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaHQtbWhEbHFCdDRrMmJiZl8wd2VNZ241c09vTTFESTh6djdTajRfLWJ5OUNubmhlQlZINzJyd1pidUxNbkVhaVRXSThMV3hwS0VXUi1UY056cDNiblp1ZDF2b3NyQnFpRW5SYy0yLW1DaWZhaTR6dDl3U24yN2t1MkcyT3pXUFJBSG96ZTdiNGtDQi1sbDNLeUJkNUFtZkdXNUtQbU5BNDNKNXlKWGplTjVTMXlYenZTVDQ3RkJCMVBMZGVTbWZF?oc=5",
+    "source": "RiminiToday",
+    "date": "2026-12-23T09:38:00.000Z",
+    "lang": "it"
+   },
+   {
+    "title": "Juvecaserta, al PalaPiccolo arriva Rimini. Lardo carica i bianconeri: \"Serve una prova da grande squadra\"",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdWMtekZUa1JacEdFbHhkbjc0d2xnbm15amNIOFFaNlc3REFLUFBGWXhUUk5Qa2JXNFYxOU55cVBiNmhDNE5IdnpZR2VCSGlLYVJhMGhQOGZGd2NPNjUxa0kyYzFmanlZRkVQaTd5d19VM2JQbzdHa0hsaEZzZHZZTkRVekRoNEdncDZaVHhOQVQ?oc=5",
+    "source": "CasertaNews",
+    "date": "2026-12-23T08:00:00.000Z",
+    "lang": "it"
+   }
+  ]
  }
 }
