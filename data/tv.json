@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:02:22.718Z",
+ "updated": "2026-12-31T23:26:44.439Z",
  "matches": [
   {
    "team": "roma",
@@ -10,11 +10,11 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 6
+     "n": 7
     },
     {
      "name": "Sky Sport",
-     "n": 2
+     "n": 3
     }
    ],
    "sources": [
@@ -44,7 +44,7 @@
     }
    ],
    "articles": 8,
-   "checked": "2026-12-31T18:02:29.848Z"
+   "checked": "2026-12-31T23:26:52.593Z"
   },
   {
    "team": "roma",
@@ -55,7 +55,7 @@
    "channels": [],
    "sources": [],
    "articles": 1,
-   "checked": "2026-12-31T18:02:31.786Z"
+   "checked": "2026-12-31T23:26:54.757Z"
   },
   {
    "team": "fortitudo",
@@ -80,7 +80,7 @@
     }
    ],
    "articles": 1,
-   "checked": "2026-12-31T18:02:34.933Z"
+   "checked": "2026-12-31T23:26:58.064Z"
   },
   {
    "team": "fortitudo",
@@ -97,7 +97,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-31T18:02:36.004Z"
+   "checked": "2026-12-31T23:26:59.099Z"
   },
   {
    "team": "juvecaserta",
@@ -114,7 +114,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-31T18:02:36.847Z"
+   "checked": "2026-12-31T23:27:00.092Z"
   },
   {
    "team": "juvecaserta",
@@ -131,7 +131,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-31T18:02:37.833Z"
+   "checked": "2026-12-31T23:27:01.148Z"
   }
  ]
 }
