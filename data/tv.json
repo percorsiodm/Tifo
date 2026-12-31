@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:19:56.241Z",
+ "updated": "2026-12-31T02:56:51.902Z",
  "matches": [
   {
    "team": "roma",
@@ -10,11 +10,7 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 4
-    },
-    {
-     "name": "Sky Sport",
-     "n": 2
+     "n": 3
     }
    ],
    "sources": [
@@ -36,17 +32,16 @@
      ]
     },
     {
-     "title": "Roma - Frosinone, pronostico Serie A: Gasperini contro Alvini, festival del goal all'Olimpico?",
-     "link": "https://www.assopoker.com/scommesse/pronostico-roma-frosinone-serie-a-2-gennaio-2026_473082/",
-     "source": "Assopoker",
+     "title": "Roma-Frosinone: probabili formazioni, biglietti e tv",
+     "link": "https://pagineromaniste.com/roma-frosinone-probabili-formazioni-biglietti-e-tv/",
+     "source": "Pagine Romaniste",
      "channels": [
-      "DAZN",
-      "Sky Sport"
+      "DAZN"
      ]
     }
    ],
-   "articles": 8,
-   "checked": "2026-12-30T22:20:04.585Z"
+   "articles": 5,
+   "checked": "2026-12-31T02:57:11.169Z"
   },
   {
    "team": "roma",
@@ -57,7 +52,7 @@
    "channels": [],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-30T22:20:06.001Z"
+   "checked": "2026-12-31T02:57:24.950Z"
   },
   {
    "team": "fortitudo",
@@ -74,7 +69,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-30T22:20:07.424Z"
+   "checked": "2026-12-31T02:57:42.904Z"
   },
   {
    "team": "juvecaserta",
@@ -91,7 +86,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2026-12-30T22:20:08.227Z"
+   "checked": "2026-12-31T02:57:53.996Z"
   }
  ]
 }
