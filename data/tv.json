@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:56:41.465Z",
+ "updated": "2027-01-01T20:17:00.525Z",
  "matches": [
   {
    "team": "roma",
@@ -10,41 +10,37 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 7
-    },
-    {
-     "name": "Sky Sport",
-     "n": 3
+     "n": 5
     }
    ],
    "sources": [
     {
-     "title": "Roma-Frosinone: le probabili formazioni e dove vedere la partita",
-     "link": "https://www.romatoday.it/sport/calcio/roma-frosinone-dove-vedere-2-gennaio-2027.html",
-     "source": "RomaToday",
+     "title": "Roma-Frosinone, probabili formazioni, pronostico e dove vedere la partita del 2 gennaio 2027",
+     "link": "https://sport.periodicodaily.com/roma-frosinone-probabili-formazioni-pronostico-e-dove-vedere-la-partita-del-2-gennaio-2027/",
+     "source": "Periodico Italiano Daily",
      "channels": [
       "DAZN"
      ]
     },
     {
-     "title": "Roma-Frosinone all'Olimpico: le probabili formazioni e dove vederla",
-     "link": "https://www.radioroma.it/articolo/roma-frosinone-all-olimpico-le-probabili-formazioni-e-dove-vederla",
-     "source": "RadioRoma.it",
+     "title": "Roma-Frosinone: probabili formazioni e diretta. Dove si vede in tv e streaming",
+     "link": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/01-153614072/roma-frosinone_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming",
+     "source": "Tuttosport",
      "channels": [
       "DAZN"
      ]
     },
     {
-     "title": "Roma-Frosinone: probabili formazioni, biglietti, dove vederla in tv e streaming",
-     "link": "https://www.ilromanista.eu/news/as-roma/175151/roma-frosinone-probabili-formazioni-biglietti-dove-vederla-in-tv-e-streaming",
-     "source": "Il Romanista",
+     "title": "Roma-Frosinone, dove vedere la partita in TV: tutte le info utili",
+     "link": "https://pagineromaniste.com/roma-frosinone-dove-vedere-la-partita-in-tv-tutte-le-info-utili/",
+     "source": "Pagine Romaniste",
      "channels": [
       "DAZN"
      ]
     }
    ],
    "articles": 8,
-   "checked": "2027-01-01T03:56:48.478Z"
+   "checked": "2027-01-01T20:17:08.465Z"
   },
   {
    "team": "roma",
@@ -55,7 +51,7 @@
    "channels": [],
    "sources": [],
    "articles": 1,
-   "checked": "2027-01-01T03:56:50.868Z"
+   "checked": "2027-01-01T20:17:10.477Z"
   },
   {
    "team": "fortitudo",
@@ -66,10 +62,26 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 1
+     "n": 3
     }
    ],
    "sources": [
+    {
+     "title": "Info utili Fortitudo Bologna Mestre: diretta e biglietti",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnpveXRPb2dUempQdTJnSWZ5dE5mRW02MWpadUJGcnpOSTZtZ2ZxZERVeVpQT213T0JqRHlYeFF0QmVqUnVrck5WSlVHa1pKaGdFZFRXZDJEYXlhT20taEJxRGNtSjRSVXdTM1MwTWNoU1JSTjZHV1loTzVLZUU0blZoX01nUlAwSTFUS0tzMDh5S0lpMWlOTFJiRlRvX0FDbmNRZjBn?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "LNP Pass"
+     ]
+    },
+    {
+     "title": "Fortitudo Bologna-Mestre, il prepartita: nodo Morris e lunghi, Mestre senza Calbini e Valsecchi",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNjFQQkZkZVpkUFZoMlFNRzd6clpSeEJRUzcxWWJrVklQdDE3UlduZ0hwa2ZFRWpQSVVfZ2lrd2l5WmthWmRJc0E4RzBqMGI1Z2NKdWpwZVJIQnZrdGs5dEVZbHJ4MHF1cEtNMldKTUJhUTBFSTFaTC13V2RzSmZmaDdRTEpoaFF4MUNndDI3cjF5QndjWFBreGtuSTAzSUg1cnhnaDRHdW10QjY0?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "LNP Pass"
+     ]
+    },
     {
      "title": "Serie A2, quando si gioca Fortitudo Bologna-Gemini Mestre? Data, orario e dove vederla",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXJLRE5rNGJ1MGJvdk9CQzVubVZXaGVVOUg5ZnE1a1FCZ3R3QzJHNzRfdWxsZ0RTaHpKbHhYUWZPV21ZODU1R0pzcGtzMi1waTVKdWlybkl0MDdCWHZnYWdWMDZudm1sVl9IZnhEeTh6V3laOThKS1RxYTVrOUw5RjJNQUpaMEFfT19aQlVSek9tdWZnOUI4RUdFVDBnOUND?oc=5",
@@ -79,8 +91,8 @@
      ]
     }
    ],
-   "articles": 1,
-   "checked": "2027-01-01T03:56:53.970Z"
+   "articles": 3,
+   "checked": "2027-01-01T20:17:16.342Z"
   },
   {
    "team": "fortitudo",
@@ -97,7 +109,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2027-01-01T03:56:54.898Z"
+   "checked": "2027-01-01T20:17:17.280Z"
   },
   {
    "team": "juvecaserta",
@@ -114,7 +126,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2027-01-01T03:56:55.806Z"
+   "checked": "2027-01-01T20:17:18.080Z"
   },
   {
    "team": "juvecaserta",
@@ -131,7 +143,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2027-01-01T03:56:56.656Z"
+   "checked": "2027-01-01T20:17:19.006Z"
   }
  ]
 }
