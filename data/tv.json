@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:17:00.525Z",
+ "updated": "2027-01-02T01:28:22.578Z",
  "matches": [
   {
    "team": "roma",
@@ -15,11 +15,13 @@
    ],
    "sources": [
     {
-     "title": "Roma-Frosinone, probabili formazioni, pronostico e dove vedere la partita del 2 gennaio 2027",
-     "link": "https://sport.periodicodaily.com/roma-frosinone-probabili-formazioni-pronostico-e-dove-vedere-la-partita-del-2-gennaio-2027/",
-     "source": "Periodico Italiano Daily",
+     "title": "Roma-Frosinone e Monza-Milan: dove vedere le partite in tv e in streaming, probabili formazioni",
+     "link": "https://www.repubblica.it/sport/calcio/serie-a/2027/01/02/news/roma-frosinone_monza-milan_dove_vedere_tv_probabili_formazioni-425840188/",
+     "source": "la Repubblica",
      "channels": [
-      "DAZN"
+      "DAZN",
+      "Sky Sport",
+      "NOW"
      ]
     },
     {
@@ -31,16 +33,16 @@
      ]
     },
     {
-     "title": "Roma-Frosinone, dove vedere la partita in TV: tutte le info utili",
-     "link": "https://pagineromaniste.com/roma-frosinone-dove-vedere-la-partita-in-tv-tutte-le-info-utili/",
-     "source": "Pagine Romaniste",
+     "title": "Roma-Frosinone, probabili formazioni, pronostico e dove vedere la partita del 2 gennaio 2027",
+     "link": "https://sport.periodicodaily.com/roma-frosinone-probabili-formazioni-pronostico-e-dove-vedere-la-partita-del-2-gennaio-2027/",
+     "source": "Periodico Italiano Daily",
      "channels": [
       "DAZN"
      ]
     }
    ],
    "articles": 8,
-   "checked": "2027-01-01T20:17:08.465Z"
+   "checked": "2027-01-02T01:28:29.194Z"
   },
   {
    "team": "roma",
@@ -51,7 +53,7 @@
    "channels": [],
    "sources": [],
    "articles": 1,
-   "checked": "2027-01-01T20:17:10.477Z"
+   "checked": "2027-01-02T01:28:31.552Z"
   },
   {
    "team": "fortitudo",
@@ -92,7 +94,7 @@
     }
    ],
    "articles": 3,
-   "checked": "2027-01-01T20:17:16.342Z"
+   "checked": "2027-01-02T01:28:37.706Z"
   },
   {
    "team": "fortitudo",
@@ -109,7 +111,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2027-01-01T20:17:17.280Z"
+   "checked": "2027-01-02T01:28:39.043Z"
   },
   {
    "team": "juvecaserta",
@@ -126,7 +128,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2027-01-01T20:17:18.080Z"
+   "checked": "2027-01-02T01:28:39.998Z"
   },
   {
    "team": "juvecaserta",
@@ -143,7 +145,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2027-01-01T20:17:19.006Z"
+   "checked": "2027-01-02T01:28:41.171Z"
   }
  ]
 }
