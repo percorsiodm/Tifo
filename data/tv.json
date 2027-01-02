@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:28:22.578Z",
+ "updated": "2027-01-02T08:07:37.797Z",
  "matches": [
   {
    "team": "roma",
@@ -10,7 +10,15 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 5
+     "n": 6
+    },
+    {
+     "name": "Sky Sport",
+     "n": 3
+    },
+    {
+     "name": "NOW",
+     "n": 3
     }
    ],
    "sources": [
@@ -25,24 +33,24 @@
      ]
     },
     {
+     "title": "Roma-Frosinone come e dove vederla: Sky o DAZN? Canale tv, diretta streaming e orario",
+     "link": "https://www.virgilio.it/sport/dove-vedere-roma-frosinone-sky-o-dazn-2638289",
+     "source": "Virgilio",
+     "channels": [
+      "DAZN"
+     ]
+    },
+    {
      "title": "Roma-Frosinone: probabili formazioni e diretta. Dove si vede in tv e streaming",
      "link": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/01-153614072/roma-frosinone_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming",
      "source": "Tuttosport",
      "channels": [
       "DAZN"
      ]
-    },
-    {
-     "title": "Roma-Frosinone, probabili formazioni, pronostico e dove vedere la partita del 2 gennaio 2027",
-     "link": "https://sport.periodicodaily.com/roma-frosinone-probabili-formazioni-pronostico-e-dove-vedere-la-partita-del-2-gennaio-2027/",
-     "source": "Periodico Italiano Daily",
-     "channels": [
-      "DAZN"
-     ]
     }
    ],
    "articles": 8,
-   "checked": "2027-01-02T01:28:29.194Z"
+   "checked": "2027-01-02T08:07:46.444Z"
   },
   {
    "team": "roma",
@@ -50,10 +58,34 @@
    "date": "2027-01-05T17:30Z",
    "home": "Venezia",
    "away": "AS Roma",
-   "channels": [],
-   "sources": [],
-   "articles": 1,
-   "checked": "2027-01-02T01:28:31.552Z"
+   "channels": [
+    {
+     "name": "DAZN",
+     "n": 1
+    },
+    {
+     "name": "Sky Sport",
+     "n": 1
+    },
+    {
+     "name": "NOW",
+     "n": 1
+    }
+   ],
+   "sources": [
+    {
+     "title": "Serie A, le partite di oggi: dove vedere vedere Fiorentina-Lazio, Torino-Venezia, Roma-Frosinone e Monza-Milan",
+     "link": "https://www.virgilio.it/sport/serie-a-le-partite-di-oggi-dove-vedere-vedere-fiorentina-lazio-torino-venezia-roma-frosinone-e-monza-milan-986348",
+     "source": "Virgilio",
+     "channels": [
+      "DAZN",
+      "Sky Sport",
+      "NOW"
+     ]
+    }
+   ],
+   "articles": 2,
+   "checked": "2027-01-02T08:07:49.498Z"
   },
   {
    "team": "fortitudo",
@@ -64,7 +96,7 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 3
+     "n": 2
     }
    ],
    "sources": [
@@ -83,18 +115,10 @@
      "channels": [
       "LNP Pass"
      ]
-    },
-    {
-     "title": "Serie A2, quando si gioca Fortitudo Bologna-Gemini Mestre? Data, orario e dove vederla",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXJLRE5rNGJ1MGJvdk9CQzVubVZXaGVVOUg5ZnE1a1FCZ3R3QzJHNzRfdWxsZ0RTaHpKbHhYUWZPV21ZODU1R0pzcGtzMi1waTVKdWlybkl0MDdCWHZnYWdWMDZudm1sVl9IZnhEeTh6V3laOThKS1RxYTVrOUw5RjJNQUpaMEFfT19aQlVSek9tdWZnOUI4RUdFVDBnOUND?oc=5",
-     "source": "Vu Nere Bologna",
-     "channels": [
-      "LNP Pass"
-     ]
     }
    ],
    "articles": 3,
-   "checked": "2027-01-02T01:28:37.706Z"
+   "checked": "2027-01-02T08:07:58.427Z"
   },
   {
    "team": "fortitudo",
@@ -111,7 +135,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2027-01-02T01:28:39.043Z"
+   "checked": "2027-01-02T08:07:59.409Z"
   },
   {
    "team": "juvecaserta",
@@ -128,7 +152,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2027-01-02T01:28:39.998Z"
+   "checked": "2027-01-02T08:08:00.197Z"
   },
   {
    "team": "juvecaserta",
@@ -145,7 +169,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2027-01-02T01:28:41.171Z"
+   "checked": "2027-01-02T08:08:01.060Z"
   }
  ]
 }
