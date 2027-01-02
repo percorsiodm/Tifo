@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:07:37.797Z",
+ "updated": "2027-01-02T15:40:21.861Z",
  "matches": [
   {
    "team": "roma",
@@ -10,7 +10,7 @@
    "channels": [
     {
      "name": "DAZN",
-     "n": 6
+     "n": 4
     },
     {
      "name": "Sky Sport",
@@ -18,10 +18,18 @@
     },
     {
      "name": "NOW",
-     "n": 3
+     "n": 2
     }
    ],
    "sources": [
+    {
+     "title": "Roma Frosinone streaming e diretta tv: dove vedere la partita di Serie A",
+     "link": "https://www.tpi.it/sport/roma-frosinone-streaming-diretta-tv-serie-a-2026-2027-202701021264594/",
+     "source": "TPI - The Post Internazionale",
+     "channels": [
+      "DAZN"
+     ]
+    },
     {
      "title": "Roma-Frosinone e Monza-Milan: dove vedere le partite in tv e in streaming, probabili formazioni",
      "link": "https://www.repubblica.it/sport/calcio/serie-a/2027/01/02/news/roma-frosinone_monza-milan_dove_vedere_tv_probabili_formazioni-425840188/",
@@ -37,20 +45,13 @@
      "link": "https://www.virgilio.it/sport/dove-vedere-roma-frosinone-sky-o-dazn-2638289",
      "source": "Virgilio",
      "channels": [
-      "DAZN"
-     ]
-    },
-    {
-     "title": "Roma-Frosinone: probabili formazioni e diretta. Dove si vede in tv e streaming",
-     "link": "https://www.tuttosport.com/news/calcio/serie-a/2027/01/01-153614072/roma-frosinone_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming",
-     "source": "Tuttosport",
-     "channels": [
-      "DAZN"
+      "DAZN",
+      "Sky Sport"
      ]
     }
    ],
    "articles": 8,
-   "checked": "2027-01-02T08:07:46.444Z"
+   "checked": "2027-01-02T15:40:26.596Z"
   },
   {
    "team": "roma",
@@ -84,8 +85,8 @@
      ]
     }
    ],
-   "articles": 2,
-   "checked": "2027-01-02T08:07:49.498Z"
+   "articles": 1,
+   "checked": "2027-01-02T15:40:28.225Z"
   },
   {
    "team": "fortitudo",
@@ -96,10 +97,18 @@
    "channels": [
     {
      "name": "LNP Pass",
-     "n": 2
+     "n": 5
     }
    ],
    "sources": [
+    {
+     "title": "Serie A2, Fortitudo Bologna-Mestre: arbitra Gai, la terna del PalaDozza",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOVVpOHN0QXpPamJ2WWJwbzFDUjV1XzVzeXNLZXVhSUJJYTBkdkRJRlpoNE04c2lqTTFrbXY0czN3NjJlNzdRZlZOM2JCT1pZUG1JSDJDa0pzWDNrRXZLd25IbFVGdEh2cEYwT3pCZnhleldEZE8tbzI1WkNpZC01UXEySDJTSlRUNllIaGM0ZVZRdlowS3VINThBd1U5elJqdmww?oc=5",
+     "source": "Vu Nere Bologna",
+     "channels": [
+      "LNP Pass"
+     ]
+    },
     {
      "title": "Info utili Fortitudo Bologna Mestre: diretta e biglietti",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnpveXRPb2dUempQdTJnSWZ5dE5mRW02MWpadUJGcnpOSTZtZ2ZxZERVeVpQT213T0JqRHlYeFF0QmVqUnVrck5WSlVHa1pKaGdFZFRXZDJEYXlhT20taEJxRGNtSjRSVXdTM1MwTWNoU1JSTjZHV1loTzVLZUU0blZoX01nUlAwSTFUS0tzMDh5S0lpMWlOTFJiRlRvX0FDbmNRZjBn?oc=5",
@@ -109,16 +118,16 @@
      ]
     },
     {
-     "title": "Fortitudo Bologna-Mestre, il prepartita: nodo Morris e lunghi, Mestre senza Calbini e Valsecchi",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNjFQQkZkZVpkUFZoMlFNRzd6clpSeEJRUzcxWWJrVklQdDE3UlduZ0hwa2ZFRWpQSVVfZ2lrd2l5WmthWmRJc0E4RzBqMGI1Z2NKdWpwZVJIQnZrdGs5dEVZbHJ4MHF1cEtNMldKTUJhUTBFSTFaTC13V2RzSmZmaDdRTEpoaFF4MUNndDI3cjF5QndjWFBreGtuSTAzSUg1cnhnaDRHdW10QjY0?oc=5",
+     "title": "Serie A2, Fortitudo Bologna-Mestre: l’anteprima del match al PalaDozza",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWEJNX3BaSVkyY1dvRDl4MjdtVmJlcGhTRFhuaUhtTlpMMkRHb0RCbEQ3RUZ0VmtPWFBMQTRWY05oSF8ycmxFOXhnMWVKMzI2eEd1eXhRWEQzMzhTLWhJWFFENWlrTWZPWEpsSmtMX1VDSk9hSEY1RmllNUhHS3ZSdlhLMjA4QVlxajN5a0pLLUlwVzZUTUVLeE9hWlhvd21HWkw5THN5cVZ1RTRGbGc?oc=5",
      "source": "Vu Nere Bologna",
      "channels": [
       "LNP Pass"
      ]
     }
    ],
-   "articles": 3,
-   "checked": "2027-01-02T08:07:58.427Z"
+   "articles": 5,
+   "checked": "2027-01-02T15:40:52.440Z"
   },
   {
    "team": "fortitudo",
@@ -135,7 +144,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2027-01-02T08:07:59.409Z"
+   "checked": "2027-01-02T15:40:53.481Z"
   },
   {
    "team": "juvecaserta",
@@ -151,8 +160,8 @@
     }
    ],
    "sources": [],
-   "articles": 0,
-   "checked": "2027-01-02T08:08:00.197Z"
+   "articles": 1,
+   "checked": "2027-01-02T15:40:54.555Z"
   },
   {
    "team": "juvecaserta",
@@ -169,7 +178,7 @@
    ],
    "sources": [],
    "articles": 0,
-   "checked": "2027-01-02T08:08:01.060Z"
+   "checked": "2027-01-02T15:40:55.371Z"
   }
  ]
 }
